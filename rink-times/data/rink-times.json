@@ -1,0 +1,405 @@
+{
+ "generatedAt": "2026-12-13T14:01:47.458Z",
+ "rinks": [
+  {
+   "id": "dover",
+   "name": "Dover Ice Arena",
+   "town": "Dover, NH",
+   "url": "https://www.dover.nh.gov/government/city-operations/recreation/arena/public-skate/",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "exeter",
+   "name": "The Rinks at Exeter",
+   "town": "Exeter, NH",
+   "url": "https://www.therinksatexeter.com/public-skate-static",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "rochester",
+   "name": "Rochester Arena",
+   "town": "Rochester, NH",
+   "url": "https://www.rochesternh.gov/rochester-recreation-arena/pages/arena-programs",
+   "status": "failed",
+   "note": "Last check failed: HTTP 403",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "somersworth",
+   "name": "Somersworth Lions Club Rink",
+   "town": "Somersworth, NH",
+   "url": "https://e-clubhouse.org/sites/somersworth/page-9.php",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "unh",
+   "name": "UNH Whittemore Center",
+   "town": "Durham, NH",
+   "url": "https://campusrec.unh.edu/programs/open-skate-stick-puck",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "churchill",
+   "name": "Churchill Rink at Jackson’s Landing",
+   "town": "Durham, NH",
+   "url": "https://www.churchillrink.org/page/show/1430862-live-public-skating-hockey-schedule",
+   "status": "ok",
+   "note": "",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": "2026-12-13T14:01:47.458Z",
+   "sessions": [
+    {
+     "date": "2026-12-13",
+     "start": "13:45",
+     "end": "15:15",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-14",
+     "start": "14:00",
+     "end": "15:15",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-15",
+     "start": "14:00",
+     "end": "15:15",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-16",
+     "start": "14:00",
+     "end": "15:15",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-17",
+     "start": "12:00",
+     "end": "13:15",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-18",
+     "start": "14:00",
+     "end": "15:15",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-18",
+     "start": "20:00",
+     "end": "21:30",
+     "title": "FUN SKATE - TEEN",
+     "price": null
+    },
+    {
+     "date": "2026-12-19",
+     "start": "13:15",
+     "end": "14:45",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-19",
+     "start": "17:45",
+     "end": "18:45",
+     "title": "FUN SKATE - FAMILY",
+     "price": null
+    },
+    {
+     "date": "2026-12-19",
+     "start": "20:15",
+     "end": "21:45",
+     "title": "FUN SKATE - ALL AGES",
+     "price": null
+    },
+    {
+     "date": "2026-12-20",
+     "start": "11:15",
+     "end": "12:45",
+     "title": "SKATE WITH SANTA - A FUN EVENT FOR THE LITTLES!",
+     "price": null
+    },
+    {
+     "date": "2026-12-20",
+     "start": "13:45",
+     "end": "15:15",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-21",
+     "start": "14:00",
+     "end": "15:15",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-22",
+     "start": "14:00",
+     "end": "15:15",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-23",
+     "start": "14:00",
+     "end": "15:15",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-24",
+     "start": "12:00",
+     "end": "13:30",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-26",
+     "start": "13:15",
+     "end": "14:45",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-26",
+     "start": "17:45",
+     "end": "18:45",
+     "title": "FUN SKATE - FAMILY",
+     "price": null
+    },
+    {
+     "date": "2026-12-26",
+     "start": "20:15",
+     "end": "21:45",
+     "title": "FUN SKATE - ALL AGES",
+     "price": null
+    },
+    {
+     "date": "2026-12-27",
+     "start": "13:45",
+     "end": "15:15",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-28",
+     "start": "13:30",
+     "end": "15:00",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-29",
+     "start": "13:30",
+     "end": "15:00",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-30",
+     "start": "13:30",
+     "end": "15:00",
+     "title": "PUBLIC SKATING",
+     "price": null
+    },
+    {
+     "date": "2026-12-31",
+     "start": "13:30",
+     "end": "15:00",
+     "title": "FUN SKATE - ALL AGES",
+     "price": null
+    }
+   ]
+  },
+  {
+   "id": "strawbery-banke",
+   "name": "Labrie Family Skate at Puddle Dock Pond",
+   "town": "Portsmouth, NH",
+   "url": "https://www.strawberybanke.org/skate",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "stratham",
+   "name": "Stratham Hill Park Rink",
+   "town": "Stratham, NH",
+   "url": "https://www.strathamnh.gov/departments/parks_recreation/stratham_hill_park/nicerink_skating_rink.php",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "newburyport",
+   "name": "Henry Graf Jr. Rink",
+   "town": "Newburyport, MA",
+   "url": "https://fmcicesports.com/rink/newburyport-henry-graf-jr-memorial-rink",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "kennebunk",
+   "name": "Waterhouse Center",
+   "town": "Kennebunk, ME",
+   "url": "https://kennebunkmaine.us/595",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "haverhill",
+   "name": "Veterans Memorial Skating Rink",
+   "town": "Haverhill, MA",
+   "url": "https://www.haverhillma.gov/parks-recreation-culture/recreation-department/veteran-s-memorial-skating-rink/",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "biddeford",
+   "name": "Biddeford Ice Arena",
+   "town": "Biddeford, ME",
+   "url": "https://biddefordarena.com/public-skating",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "concord",
+   "name": "Everett Arena",
+   "town": "Concord, NH",
+   "url": "https://concordnh.gov/921",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "wolfeboro",
+   "name": "Pop Whalen Ice and Arts Center",
+   "town": "Wolfeboro, NH",
+   "url": "https://www.wolfeboronh.us/node/668",
+   "status": "failed",
+   "note": "Last check failed: HTTP 404",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "merrill-fay",
+   "name": "Merrill Fay Arena",
+   "town": "Laconia, NH",
+   "url": "https://merrillfayarena.com/pages/public-skating",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "manchester",
+   "name": "JFK Memorial Coliseum",
+   "town": "Manchester, NH",
+   "url": "https://www.manchesternh.gov/Mobile-App/City-Places/Item/16241",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "scarborough",
+   "name": "Scarborough Skating Ponds",
+   "town": "Scarborough, ME",
+   "url": "https://www.scarboroughmaine.org/departments/community-services/beaches-parks-trails/skating-ponds",
+   "status": "failed",
+   "note": "Last check failed: HTTP 403",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "peabody",
+   "name": "McVann-O’Keefe Memorial Skating Rink",
+   "town": "Peabody, MA",
+   "url": "https://www.peabody-ma.gov/skatingrink",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "breakaway",
+   "name": "Breakaway Ice Center",
+   "town": "Tewksbury, MA",
+   "url": "https://www.breakawayicecenter.com/stick-practice/",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "portland",
+   "name": "Troubh Ice Arena",
+   "town": "Portland, ME",
+   "url": "https://portlandme.myrec.com/info/facilities/details.aspx?FacilityID=14745",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  },
+  {
+   "id": "thompsons-point",
+   "name": "Thompson’s Point Rink",
+   "town": "Portland, ME",
+   "url": "https://www.thompsonspoint.com/therink",
+   "status": "no-key",
+   "note": "Last check failed: ANTHROPIC_API_KEY not set",
+   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "lastSuccess": null,
+   "sessions": []
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+name: Update rink times
+
+on:
+  schedule:
+    - cron: '17 9 * * *'   # daily, ~4-5am Eastern
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rink-times
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Unit tests
+        run: node --test rink-times/lib.test.mjs
+      - name: Scrape rinks
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node rink-times/scrape.mjs
+      - name: Commit changes
+        run: |
+          git config user.name "rink-times-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add rink-times/data
+          git diff --cached --quiet || git commit -m "chore: update rink times"
+          git push
