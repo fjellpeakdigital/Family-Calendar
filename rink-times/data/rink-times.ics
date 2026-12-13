@@ -6,138 +6,540 @@ X-WR-CALNAME:Seacoast Public Skate
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:somersworth-2026-12-13-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261213T140000Z
+DTEND:20261213T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-14-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261214T140000Z
+DTEND:20261214T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-15-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261215T140000Z
+DTEND:20261215T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-16-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261216T140000Z
+DTEND:20261216T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-17-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261217T140000Z
+DTEND:20261217T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-18-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261218T140000Z
+DTEND:20261218T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-19-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261219T140000Z
+DTEND:20261219T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-20-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261220T140000Z
+DTEND:20261220T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-21-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261221T140000Z
+DTEND:20261221T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-22-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261222T140000Z
+DTEND:20261222T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-23-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261223T140000Z
+DTEND:20261223T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-24-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261224T140000Z
+DTEND:20261224T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-25-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261225T140000Z
+DTEND:20261225T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-26-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261226T140000Z
+DTEND:20261226T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-27-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261227T140000Z
+DTEND:20261227T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-28-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261228T140000Z
+DTEND:20261228T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-29-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261229T140000Z
+DTEND:20261229T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-30-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261230T140000Z
+DTEND:20261230T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2026-12-31-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261231T140000Z
+DTEND:20261231T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2027-01-01-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270101T140000Z
+DTEND:20270101T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2027-01-02-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270102T140000Z
+DTEND:20270102T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2027-01-03-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270103T140000Z
+DTEND:20270103T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2027-01-04-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270104T140000Z
+DTEND:20270104T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2027-01-05-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270105T140000Z
+DTEND:20270105T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2027-01-06-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270106T140000Z
+DTEND:20270106T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2027-01-07-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270107T140000Z
+DTEND:20270107T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2027-01-08-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270108T140000Z
+DTEND:20270108T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:somersworth-2027-01-09-0900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270109T140000Z
+DTEND:20270109T213000Z
+SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
+LOCATION:Somersworth Lions Club Rink\, Somersworth\, NH
+URL:https://e-clubhouse.org/sites/somersworth/page-9.php
+DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\, 
+ 9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
+ ge.\nTimes are scraped automatically and can change - confirm with the ri
+ nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
 UID:churchill-2026-12-13-1345@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261213T184500Z
 DTEND:20261213T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-14-1400@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261214T190000Z
 DTEND:20261214T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-15-1400@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261215T190000Z
 DTEND:20261215T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-16-1400@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261216T190000Z
 DTEND:20261216T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-17-1200@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261217T170000Z
 DTEND:20261217T181500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-18-1400@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261218T190000Z
 DTEND:20261218T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-18-2000@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261219T010000Z
 DTEND:20261219T023000Z
 SUMMARY:FUN SKATE - TEEN - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-19-1315@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261219T181500Z
 DTEND:20261219T194500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-19-1745@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261219T224500Z
 DTEND:20261219T234500Z
 SUMMARY:FUN SKATE - FAMILY - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-19-2015@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261220T011500Z
 DTEND:20261220T024500Z
 SUMMARY:FUN SKATE - ALL AGES - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-20-1115@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261220T161500Z
 DTEND:20261220T174500Z
 SUMMARY:SKATE WITH SANTA - A FUN EVENT FOR THE LITTLES! - Churchill Rink a
@@ -145,177 +547,1562 @@ SUMMARY:SKATE WITH SANTA - A FUN EVENT FOR THE LITTLES! - Churchill Rink a
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-20-1345@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261220T184500Z
 DTEND:20261220T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-21-1400@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261221T190000Z
 DTEND:20261221T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-22-1400@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261222T190000Z
 DTEND:20261222T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-23-1400@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261223T190000Z
 DTEND:20261223T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-24-1200@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261224T170000Z
 DTEND:20261224T183000Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-26-1315@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261226T181500Z
 DTEND:20261226T194500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-26-1745@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261226T224500Z
 DTEND:20261226T234500Z
 SUMMARY:FUN SKATE - FAMILY - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-26-2015@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261227T011500Z
 DTEND:20261227T024500Z
 SUMMARY:FUN SKATE - ALL AGES - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-27-1345@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261227T184500Z
 DTEND:20261227T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-28-1330@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261228T183000Z
 DTEND:20261228T200000Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-29-1330@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261229T183000Z
 DTEND:20261229T200000Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-30-1330@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261230T183000Z
 DTEND:20261230T200000Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-31-1330@rink-times
-DTSTAMP:20261213T140147Z
+DTSTAMP:20261213T142332Z
 DTSTART:20261231T183000Z
 DTEND:20261231T200000Z
 SUMMARY:FUN SKATE - ALL AGES - Churchill Rink at Jackson’s Landing
 LOCATION:Churchill Rink at Jackson’s Landing\, Durham\, NH
 URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
  ckey-schedule
-DESCRIPTION:Times are scraped automatically and can change - confirm with 
- the rink.\nSource: https://www.churchillrink.org/page/show/1430862-live-p
- ublic-skating-hockey-schedule\nLast checked: 2026-12-13T14:01:47.458Z
+DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
+ e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
+ -13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-13-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261213T130000Z
+DTEND:20261214T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-14-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261214T130000Z
+DTEND:20261215T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-15-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261215T130000Z
+DTEND:20261216T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-16-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261216T130000Z
+DTEND:20261217T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-17-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261217T130000Z
+DTEND:20261218T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-18-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261218T130000Z
+DTEND:20261219T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-19-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261219T130000Z
+DTEND:20261220T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-20-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261220T130000Z
+DTEND:20261221T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-21-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261221T130000Z
+DTEND:20261222T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-22-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261222T130000Z
+DTEND:20261223T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-23-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261223T130000Z
+DTEND:20261224T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-24-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261224T130000Z
+DTEND:20261225T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-25-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261225T130000Z
+DTEND:20261226T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-26-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261226T130000Z
+DTEND:20261227T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-27-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261227T130000Z
+DTEND:20261228T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-28-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261228T130000Z
+DTEND:20261229T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-29-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261229T130000Z
+DTEND:20261230T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-30-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261230T130000Z
+DTEND:20261231T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2026-12-31-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261231T130000Z
+DTEND:20270101T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2027-01-01-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270101T130000Z
+DTEND:20270102T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2027-01-02-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270102T130000Z
+DTEND:20270103T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2027-01-03-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270103T130000Z
+DTEND:20270104T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2027-01-04-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270104T130000Z
+DTEND:20270105T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2027-01-05-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270105T130000Z
+DTEND:20270106T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2027-01-06-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270106T130000Z
+DTEND:20270107T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2027-01-07-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270107T130000Z
+DTEND:20270108T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2027-01-08-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270108T130000Z
+DTEND:20270109T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:kennebunk-2027-01-09-0800@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270109T130000Z
+DTEND:20270110T010000Z
+SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
+LOCATION:Waterhouse Center\, Kennebunk\, ME
+URL:https://kennebunkmaine.us/595
+DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
+ perature permitting. Bring your own skates.\nTimes are scraped automatica
+ lly and can change - confirm with the rink.\nSource: https://kennebunkmai
+ ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2026-12-13-1500@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2026-12-14-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261214T170000Z
+DTEND:20261214T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2026-12-15-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261215T170000Z
+DTEND:20261215T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2026-12-16-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2026-12-17-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261217T170000Z
+DTEND:20261217T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2026-12-18-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261218T170000Z
+DTEND:20261218T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2026-12-20-1500@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2026-12-21-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261221T170000Z
+DTEND:20261221T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2026-12-22-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261222T170000Z
+DTEND:20261222T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2026-12-23-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261223T170000Z
+DTEND:20261223T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2026-12-27-1500@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261227T200000Z
+DTEND:20261227T220000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2026-12-28-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261228T170000Z
+DTEND:20261228T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2026-12-29-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261229T170000Z
+DTEND:20261229T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2026-12-30-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261230T170000Z
+DTEND:20261230T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2027-01-03-1500@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270103T200000Z
+DTEND:20270103T220000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2027-01-04-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270104T170000Z
+DTEND:20270104T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2027-01-05-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270105T170000Z
+DTEND:20270105T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2027-01-06-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270106T170000Z
+DTEND:20270106T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2027-01-07-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270107T170000Z
+DTEND:20270107T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:haverhill-2027-01-08-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270108T170000Z
+DTEND:20270108T190000Z
+SUMMARY:Public skate - Veterans Memorial Skating Rink
+LOCATION:Veterans Memorial Skating Rink\, Haverhill\, MA
+URL:https://www.haverhillma.gov/parks-recreation-culture/recreation-depart
+ ment/veteran-s-memorial-skating-rink/
+DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
+  31 are "TBD" on the rink page\, so those days are left off. Closed Dec 2
+ 5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
+ change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
+ s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
+ k/\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-13-1730@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261213T223000Z
+DTEND:20261214T003000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
+ and Dec 25.\nTimes are scraped automatically and can change - confirm wit
+ h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
+ 14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-14-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261214T163000Z
+DTEND:20261214T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
+ 27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
+  can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
+ Last checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-15-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261215T163000Z
+DTEND:20261215T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
+ 27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
+  can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
+ Last checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-16-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261216T163000Z
+DTEND:20261216T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
+ 27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
+  can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
+ Last checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-17-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261217T163000Z
+DTEND:20261217T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
+ 27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
+  can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
+ Last checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-18-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261218T163000Z
+DTEND:20261218T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
+ 27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
+  can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
+ Last checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-19-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261219T163000Z
+DTEND:20261219T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
+ 27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
+  can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
+ Last checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-20-1730@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261220T223000Z
+DTEND:20261221T003000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
+ and Dec 25.\nTimes are scraped automatically and can change - confirm wit
+ h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
+ 14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-21-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261221T163000Z
+DTEND:20261221T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
+ 27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
+  can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
+ Last checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-22-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261222T163000Z
+DTEND:20261222T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
+ 27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
+  can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
+ Last checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-23-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261223T163000Z
+DTEND:20261223T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
+ 27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
+  can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
+ Last checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-24-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261224T163000Z
+DTEND:20261224T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
+ 27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
+  can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
+ Last checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-26-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261226T163000Z
+DTEND:20261226T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
+ 27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
+  can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
+ Last checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-27-1730@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261227T223000Z
+DTEND:20261228T003000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
+ and Dec 25.\nTimes are scraped automatically and can change - confirm wit
+ h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
+ 14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-28-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261228T163000Z
+DTEND:20261228T190000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (holiday hours)\nPosted hours for the 2026-27 season
+ . Closed Nov 26 and Dec 25.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://concordnh.gov/921\nLast chec
+ ked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-29-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261229T163000Z
+DTEND:20261229T190000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (holiday hours)\nPosted hours for the 2026-27 season
+ . Closed Nov 26 and Dec 25.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://concordnh.gov/921\nLast chec
+ ked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-30-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261230T163000Z
+DTEND:20261230T190000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (holiday hours)\nPosted hours for the 2026-27 season
+ . Closed Nov 26 and Dec 25.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://concordnh.gov/921\nLast chec
+ ked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2026-12-31-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261231T163000Z
+DTEND:20261231T190000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (holiday hours)\nPosted hours for the 2026-27 season
+ . Closed Nov 26 and Dec 25.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://concordnh.gov/921\nLast chec
+ ked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2027-01-01-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270101T163000Z
+DTEND:20270101T190000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7 (holiday hours)\nPosted hours for the 2026-27 season
+ . Closed Nov 26 and Dec 25.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://concordnh.gov/921\nLast chec
+ ked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2027-01-02-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270102T163000Z
+DTEND:20270102T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
+ and Dec 25.\nTimes are scraped automatically and can change - confirm wit
+ h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
+ 14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2027-01-03-1730@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270103T223000Z
+DTEND:20270104T003000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
+ and Dec 25.\nTimes are scraped automatically and can change - confirm wit
+ h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
+ 14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2027-01-04-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270104T163000Z
+DTEND:20270104T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
+ and Dec 25.\nTimes are scraped automatically and can change - confirm wit
+ h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
+ 14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2027-01-05-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270105T163000Z
+DTEND:20270105T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
+ and Dec 25.\nTimes are scraped automatically and can change - confirm wit
+ h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
+ 14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2027-01-06-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270106T163000Z
+DTEND:20270106T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
+ and Dec 25.\nTimes are scraped automatically and can change - confirm wit
+ h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
+ 14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2027-01-07-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270107T163000Z
+DTEND:20270107T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
+ and Dec 25.\nTimes are scraped automatically and can change - confirm wit
+ h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
+ 14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2027-01-08-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270108T163000Z
+DTEND:20270108T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
+ and Dec 25.\nTimes are scraped automatically and can change - confirm wit
+ h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
+ 14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:concord-2027-01-09-1130@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270109T163000Z
+DTEND:20270109T180000Z
+SUMMARY:Public skate - Everett Arena
+LOCATION:Everett Arena\, Concord\, NH
+URL:https://concordnh.gov/921
+DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
+ and Dec 25.\nTimes are scraped automatically and can change - confirm wit
+ h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
+ 14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-13-1400@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261213T190000Z
+DTEND:20261213T203000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
+ \, "subject to change". Season end date is not posted\; hours here expire
+  Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
+ ally and can change - confirm with the rink.\nSource: https://merrillfaya
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-14-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261214T170000Z
+DTEND:20261214T180000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
+ e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
+ sions.\nTimes are scraped automatically and can change - confirm with the
+  rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
+ ecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-15-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261215T170000Z
+DTEND:20261215T180000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
+ e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
+ sions.\nTimes are scraped automatically and can change - confirm with the
+  rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
+ ecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-17-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261217T170000Z
+DTEND:20261217T180000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
+ e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
+ sions.\nTimes are scraped automatically and can change - confirm with the
+  rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
+ ecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-18-1900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261219T000000Z
+DTEND:20261219T013000Z
+SUMMARY:Meltdown public skate (lights/DJ) - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $15\n2026-27 times\, "subject to change". Season end da
+ te is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime se
+ ssions.\nTimes are scraped automatically and can change - confirm with th
+ e rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-19-1400@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261219T190000Z
+DTEND:20261219T203000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
+ \, "subject to change". Season end date is not posted\; hours here expire
+  Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
+ ally and can change - confirm with the rink.\nSource: https://merrillfaya
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-20-1400@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261220T190000Z
+DTEND:20261220T203000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
+ \, "subject to change". Season end date is not posted\; hours here expire
+  Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
+ ally and can change - confirm with the rink.\nSource: https://merrillfaya
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-21-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261221T170000Z
+DTEND:20261221T180000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
+ e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
+ sions.\nTimes are scraped automatically and can change - confirm with the
+  rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
+ ecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-22-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261222T170000Z
+DTEND:20261222T180000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
+ e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
+ sions.\nTimes are scraped automatically and can change - confirm with the
+  rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
+ ecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-24-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261224T170000Z
+DTEND:20261224T180000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
+ e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
+ sions.\nTimes are scraped automatically and can change - confirm with the
+  rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
+ ecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-25-1900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261226T000000Z
+DTEND:20261226T013000Z
+SUMMARY:Meltdown public skate (lights/DJ) - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $15\n2026-27 times\, "subject to change". Season end da
+ te is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime se
+ ssions.\nTimes are scraped automatically and can change - confirm with th
+ e rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-26-1400@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261226T190000Z
+DTEND:20261226T203000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
+ \, "subject to change". Season end date is not posted\; hours here expire
+  Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
+ ally and can change - confirm with the rink.\nSource: https://merrillfaya
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-27-1400@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261227T190000Z
+DTEND:20261227T203000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
+ \, "subject to change". Season end date is not posted\; hours here expire
+  Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
+ ally and can change - confirm with the rink.\nSource: https://merrillfaya
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-28-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261228T170000Z
+DTEND:20261228T180000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
+ e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
+ sions.\nTimes are scraped automatically and can change - confirm with the
+  rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
+ ecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-29-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261229T170000Z
+DTEND:20261229T180000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
+ e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
+ sions.\nTimes are scraped automatically and can change - confirm with the
+  rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
+ ecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2026-12-31-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20261231T170000Z
+DTEND:20261231T180000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
+ e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
+ sions.\nTimes are scraped automatically and can change - confirm with the
+  rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
+ ecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2027-01-01-1900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270102T000000Z
+DTEND:20270102T013000Z
+SUMMARY:Meltdown public skate (lights/DJ) - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $15\n2026-27 times\, "subject to change". Season end da
+ te is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime se
+ ssions.\nTimes are scraped automatically and can change - confirm with th
+ e rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2027-01-02-1400@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270102T190000Z
+DTEND:20270102T203000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
+ \, "subject to change". Season end date is not posted\; hours here expire
+  Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
+ ally and can change - confirm with the rink.\nSource: https://merrillfaya
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2027-01-03-1400@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270103T190000Z
+DTEND:20270103T203000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
+ \, "subject to change". Season end date is not posted\; hours here expire
+  Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
+ ally and can change - confirm with the rink.\nSource: https://merrillfaya
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2027-01-04-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270104T170000Z
+DTEND:20270104T180000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
+ e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
+ sions.\nTimes are scraped automatically and can change - confirm with the
+  rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
+ ecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2027-01-05-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270105T170000Z
+DTEND:20270105T180000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
+ e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
+ sions.\nTimes are scraped automatically and can change - confirm with the
+  rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
+ ecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2027-01-07-1200@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270107T170000Z
+DTEND:20270107T180000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
+ e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
+ sions.\nTimes are scraped automatically and can change - confirm with the
+  rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
+ ecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2027-01-08-1900@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270109T000000Z
+DTEND:20270109T013000Z
+SUMMARY:Meltdown public skate (lights/DJ) - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $15\n2026-27 times\, "subject to change". Season end da
+ te is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime se
+ ssions.\nTimes are scraped automatically and can change - confirm with th
+ e rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast c
+ hecked: 2026-12-13T14:23:32.377Z
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-fay-2027-01-09-1400@rink-times
+DTSTAMP:20261213T142332Z
+DTSTART:20270109T190000Z
+DTEND:20270109T203000Z
+SUMMARY:Public skate - Merrill Fay Arena
+LOCATION:Merrill Fay Arena\, Laconia\, NH
+URL:https://merrillfayarena.com/pages/public-skating
+DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
+ \, "subject to change". Season end date is not posted\; hours here expire
+  Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
+ ally and can change - confirm with the rink.\nSource: https://merrillfaya
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
 END:VEVENT
 END:VCALENDAR

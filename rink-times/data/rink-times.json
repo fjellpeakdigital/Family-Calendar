@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T14:01:47.458Z",
+ "generatedAt": "2026-12-13T14:23:32.377Z",
  "rinks": [
   {
    "id": "dover",
    "name": "Dover Ice Arena",
    "town": "Dover, NH",
    "url": "https://www.dover.nh.gov/government/city-operations/recreation/arena/public-skate/",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "status": "manual",
+   "note": "Last check failed: Times are not in the page text (likely a PDF or image).",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -17,9 +17,9 @@
    "name": "The Rinks at Exeter",
    "town": "Exeter, NH",
    "url": "https://www.therinksatexeter.com/public-skate-static",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "status": "manual",
+   "note": "Last check failed: Times are in an embedded calendar, not the page text.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -28,9 +28,9 @@
    "name": "Rochester Arena",
    "town": "Rochester, NH",
    "url": "https://www.rochesternh.gov/rochester-recreation-arena/pages/arena-programs",
-   "status": "failed",
-   "note": "Last check failed: HTTP 403",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "status": "manual",
+   "note": "Last check failed: Site returns 403 to scripts.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -39,20 +39,217 @@
    "name": "Somersworth Lions Club Rink",
    "town": "Somersworth, NH",
    "url": "https://e-clubhouse.org/sites/somersworth/page-9.php",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
-   "lastSuccess": null,
-   "sessions": []
+   "status": "ok",
+   "note": "Volunteer-run outdoor pond, 9am-4:30pm when the ice is safe. Closures are posted on their Facebook page.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastSuccess": "2026-12-13T14:23:32.377Z",
+   "sessions": [
+    {
+     "date": "2026-12-13",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-14",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-15",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-17",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-18",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-19",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-20",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-21",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-22",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-23",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-24",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-25",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-26",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-27",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-28",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-29",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-30",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2026-12-31",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2027-01-01",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2027-01-02",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2027-01-03",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2027-01-04",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2027-01-05",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2027-01-06",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2027-01-07",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2027-01-08",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    },
+    {
+     "date": "2027-01-09",
+     "start": "09:00",
+     "end": "16:30",
+     "title": "Public skate (outdoor pond, free)",
+     "price": "Free (donations welcome)"
+    }
+   ]
   },
   {
    "id": "unh",
    "name": "UNH Whittemore Center",
    "town": "Durham, NH",
    "url": "https://campusrec.unh.edu/programs/open-skate-stick-puck",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "status": "manual",
+   "note": "Last check failed: Public skate dates are in an embedded calendar.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -62,9 +259,9 @@
    "town": "Durham, NH",
    "url": "https://www.churchillrink.org/page/show/1430862-live-public-skating-hockey-schedule",
    "status": "ok",
-   "note": "",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
-   "lastSuccess": "2026-12-13T14:01:47.458Z",
+   "note": "Current month only.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastSuccess": "2026-12-13T14:23:32.377Z",
    "sessions": [
     {
      "date": "2026-12-13",
@@ -241,9 +438,9 @@
    "name": "Labrie Family Skate at Puddle Dock Pond",
    "town": "Portsmouth, NH",
    "url": "https://www.strawberybanke.org/skate",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "status": "manual",
+   "note": "Last check failed: Weekly ticketed schedule published each Sunday as an image/embed.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -252,9 +449,9 @@
    "name": "Stratham Hill Park Rink",
    "town": "Stratham, NH",
    "url": "https://www.strathamnh.gov/departments/parks_recreation/stratham_hill_park/nicerink_skating_rink.php",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "status": "manual",
+   "note": "Last check failed: Outdoor NiceRink with no posted hours (open during park hours, weather permitting).",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -263,9 +460,9 @@
    "name": "Henry Graf Jr. Rink",
    "town": "Newburyport, MA",
    "url": "https://fmcicesports.com/rink/newburyport-henry-graf-jr-memorial-rink",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "status": "manual",
+   "note": "Last check failed: Page only shows today's schedule, not future days.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -274,31 +471,369 @@
    "name": "Waterhouse Center",
    "town": "Kennebunk, ME",
    "url": "https://kennebunkmaine.us/595",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
-   "lastSuccess": null,
-   "sessions": []
+   "status": "ok",
+   "note": "Outdoor rink open 8am-8pm daily, weather and temperature permitting. Bring your own skates.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastSuccess": "2026-12-13T14:23:32.377Z",
+   "sessions": [
+    {
+     "date": "2026-12-13",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-14",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-15",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-17",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-18",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-19",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-20",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-21",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-22",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-23",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-24",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-25",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-26",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-27",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-28",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-29",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-30",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2026-12-31",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2027-01-01",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2027-01-02",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2027-01-03",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2027-01-04",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2027-01-05",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2027-01-06",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2027-01-07",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2027-01-08",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    },
+    {
+     "date": "2027-01-09",
+     "start": "08:00",
+     "end": "20:00",
+     "title": "Public skate (outdoor, free)",
+     "price": "Free"
+    }
+   ]
   },
   {
    "id": "haverhill",
    "name": "Veterans Memorial Skating Rink",
    "town": "Haverhill, MA",
    "url": "https://www.haverhillma.gov/parks-recreation-culture/recreation-department/veteran-s-memorial-skating-rink/",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
-   "lastSuccess": null,
-   "sessions": []
+   "status": "ok",
+   "note": "Hours on Dec 24 and Dec 31 are \"TBD\" on the rink page, so those days are left off. Closed Dec 25 and Jan 1. Subject to change.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastSuccess": "2026-12-13T14:23:32.377Z",
+   "sessions": [
+    {
+     "date": "2026-12-13",
+     "start": "15:00",
+     "end": "17:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2026-12-14",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2026-12-15",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2026-12-17",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2026-12-18",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2026-12-20",
+     "start": "15:00",
+     "end": "17:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2026-12-21",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2026-12-22",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2026-12-23",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2026-12-27",
+     "start": "15:00",
+     "end": "17:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2026-12-28",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2026-12-29",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2026-12-30",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2027-01-03",
+     "start": "15:00",
+     "end": "17:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2027-01-04",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2027-01-05",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2027-01-06",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2027-01-07",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "date": "2027-01-08",
+     "start": "12:00",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$1 child (under 13), $3 adult"
+    }
+   ]
   },
   {
    "id": "biddeford",
    "name": "Biddeford Ice Arena",
    "town": "Biddeford, ME",
    "url": "https://biddefordarena.com/public-skating",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "status": "manual",
+   "note": "Last check failed: Public skate is \"limited\"; call (207) 283-0615.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -307,20 +842,210 @@
    "name": "Everett Arena",
    "town": "Concord, NH",
    "url": "https://concordnh.gov/921",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
-   "lastSuccess": null,
-   "sessions": []
+   "status": "ok",
+   "note": "Posted hours for the 2026-27 season. Closed Nov 26 and Dec 25.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastSuccess": "2026-12-13T14:23:32.377Z",
+   "sessions": [
+    {
+     "date": "2026-12-13",
+     "start": "17:30",
+     "end": "19:30",
+     "title": "Public skate",
+     "price": "$7"
+    },
+    {
+     "date": "2026-12-14",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7 (free 65+ and 3 & under)"
+    },
+    {
+     "date": "2026-12-15",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7 (free 65+ and 3 & under)"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7 (free 65+ and 3 & under)"
+    },
+    {
+     "date": "2026-12-17",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7 (free 65+ and 3 & under)"
+    },
+    {
+     "date": "2026-12-18",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7 (free 65+ and 3 & under)"
+    },
+    {
+     "date": "2026-12-19",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7 (free 65+ and 3 & under)"
+    },
+    {
+     "date": "2026-12-20",
+     "start": "17:30",
+     "end": "19:30",
+     "title": "Public skate",
+     "price": "$7"
+    },
+    {
+     "date": "2026-12-21",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7 (free 65+ and 3 & under)"
+    },
+    {
+     "date": "2026-12-22",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7 (free 65+ and 3 & under)"
+    },
+    {
+     "date": "2026-12-23",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7 (free 65+ and 3 & under)"
+    },
+    {
+     "date": "2026-12-24",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7 (free 65+ and 3 & under)"
+    },
+    {
+     "date": "2026-12-26",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7 (free 65+ and 3 & under)"
+    },
+    {
+     "date": "2026-12-27",
+     "start": "17:30",
+     "end": "19:30",
+     "title": "Public skate",
+     "price": "$7"
+    },
+    {
+     "date": "2026-12-28",
+     "start": "11:30",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$7 (holiday hours)"
+    },
+    {
+     "date": "2026-12-29",
+     "start": "11:30",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$7 (holiday hours)"
+    },
+    {
+     "date": "2026-12-30",
+     "start": "11:30",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$7 (holiday hours)"
+    },
+    {
+     "date": "2026-12-31",
+     "start": "11:30",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$7 (holiday hours)"
+    },
+    {
+     "date": "2027-01-01",
+     "start": "11:30",
+     "end": "14:00",
+     "title": "Public skate",
+     "price": "$7 (holiday hours)"
+    },
+    {
+     "date": "2027-01-02",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7"
+    },
+    {
+     "date": "2027-01-03",
+     "start": "17:30",
+     "end": "19:30",
+     "title": "Public skate",
+     "price": "$7"
+    },
+    {
+     "date": "2027-01-04",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7"
+    },
+    {
+     "date": "2027-01-05",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7"
+    },
+    {
+     "date": "2027-01-06",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7"
+    },
+    {
+     "date": "2027-01-07",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7"
+    },
+    {
+     "date": "2027-01-08",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7"
+    },
+    {
+     "date": "2027-01-09",
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$7"
+    }
+   ]
   },
   {
    "id": "wolfeboro",
    "name": "Pop Whalen Ice and Arts Center",
    "town": "Wolfeboro, NH",
    "url": "https://www.wolfeboronh.us/node/668",
-   "status": "failed",
-   "note": "Last check failed: HTTP 404",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "status": "manual",
+   "note": "Last check failed: The link on the Seacoast page returns 404.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -329,20 +1054,189 @@
    "name": "Merrill Fay Arena",
    "town": "Laconia, NH",
    "url": "https://merrillfayarena.com/pages/public-skating",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
-   "lastSuccess": null,
-   "sessions": []
+   "status": "ok",
+   "note": "2026-27 times, \"subject to change\". Season end date is not posted; hours here expire Mar 31, 2027. No Wed/Fri daytime sessions.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastSuccess": "2026-12-13T14:23:32.377Z",
+   "sessions": [
+    {
+     "date": "2026-12-13",
+     "start": "14:00",
+     "end": "15:30",
+     "title": "Public skate",
+     "price": "$6 (5 & under free, senior/military $3)"
+    },
+    {
+     "date": "2026-12-14",
+     "start": "12:00",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$6"
+    },
+    {
+     "date": "2026-12-15",
+     "start": "12:00",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$6"
+    },
+    {
+     "date": "2026-12-17",
+     "start": "12:00",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$6"
+    },
+    {
+     "date": "2026-12-18",
+     "start": "19:00",
+     "end": "20:30",
+     "title": "Meltdown public skate (lights/DJ)",
+     "price": "$15"
+    },
+    {
+     "date": "2026-12-19",
+     "start": "14:00",
+     "end": "15:30",
+     "title": "Public skate",
+     "price": "$6 (5 & under free, senior/military $3)"
+    },
+    {
+     "date": "2026-12-20",
+     "start": "14:00",
+     "end": "15:30",
+     "title": "Public skate",
+     "price": "$6 (5 & under free, senior/military $3)"
+    },
+    {
+     "date": "2026-12-21",
+     "start": "12:00",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$6"
+    },
+    {
+     "date": "2026-12-22",
+     "start": "12:00",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$6"
+    },
+    {
+     "date": "2026-12-24",
+     "start": "12:00",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$6"
+    },
+    {
+     "date": "2026-12-25",
+     "start": "19:00",
+     "end": "20:30",
+     "title": "Meltdown public skate (lights/DJ)",
+     "price": "$15"
+    },
+    {
+     "date": "2026-12-26",
+     "start": "14:00",
+     "end": "15:30",
+     "title": "Public skate",
+     "price": "$6 (5 & under free, senior/military $3)"
+    },
+    {
+     "date": "2026-12-27",
+     "start": "14:00",
+     "end": "15:30",
+     "title": "Public skate",
+     "price": "$6 (5 & under free, senior/military $3)"
+    },
+    {
+     "date": "2026-12-28",
+     "start": "12:00",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$6"
+    },
+    {
+     "date": "2026-12-29",
+     "start": "12:00",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$6"
+    },
+    {
+     "date": "2026-12-31",
+     "start": "12:00",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$6"
+    },
+    {
+     "date": "2027-01-01",
+     "start": "19:00",
+     "end": "20:30",
+     "title": "Meltdown public skate (lights/DJ)",
+     "price": "$15"
+    },
+    {
+     "date": "2027-01-02",
+     "start": "14:00",
+     "end": "15:30",
+     "title": "Public skate",
+     "price": "$6 (5 & under free, senior/military $3)"
+    },
+    {
+     "date": "2027-01-03",
+     "start": "14:00",
+     "end": "15:30",
+     "title": "Public skate",
+     "price": "$6 (5 & under free, senior/military $3)"
+    },
+    {
+     "date": "2027-01-04",
+     "start": "12:00",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$6"
+    },
+    {
+     "date": "2027-01-05",
+     "start": "12:00",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$6"
+    },
+    {
+     "date": "2027-01-07",
+     "start": "12:00",
+     "end": "13:00",
+     "title": "Public skate",
+     "price": "$6"
+    },
+    {
+     "date": "2027-01-08",
+     "start": "19:00",
+     "end": "20:30",
+     "title": "Meltdown public skate (lights/DJ)",
+     "price": "$15"
+    },
+    {
+     "date": "2027-01-09",
+     "start": "14:00",
+     "end": "15:30",
+     "title": "Public skate",
+     "price": "$6 (5 & under free, senior/military $3)"
+    }
+   ]
   },
   {
    "id": "manchester",
    "name": "JFK Memorial Coliseum",
    "town": "Manchester, NH",
    "url": "https://www.manchesternh.gov/Mobile-App/City-Places/Item/16241",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "status": "manual",
+   "note": "Last check failed: Page gives days only (Tue/Thu mornings, Sat/Sun afternoons), no times.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -351,9 +1245,9 @@
    "name": "Scarborough Skating Ponds",
    "town": "Scarborough, ME",
    "url": "https://www.scarboroughmaine.org/departments/community-services/beaches-parks-trails/skating-ponds",
-   "status": "failed",
-   "note": "Last check failed: HTTP 403",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "status": "manual",
+   "note": "Last check failed: Site returns 403 to scripts.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -362,9 +1256,9 @@
    "name": "McVann-O’Keefe Memorial Skating Rink",
    "town": "Peabody, MA",
    "url": "https://www.peabody-ma.gov/skatingrink",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "status": "manual",
+   "note": "Last check failed: Public skate times are not on the page.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -373,9 +1267,9 @@
    "name": "Breakaway Ice Center",
    "town": "Tewksbury, MA",
    "url": "https://www.breakawayicecenter.com/stick-practice/",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "status": "manual",
+   "note": "Last check failed: Page only covers stick & puck (booked through DaySmart).",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -384,9 +1278,9 @@
    "name": "Troubh Ice Arena",
    "town": "Portland, ME",
    "url": "https://portlandme.myrec.com/info/facilities/details.aspx?FacilityID=14745",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "status": "manual",
+   "note": "Last check failed: Times load via JavaScript.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -395,9 +1289,9 @@
    "name": "Thompson’s Point Rink",
    "town": "Portland, ME",
    "url": "https://www.thompsonspoint.com/therink",
-   "status": "no-key",
-   "note": "Last check failed: ANTHROPIC_API_KEY not set",
-   "lastChecked": "2026-12-13T14:01:47.458Z",
+   "status": "manual",
+   "note": "Last check failed: Times load via JavaScript.",
+   "lastChecked": "2026-12-13T14:23:32.377Z",
    "lastSuccess": null,
    "sessions": []
   }

@@ -1,149 +1,405 @@
 [
-  {
-    "id": "dover",
-    "name": "Dover Ice Arena",
-    "town": "Dover, NH",
-    "url": "https://www.dover.nh.gov/government/city-operations/recreation/arena/public-skate/",
-    "parser": "llm"
-  },
-  {
-    "id": "exeter",
-    "name": "The Rinks at Exeter",
-    "town": "Exeter, NH",
-    "url": "https://www.therinksatexeter.com/public-skate-static",
-    "parser": "llm"
-  },
-  {
-    "id": "rochester",
-    "name": "Rochester Arena",
-    "town": "Rochester, NH",
-    "url": "https://www.rochesternh.gov/rochester-recreation-arena/pages/arena-programs",
-    "parser": "llm"
-  },
-  {
-    "id": "somersworth",
-    "name": "Somersworth Lions Club Rink",
-    "town": "Somersworth, NH",
-    "url": "https://e-clubhouse.org/sites/somersworth/page-9.php",
-    "parser": "llm"
-  },
-  {
-    "id": "unh",
-    "name": "UNH Whittemore Center",
-    "town": "Durham, NH",
-    "url": "https://campusrec.unh.edu/programs/open-skate-stick-puck",
-    "parser": "llm"
-  },
-  {
-    "id": "churchill",
-    "name": "Churchill Rink at Jackson’s Landing",
-    "town": "Durham, NH",
-    "url": "https://www.churchillrink.org/page/show/1430862-live-public-skating-hockey-schedule",
-    "parser": "churchill"
-  },
-  {
-    "id": "strawbery-banke",
-    "name": "Labrie Family Skate at Puddle Dock Pond",
-    "town": "Portsmouth, NH",
-    "url": "https://www.strawberybanke.org/skate",
-    "parser": "llm"
-  },
-  {
-    "id": "stratham",
-    "name": "Stratham Hill Park Rink",
-    "town": "Stratham, NH",
-    "url": "https://www.strathamnh.gov/departments/parks_recreation/stratham_hill_park/nicerink_skating_rink.php",
-    "parser": "llm"
-  },
-  {
-    "id": "newburyport",
-    "name": "Henry Graf Jr. Rink",
-    "town": "Newburyport, MA",
-    "url": "https://fmcicesports.com/rink/newburyport-henry-graf-jr-memorial-rink",
-    "parser": "llm"
-  },
-  {
-    "id": "kennebunk",
-    "name": "Waterhouse Center",
-    "town": "Kennebunk, ME",
-    "url": "https://kennebunkmaine.us/595",
-    "parser": "llm"
-  },
-  {
-    "id": "haverhill",
-    "name": "Veterans Memorial Skating Rink",
-    "town": "Haverhill, MA",
-    "url": "https://www.haverhillma.gov/parks-recreation-culture/recreation-department/veteran-s-memorial-skating-rink/",
-    "parser": "llm"
-  },
-  {
-    "id": "biddeford",
-    "name": "Biddeford Ice Arena",
-    "town": "Biddeford, ME",
-    "url": "https://biddefordarena.com/public-skating",
-    "parser": "llm"
-  },
-  {
-    "id": "concord",
-    "name": "Everett Arena",
-    "town": "Concord, NH",
-    "url": "https://concordnh.gov/921",
-    "parser": "llm"
-  },
-  {
-    "id": "wolfeboro",
-    "name": "Pop Whalen Ice and Arts Center",
-    "town": "Wolfeboro, NH",
-    "url": "https://www.wolfeboronh.us/node/668",
-    "parser": "llm"
-  },
-  {
-    "id": "merrill-fay",
-    "name": "Merrill Fay Arena",
-    "town": "Laconia, NH",
-    "url": "https://merrillfayarena.com/pages/public-skating",
-    "parser": "llm"
-  },
-  {
-    "id": "manchester",
-    "name": "JFK Memorial Coliseum",
-    "town": "Manchester, NH",
-    "url": "https://www.manchesternh.gov/Mobile-App/City-Places/Item/16241",
-    "parser": "llm"
-  },
-  {
-    "id": "scarborough",
-    "name": "Scarborough Skating Ponds",
-    "town": "Scarborough, ME",
-    "url": "https://www.scarboroughmaine.org/departments/community-services/beaches-parks-trails/skating-ponds",
-    "parser": "llm"
-  },
-  {
-    "id": "peabody",
-    "name": "McVann-O’Keefe Memorial Skating Rink",
-    "town": "Peabody, MA",
-    "url": "https://www.peabody-ma.gov/skatingrink",
-    "parser": "llm"
-  },
-  {
-    "id": "breakaway",
-    "name": "Breakaway Ice Center",
-    "town": "Tewksbury, MA",
-    "url": "https://www.breakawayicecenter.com/stick-practice/",
-    "parser": "llm"
-  },
-  {
-    "id": "portland",
-    "name": "Troubh Ice Arena",
-    "town": "Portland, ME",
-    "url": "https://portlandme.myrec.com/info/facilities/details.aspx?FacilityID=14745",
-    "parser": "llm"
-  },
-  {
-    "id": "thompsons-point",
-    "name": "Thompson’s Point Rink",
-    "town": "Portland, ME",
-    "url": "https://www.thompsonspoint.com/therink",
-    "parser": "llm"
+ {
+  "id": "dover",
+  "name": "Dover Ice Arena",
+  "town": "Dover, NH",
+  "url": "https://www.dover.nh.gov/government/city-operations/recreation/arena/public-skate/",
+  "parser": "none",
+  "reason": "Times are not in the page text (likely a PDF or image)."
+ },
+ {
+  "id": "exeter",
+  "name": "The Rinks at Exeter",
+  "town": "Exeter, NH",
+  "url": "https://www.therinksatexeter.com/public-skate-static",
+  "parser": "none",
+  "reason": "Times are in an embedded calendar, not the page text."
+ },
+ {
+  "id": "rochester",
+  "name": "Rochester Arena",
+  "town": "Rochester, NH",
+  "url": "https://www.rochesternh.gov/rochester-recreation-arena/pages/arena-programs",
+  "parser": "none",
+  "reason": "Site returns 403 to scripts."
+ },
+ {
+  "id": "somersworth",
+  "name": "Somersworth Lions Club Rink",
+  "town": "Somersworth, NH",
+  "url": "https://e-clubhouse.org/sites/somersworth/page-9.php",
+  "parser": "static",
+  "checked": "2026-12-13",
+  "expires": "2027-03-15",
+  "rules": {
+   "weekly": [
+    {
+     "days": [
+      "SU",
+      "MO",
+      "TU",
+      "WE",
+      "TH",
+      "FR",
+      "SA"
+     ],
+     "start": "09:00",
+     "end": "16:30",
+     "label": "Public skate (outdoor pond, free)",
+     "from": null,
+     "until": "2027-03-15",
+     "price": "Free (donations welcome)"
+    }
+   ],
+   "note": "Volunteer-run outdoor pond, 9am-4:30pm when the ice is safe. Closures are posted on their Facebook page."
   }
+ },
+ {
+  "id": "unh",
+  "name": "UNH Whittemore Center",
+  "town": "Durham, NH",
+  "url": "https://campusrec.unh.edu/programs/open-skate-stick-puck",
+  "parser": "none",
+  "reason": "Public skate dates are in an embedded calendar."
+ },
+ {
+  "id": "churchill",
+  "name": "Churchill Rink at Jackson’s Landing",
+  "town": "Durham, NH",
+  "url": "https://www.churchillrink.org/page/show/1430862-live-public-skating-hockey-schedule",
+  "parser": "churchill"
+ },
+ {
+  "id": "strawbery-banke",
+  "name": "Labrie Family Skate at Puddle Dock Pond",
+  "town": "Portsmouth, NH",
+  "url": "https://www.strawberybanke.org/skate",
+  "parser": "none",
+  "reason": "Weekly ticketed schedule published each Sunday as an image/embed."
+ },
+ {
+  "id": "stratham",
+  "name": "Stratham Hill Park Rink",
+  "town": "Stratham, NH",
+  "url": "https://www.strathamnh.gov/departments/parks_recreation/stratham_hill_park/nicerink_skating_rink.php",
+  "parser": "none",
+  "reason": "Outdoor NiceRink with no posted hours (open during park hours, weather permitting)."
+ },
+ {
+  "id": "newburyport",
+  "name": "Henry Graf Jr. Rink",
+  "town": "Newburyport, MA",
+  "url": "https://fmcicesports.com/rink/newburyport-henry-graf-jr-memorial-rink",
+  "parser": "none",
+  "reason": "Page only shows today's schedule, not future days."
+ },
+ {
+  "id": "kennebunk",
+  "name": "Waterhouse Center",
+  "town": "Kennebunk, ME",
+  "url": "https://kennebunkmaine.us/595",
+  "parser": "static",
+  "checked": "2026-12-13",
+  "expires": "2027-03-31",
+  "rules": {
+   "weekly": [
+    {
+     "days": [
+      "SU",
+      "MO",
+      "TU",
+      "WE",
+      "TH",
+      "FR",
+      "SA"
+     ],
+     "start": "08:00",
+     "end": "20:00",
+     "label": "Public skate (outdoor, free)",
+     "from": null,
+     "until": "2027-03-31",
+     "price": "Free"
+    }
+   ],
+   "note": "Outdoor rink open 8am-8pm daily, weather and temperature permitting. Bring your own skates."
+  }
+ },
+ {
+  "id": "haverhill",
+  "name": "Veterans Memorial Skating Rink",
+  "town": "Haverhill, MA",
+  "url": "https://www.haverhillma.gov/parks-recreation-culture/recreation-department/veteran-s-memorial-skating-rink/",
+  "parser": "static",
+  "checked": "2026-12-13",
+  "expires": "2027-04-16",
+  "rules": {
+   "weekly": [
+    {
+     "days": [
+      "SU",
+      "MO",
+      "TU",
+      "WE",
+      "TH",
+      "FR"
+     ],
+     "start": "15:00",
+     "end": "17:00",
+     "label": "Public skate",
+     "from": "2026-09-13",
+     "until": "2026-11-29",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "days": [
+      "SU"
+     ],
+     "start": "15:00",
+     "end": "17:00",
+     "label": "Public skate",
+     "from": "2026-11-30",
+     "until": "2027-03-07",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "days": [
+      "MO",
+      "TU",
+      "WE",
+      "TH",
+      "FR"
+     ],
+     "start": "12:00",
+     "end": "14:00",
+     "label": "Public skate",
+     "from": "2026-11-30",
+     "until": "2027-03-07",
+     "price": "$1 child (under 13), $3 adult"
+    },
+    {
+     "days": [
+      "SU",
+      "MO",
+      "TU",
+      "WE",
+      "TH",
+      "FR"
+     ],
+     "start": "15:00",
+     "end": "17:00",
+     "label": "Public skate",
+     "from": "2027-03-08",
+     "until": "2027-04-15",
+     "price": "$1 child (under 13), $3 adult"
+    }
+   ],
+   "closed": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "note": "Hours on Dec 24 and Dec 31 are \"TBD\" on the rink page, so those days are left off. Closed Dec 25 and Jan 1. Subject to change."
+  }
+ },
+ {
+  "id": "biddeford",
+  "name": "Biddeford Ice Arena",
+  "town": "Biddeford, ME",
+  "url": "https://biddefordarena.com/public-skating",
+  "parser": "none",
+  "reason": "Public skate is \"limited\"; call (207) 283-0615."
+ },
+ {
+  "id": "concord",
+  "name": "Everett Arena",
+  "town": "Concord, NH",
+  "url": "https://concordnh.gov/921",
+  "parser": "static",
+  "checked": "2026-12-13",
+  "expires": "2027-03-13",
+  "rules": {
+   "weekly": [
+    {
+     "days": [
+      "MO",
+      "TU",
+      "WE",
+      "TH",
+      "FR",
+      "SA"
+     ],
+     "start": "11:30",
+     "end": "13:00",
+     "label": "Public skate",
+     "from": "2026-09-08",
+     "until": "2026-12-27",
+     "price": "$7 (free 65+ and 3 & under)"
+    },
+    {
+     "days": [
+      "MO",
+      "TU",
+      "WE",
+      "TH",
+      "FR"
+     ],
+     "start": "11:30",
+     "end": "14:00",
+     "label": "Public skate",
+     "from": "2026-12-28",
+     "until": "2027-01-01",
+     "price": "$7 (holiday hours)"
+    },
+    {
+     "days": [
+      "MO",
+      "TU",
+      "WE",
+      "TH",
+      "FR"
+     ],
+     "start": "11:30",
+     "end": "13:00",
+     "label": "Public skate",
+     "from": "2027-01-02",
+     "until": "2027-03-12",
+     "price": "$7"
+    },
+    {
+     "days": [
+      "SA"
+     ],
+     "start": "11:30",
+     "end": "13:00",
+     "label": "Public skate",
+     "from": "2027-01-02",
+     "until": "2027-02-27",
+     "price": "$7"
+    },
+    {
+     "days": [
+      "SU"
+     ],
+     "start": "17:30",
+     "end": "19:30",
+     "label": "Public skate",
+     "from": "2026-09-08",
+     "until": "2027-03-07",
+     "price": "$7"
+    }
+   ],
+   "closed": [
+    "2026-11-26",
+    "2026-12-25"
+   ],
+   "note": "Posted hours for the 2026-27 season. Closed Nov 26 and Dec 25."
+  }
+ },
+ {
+  "id": "wolfeboro",
+  "name": "Pop Whalen Ice and Arts Center",
+  "town": "Wolfeboro, NH",
+  "url": "https://www.wolfeboronh.us/node/668",
+  "parser": "none",
+  "reason": "The link on the Seacoast page returns 404."
+ },
+ {
+  "id": "merrill-fay",
+  "name": "Merrill Fay Arena",
+  "town": "Laconia, NH",
+  "url": "https://merrillfayarena.com/pages/public-skating",
+  "parser": "static",
+  "checked": "2026-12-13",
+  "expires": "2027-03-31",
+  "rules": {
+   "weekly": [
+    {
+     "days": [
+      "SA",
+      "SU"
+     ],
+     "start": "14:00",
+     "end": "15:30",
+     "label": "Public skate",
+     "from": "2026-09-19",
+     "until": null,
+     "price": "$6 (5 & under free, senior/military $3)"
+    },
+    {
+     "days": [
+      "MO",
+      "TU",
+      "TH"
+     ],
+     "start": "12:00",
+     "end": "13:00",
+     "label": "Public skate",
+     "from": "2026-09-19",
+     "until": null,
+     "price": "$6"
+    },
+    {
+     "days": [
+      "FR"
+     ],
+     "start": "19:00",
+     "end": "20:30",
+     "label": "Meltdown public skate (lights/DJ)",
+     "from": "2026-11-06",
+     "until": null,
+     "price": "$15"
+    }
+   ],
+   "note": "2026-27 times, \"subject to change\". Season end date is not posted; hours here expire Mar 31, 2027. No Wed/Fri daytime sessions."
+  }
+ },
+ {
+  "id": "manchester",
+  "name": "JFK Memorial Coliseum",
+  "town": "Manchester, NH",
+  "url": "https://www.manchesternh.gov/Mobile-App/City-Places/Item/16241",
+  "parser": "none",
+  "reason": "Page gives days only (Tue/Thu mornings, Sat/Sun afternoons), no times."
+ },
+ {
+  "id": "scarborough",
+  "name": "Scarborough Skating Ponds",
+  "town": "Scarborough, ME",
+  "url": "https://www.scarboroughmaine.org/departments/community-services/beaches-parks-trails/skating-ponds",
+  "parser": "none",
+  "reason": "Site returns 403 to scripts."
+ },
+ {
+  "id": "peabody",
+  "name": "McVann-O’Keefe Memorial Skating Rink",
+  "town": "Peabody, MA",
+  "url": "https://www.peabody-ma.gov/skatingrink",
+  "parser": "none",
+  "reason": "Public skate times are not on the page."
+ },
+ {
+  "id": "breakaway",
+  "name": "Breakaway Ice Center",
+  "town": "Tewksbury, MA",
+  "url": "https://www.breakawayicecenter.com/stick-practice/",
+  "parser": "none",
+  "reason": "Page only covers stick & puck (booked through DaySmart)."
+ },
+ {
+  "id": "portland",
+  "name": "Troubh Ice Arena",
+  "town": "Portland, ME",
+  "url": "https://portlandme.myrec.com/info/facilities/details.aspx?FacilityID=14745",
+  "parser": "none",
+  "reason": "Times load via JavaScript."
+ },
+ {
+  "id": "thompsons-point",
+  "name": "Thompson’s Point Rink",
+  "town": "Portland, ME",
+  "url": "https://www.thompsonspoint.com/therink",
+  "parser": "none",
+  "reason": "Times load via JavaScript."
+ }
 ]

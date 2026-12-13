@@ -23,8 +23,6 @@ jobs:
       - name: Unit tests
         run: node --test rink-times/lib.test.mjs
       - name: Scrape rinks
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node rink-times/scrape.mjs
       - name: Commit changes
         run: |
