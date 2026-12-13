@@ -1,27 +1,617 @@
 {
- "generatedAt": "2026-12-13T14:23:32.377Z",
+ "generatedAt": "2026-12-13T14:40:21.581Z",
  "rinks": [
   {
    "id": "dover",
    "name": "Dover Ice Arena",
    "town": "Dover, NH",
    "url": "https://www.dover.nh.gov/government/city-operations/recreation/arena/public-skate/",
-   "status": "manual",
-   "note": "Last check failed: Times are not in the page text (likely a PDF or image).",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
-   "lastSuccess": null,
-   "sessions": []
+   "status": "ok",
+   "note": "Read from the monthly schedule PDFs. Public skate only (no stick/puck).",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
+   "lastSuccess": "2026-12-13T14:40:21.581Z",
+   "sessions": [
+    {
+     "date": "2026-12-14",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-14",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-15",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-15",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-17",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-17",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-18",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-18",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-20",
+     "start": "14:00",
+     "end": "15:20",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-21",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-21",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-22",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-22",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-23",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-23",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-24",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-24",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-27",
+     "start": "14:00",
+     "end": "15:20",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-28",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-28",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-29",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-29",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-30",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-30",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-31",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2026-12-31",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-01",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-01",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-03",
+     "start": "14:00",
+     "end": "15:20",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-04",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-04",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-05",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-05",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-06",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-06",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-07",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-07",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-08",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-08",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-10",
+     "start": "14:00",
+     "end": "15:20",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-11",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-11",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-12",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-12",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-13",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-13",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-14",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-14",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-15",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-15",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-17",
+     "start": "14:00",
+     "end": "15:20",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-18",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-18",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-19",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-19",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-20",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-20",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-21",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-21",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-22",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-22",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-24",
+     "start": "14:00",
+     "end": "15:20",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-25",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-25",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-26",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-26",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-27",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-27",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-28",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-28",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-29",
+     "start": "10:00",
+     "end": "11:50",
+     "title": "Instructional public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-29",
+     "start": "12:00",
+     "end": "13:50",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    },
+    {
+     "date": "2027-01-31",
+     "start": "14:00",
+     "end": "15:20",
+     "title": "Public skate",
+     "price": "Resident adult $9, youth/senior $7; non-resident $12/$9; 3 & under free"
+    }
+   ]
   },
   {
    "id": "exeter",
    "name": "The Rinks at Exeter",
    "town": "Exeter, NH",
    "url": "https://www.therinksatexeter.com/public-skate-static",
-   "status": "manual",
-   "note": "Last check failed: Times are in an embedded calendar, not the page text.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
-   "lastSuccess": null,
-   "sessions": []
+   "status": "ok",
+   "note": "From the rink's published master calendar (about 4 weeks ahead). Rink 2 is used for most public skates.",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
+   "lastSuccess": "2026-12-13T14:40:21.581Z",
+   "sessions": [
+    {
+     "date": "2026-12-18",
+     "start": "15:30",
+     "end": "16:50",
+     "title": "THE Grinch Public Skate",
+     "price": "$15 (pre-register online to save)"
+    },
+    {
+     "date": "2026-12-19",
+     "start": "12:00",
+     "end": "13:20",
+     "title": "Public Skate",
+     "price": "$15 (pre-register online to save)"
+    },
+    {
+     "date": "2026-12-24",
+     "start": "10:30",
+     "end": "11:50",
+     "title": "Santa Skate",
+     "price": "$15 (pre-register online to save)"
+    },
+    {
+     "date": "2026-12-28",
+     "start": "13:30",
+     "end": "14:50",
+     "title": "Public Skate",
+     "price": "$15 (pre-register online to save)"
+    },
+    {
+     "date": "2026-12-31",
+     "start": "11:00",
+     "end": "12:20",
+     "title": "Public Skate",
+     "price": "$15 (pre-register online to save)"
+    },
+    {
+     "date": "2026-12-29",
+     "start": "12:00",
+     "end": "13:20",
+     "title": "Public Skate",
+     "price": "$15 (pre-register online to save)"
+    },
+    {
+     "date": "2026-12-30",
+     "start": "13:30",
+     "end": "14:50",
+     "title": "Public Skate",
+     "price": "$15 (pre-register online to save)"
+    },
+    {
+     "date": "2027-01-01",
+     "start": "13:10",
+     "end": "14:30",
+     "title": "New Years Public Skate",
+     "price": "$15 (pre-register online to save)"
+    },
+    {
+     "date": "2027-01-08",
+     "start": "15:30",
+     "end": "16:50",
+     "title": "Public Skate",
+     "price": "$15 (pre-register online to save)"
+    }
+   ]
   },
   {
    "id": "rochester",
@@ -30,7 +620,7 @@
    "url": "https://www.rochesternh.gov/rochester-recreation-arena/pages/arena-programs",
    "status": "manual",
    "note": "Last check failed: Site returns 403 to scripts.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -41,8 +631,8 @@
    "url": "https://e-clubhouse.org/sites/somersworth/page-9.php",
    "status": "ok",
    "note": "Volunteer-run outdoor pond, 9am-4:30pm when the ice is safe. Closures are posted on their Facebook page.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
-   "lastSuccess": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
+   "lastSuccess": "2026-12-13T14:40:21.581Z",
    "sessions": [
     {
      "date": "2026-12-13",
@@ -248,8 +838,8 @@
    "town": "Durham, NH",
    "url": "https://campusrec.unh.edu/programs/open-skate-stick-puck",
    "status": "manual",
-   "note": "Last check failed: Public skate dates are in an embedded calendar.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "note": "Last check failed: Public skate dates live in a room-booking calendar (25Live) with no simple feed; not automated yet.",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -260,8 +850,8 @@
    "url": "https://www.churchillrink.org/page/show/1430862-live-public-skating-hockey-schedule",
    "status": "ok",
    "note": "Current month only.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
-   "lastSuccess": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
+   "lastSuccess": "2026-12-13T14:40:21.581Z",
    "sessions": [
     {
      "date": "2026-12-13",
@@ -440,7 +1030,7 @@
    "url": "https://www.strawberybanke.org/skate",
    "status": "manual",
    "note": "Last check failed: Weekly ticketed schedule published each Sunday as an image/embed.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -451,7 +1041,7 @@
    "url": "https://www.strathamnh.gov/departments/parks_recreation/stratham_hill_park/nicerink_skating_rink.php",
    "status": "manual",
    "note": "Last check failed: Outdoor NiceRink with no posted hours (open during park hours, weather permitting).",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -462,7 +1052,7 @@
    "url": "https://fmcicesports.com/rink/newburyport-henry-graf-jr-memorial-rink",
    "status": "manual",
    "note": "Last check failed: Page only shows today's schedule, not future days.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -473,8 +1063,8 @@
    "url": "https://kennebunkmaine.us/595",
    "status": "ok",
    "note": "Outdoor rink open 8am-8pm daily, weather and temperature permitting. Bring your own skates.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
-   "lastSuccess": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
+   "lastSuccess": "2026-12-13T14:40:21.581Z",
    "sessions": [
     {
      "date": "2026-12-13",
@@ -681,8 +1271,8 @@
    "url": "https://www.haverhillma.gov/parks-recreation-culture/recreation-department/veteran-s-memorial-skating-rink/",
    "status": "ok",
    "note": "Hours on Dec 24 and Dec 31 are \"TBD\" on the rink page, so those days are left off. Closed Dec 25 and Jan 1. Subject to change.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
-   "lastSuccess": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
+   "lastSuccess": "2026-12-13T14:40:21.581Z",
    "sessions": [
     {
      "date": "2026-12-13",
@@ -833,7 +1423,7 @@
    "url": "https://biddefordarena.com/public-skating",
    "status": "manual",
    "note": "Last check failed: Public skate is \"limited\"; call (207) 283-0615.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -844,8 +1434,8 @@
    "url": "https://concordnh.gov/921",
    "status": "ok",
    "note": "Posted hours for the 2026-27 season. Closed Nov 26 and Dec 25.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
-   "lastSuccess": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
+   "lastSuccess": "2026-12-13T14:40:21.581Z",
    "sessions": [
     {
      "date": "2026-12-13",
@@ -1045,7 +1635,7 @@
    "url": "https://www.wolfeboronh.us/node/668",
    "status": "manual",
    "note": "Last check failed: The link on the Seacoast page returns 404.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -1056,8 +1646,8 @@
    "url": "https://merrillfayarena.com/pages/public-skating",
    "status": "ok",
    "note": "2026-27 times, \"subject to change\". Season end date is not posted; hours here expire Mar 31, 2027. No Wed/Fri daytime sessions.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
-   "lastSuccess": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
+   "lastSuccess": "2026-12-13T14:40:21.581Z",
    "sessions": [
     {
      "date": "2026-12-13",
@@ -1233,12 +1823,272 @@
    "id": "manchester",
    "name": "JFK Memorial Coliseum",
    "town": "Manchester, NH",
-   "url": "https://www.manchesternh.gov/Mobile-App/City-Places/Item/16241",
-   "status": "manual",
-   "note": "Last check failed: Page gives days only (Tue/Thu mornings, Sat/Sun afternoons), no times.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
-   "lastSuccess": null,
-   "sessions": []
+   "url": "https://manchesternh.recdesk.com/Community/Calendar?facilityId=36",
+   "status": "ok",
+   "note": "From the city RecDesk calendar. Skate rental $5 on weekends/holidays.",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
+   "lastSuccess": "2026-12-13T14:40:21.581Z",
+   "sessions": [
+    {
+     "date": "2026-12-13",
+     "start": "14:00",
+     "end": "16:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2026-12-19",
+     "start": "14:00",
+     "end": "16:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2026-12-20",
+     "start": "14:00",
+     "end": "16:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2026-12-26",
+     "start": "11:00",
+     "end": "13:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2026-12-27",
+     "start": "11:00",
+     "end": "13:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-02",
+     "start": "14:00",
+     "end": "16:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-03",
+     "start": "14:00",
+     "end": "16:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-09",
+     "start": "14:00",
+     "end": "16:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-10",
+     "start": "14:00",
+     "end": "16:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-16",
+     "start": "14:00",
+     "end": "16:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-17",
+     "start": "14:00",
+     "end": "16:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-23",
+     "start": "14:00",
+     "end": "16:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-24",
+     "start": "14:00",
+     "end": "16:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-30",
+     "start": "14:00",
+     "end": "16:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-31",
+     "start": "14:00",
+     "end": "16:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-02-06",
+     "start": "14:00",
+     "end": "16:00",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2026-12-15",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2026-12-17",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2026-12-22",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2026-12-24",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2026-12-28",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate - Winter Vacation",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2026-12-29",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2026-12-30",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate - Winter Vacation",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2026-12-31",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-05",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-07",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-12",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-14",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-18",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate - Martin Luther King Jr. Day",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-19",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-21",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-26",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-01-28",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-02-02",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-02-04",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-02-09",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    },
+    {
+     "date": "2027-02-11",
+     "start": "09:30",
+     "end": "11:30",
+     "title": "Public Skate",
+     "price": "$5, cash only"
+    }
+   ]
   },
   {
    "id": "scarborough",
@@ -1247,7 +2097,7 @@
    "url": "https://www.scarboroughmaine.org/departments/community-services/beaches-parks-trails/skating-ponds",
    "status": "manual",
    "note": "Last check failed: Site returns 403 to scripts.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -1256,11 +2106,222 @@
    "name": "McVann-O’Keefe Memorial Skating Rink",
    "town": "Peabody, MA",
    "url": "https://www.peabody-ma.gov/skatingrink",
-   "status": "manual",
-   "note": "Last check failed: Public skate times are not on the page.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
-   "lastSuccess": null,
-   "sessions": []
+   "status": "ok",
+   "note": "From the rink's own public Google Calendar.",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
+   "lastSuccess": "2026-12-13T14:40:21.581Z",
+   "sessions": [
+    {
+     "date": "2026-12-14",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-15",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-16",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-17",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-18",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-21",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-22",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-23",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-28",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-29",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-30",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-31",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-18",
+     "start": "20:15",
+     "end": "21:30",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-13",
+     "start": "14:00",
+     "end": "15:50",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-19",
+     "start": "14:00",
+     "end": "15:50",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-20",
+     "start": "14:00",
+     "end": "15:50",
+     "title": "PUBLIC SKATING(Skate w/Santa)",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-26",
+     "start": "14:00",
+     "end": "15:50",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2026-12-27",
+     "start": "14:00",
+     "end": "15:50",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2027-01-01",
+     "start": "20:15",
+     "end": "21:30",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2027-01-08",
+     "start": "20:15",
+     "end": "21:30",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2027-01-02",
+     "start": "14:00",
+     "end": "15:50",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2027-01-03",
+     "start": "14:00",
+     "end": "15:50",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2027-01-09",
+     "start": "14:00",
+     "end": "15:50",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2027-01-10",
+     "start": "14:00",
+     "end": "15:50",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2027-01-01",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2027-01-04",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2027-01-05",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2027-01-06",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2027-01-07",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    },
+    {
+     "date": "2027-01-08",
+     "start": "10:00",
+     "end": "11:45",
+     "title": "PUBLIC SKATING",
+     "price": "Adults $10, kids/seniors/military $5"
+    }
+   ]
   },
   {
    "id": "breakaway",
@@ -1269,7 +2330,7 @@
    "url": "https://www.breakawayicecenter.com/stick-practice/",
    "status": "manual",
    "note": "Last check failed: Page only covers stick & puck (booked through DaySmart).",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -1280,7 +2341,7 @@
    "url": "https://portlandme.myrec.com/info/facilities/details.aspx?FacilityID=14745",
    "status": "manual",
    "note": "Last check failed: Times load via JavaScript.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
    "lastSuccess": null,
    "sessions": []
   },
@@ -1291,7 +2352,7 @@
    "url": "https://www.thompsonspoint.com/therink",
    "status": "manual",
    "note": "Last check failed: Times load via JavaScript.",
-   "lastChecked": "2026-12-13T14:23:32.377Z",
+   "lastChecked": "2026-12-13T14:40:21.581Z",
    "lastSuccess": null,
    "sessions": []
   }

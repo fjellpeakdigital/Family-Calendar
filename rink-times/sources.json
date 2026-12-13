@@ -4,16 +4,17 @@
   "name": "Dover Ice Arena",
   "town": "Dover, NH",
   "url": "https://www.dover.nh.gov/government/city-operations/recreation/arena/public-skate/",
-  "parser": "none",
-  "reason": "Times are not in the page text (likely a PDF or image)."
+  "parser": "dover-pdf"
  },
  {
   "id": "exeter",
   "name": "The Rinks at Exeter",
   "town": "Exeter, NH",
   "url": "https://www.therinksatexeter.com/public-skate-static",
-  "parser": "none",
-  "reason": "Times are in an embedded calendar, not the page text."
+  "parser": "gsheet",
+  "sheetUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQbbpmS5v9Wr_T7XDUpMgXCeWh-fDJtI39DxYvJQbylkVQl5yM1s5fmWFx0FfJI6BnxLumfKhJTqgr3/pub",
+  "price": "$15 (pre-register online to save)",
+  "note": "From the rink's published master calendar (about 4 weeks ahead). Rink 2 is used for most public skates."
  },
  {
   "id": "rochester",
@@ -60,7 +61,7 @@
   "town": "Durham, NH",
   "url": "https://campusrec.unh.edu/programs/open-skate-stick-puck",
   "parser": "none",
-  "reason": "Public skate dates are in an embedded calendar."
+  "reason": "Public skate dates live in a room-booking calendar (25Live) with no simple feed; not automated yet."
  },
  {
   "id": "churchill",
@@ -358,9 +359,11 @@
   "id": "manchester",
   "name": "JFK Memorial Coliseum",
   "town": "Manchester, NH",
-  "url": "https://www.manchesternh.gov/Mobile-App/City-Places/Item/16241",
-  "parser": "none",
-  "reason": "Page gives days only (Tue/Thu mornings, Sat/Sun afternoons), no times."
+  "url": "https://manchesternh.recdesk.com/Community/Calendar?facilityId=36",
+  "parser": "recdesk",
+  "facilityId": 36,
+  "price": "$5, cash only",
+  "note": "From the city RecDesk calendar. Skate rental $5 on weekends/holidays."
  },
  {
   "id": "scarborough",
@@ -375,8 +378,10 @@
   "name": "McVann-O’Keefe Memorial Skating Rink",
   "town": "Peabody, MA",
   "url": "https://www.peabody-ma.gov/skatingrink",
-  "parser": "none",
-  "reason": "Public skate times are not on the page."
+  "parser": "ics",
+  "icsUrl": "https://calendar.google.com/calendar/ical/9uvagr0d9b7hpsc103gjtlm688%40group.calendar.google.com/public/basic.ics",
+  "price": "Adults $10, kids/seniors/military $5",
+  "note": "From the rink's own public Google Calendar."
  },
  {
   "id": "breakaway",

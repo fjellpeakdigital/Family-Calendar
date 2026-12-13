@@ -6,8 +6,1334 @@ X-WR-CALNAME:Seacoast Public Skate
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:dover-2026-12-14-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261214T150000Z
+DTEND:20261214T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-14-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261214T170000Z
+DTEND:20261214T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-15-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261215T150000Z
+DTEND:20261215T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-15-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261215T170000Z
+DTEND:20261215T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-16-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261216T150000Z
+DTEND:20261216T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-16-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261216T170000Z
+DTEND:20261216T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-17-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261217T150000Z
+DTEND:20261217T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-17-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261217T170000Z
+DTEND:20261217T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-18-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261218T150000Z
+DTEND:20261218T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-18-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261218T170000Z
+DTEND:20261218T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-20-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261220T190000Z
+DTEND:20261220T202000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-21-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261221T150000Z
+DTEND:20261221T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-21-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261221T170000Z
+DTEND:20261221T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-22-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261222T150000Z
+DTEND:20261222T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-22-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261222T170000Z
+DTEND:20261222T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-23-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261223T150000Z
+DTEND:20261223T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-23-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261223T170000Z
+DTEND:20261223T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-24-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261224T150000Z
+DTEND:20261224T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-24-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261224T170000Z
+DTEND:20261224T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-27-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261227T190000Z
+DTEND:20261227T202000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-28-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261228T150000Z
+DTEND:20261228T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-28-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261228T170000Z
+DTEND:20261228T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-29-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261229T150000Z
+DTEND:20261229T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-29-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261229T170000Z
+DTEND:20261229T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-30-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261230T150000Z
+DTEND:20261230T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-30-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261230T170000Z
+DTEND:20261230T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-31-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261231T150000Z
+DTEND:20261231T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2026-12-31-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261231T170000Z
+DTEND:20261231T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-01-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270101T150000Z
+DTEND:20270101T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-01-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270101T170000Z
+DTEND:20270101T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-03-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270103T190000Z
+DTEND:20270103T202000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-04-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270104T150000Z
+DTEND:20270104T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-04-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270104T170000Z
+DTEND:20270104T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-05-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270105T150000Z
+DTEND:20270105T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-05-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270105T170000Z
+DTEND:20270105T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-06-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270106T150000Z
+DTEND:20270106T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-06-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270106T170000Z
+DTEND:20270106T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-07-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270107T150000Z
+DTEND:20270107T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-07-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270107T170000Z
+DTEND:20270107T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-08-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270108T150000Z
+DTEND:20270108T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-08-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270108T170000Z
+DTEND:20270108T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-10-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270110T190000Z
+DTEND:20270110T202000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-11-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270111T150000Z
+DTEND:20270111T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-11-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270111T170000Z
+DTEND:20270111T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-12-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270112T150000Z
+DTEND:20270112T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-12-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270112T170000Z
+DTEND:20270112T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-13-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270113T150000Z
+DTEND:20270113T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-13-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270113T170000Z
+DTEND:20270113T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-14-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270114T150000Z
+DTEND:20270114T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-14-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270114T170000Z
+DTEND:20270114T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-15-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270115T150000Z
+DTEND:20270115T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-15-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270115T170000Z
+DTEND:20270115T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-17-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270117T190000Z
+DTEND:20270117T202000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-18-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270118T150000Z
+DTEND:20270118T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-18-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270118T170000Z
+DTEND:20270118T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-19-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270119T150000Z
+DTEND:20270119T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-19-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270119T170000Z
+DTEND:20270119T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-20-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270120T150000Z
+DTEND:20270120T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-20-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270120T170000Z
+DTEND:20270120T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-21-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270121T150000Z
+DTEND:20270121T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-21-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270121T170000Z
+DTEND:20270121T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-22-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270122T150000Z
+DTEND:20270122T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-22-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270122T170000Z
+DTEND:20270122T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-24-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270124T190000Z
+DTEND:20270124T202000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-25-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270125T150000Z
+DTEND:20270125T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-25-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270125T170000Z
+DTEND:20270125T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-26-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270126T150000Z
+DTEND:20270126T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-26-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270126T170000Z
+DTEND:20270126T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-27-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270127T150000Z
+DTEND:20270127T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-27-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270127T170000Z
+DTEND:20270127T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-28-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270128T150000Z
+DTEND:20270128T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-28-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270128T170000Z
+DTEND:20270128T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-29-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270129T150000Z
+DTEND:20270129T165000Z
+SUMMARY:Instructional public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-29-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270129T170000Z
+DTEND:20270129T185000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dover-2027-01-31-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270131T190000Z
+DTEND:20270131T202000Z
+SUMMARY:Public skate - Dover Ice Arena
+LOCATION:Dover Ice Arena\, Dover\, NH
+URL:https://www.dover.nh.gov/government/city-operations/recreation/arena/p
+ ublic-skate/
+DESCRIPTION:Price: Resident adult $9\, youth/senior $7\; non-resident $12/
+ $9\; 3 & under free\nRead from the monthly schedule PDFs. Public skate on
+ ly (no stick/puck).\nTimes are scraped automatically and can change - con
+ firm with the rink.\nSource: https://www.dover.nh.gov/government/city-ope
+ rations/recreation/arena/public-skate/\nLast checked: 2026-12-13T14:40:21
+ .581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:exeter-2026-12-18-1530@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261218T203000Z
+DTEND:20261218T215000Z
+SUMMARY:THE Grinch Public Skate - The Rinks at Exeter
+LOCATION:The Rinks at Exeter\, Exeter\, NH
+URL:https://www.therinksatexeter.com/public-skate-static
+DESCRIPTION:Price: $15 (pre-register online to save)\nFrom the rink's publ
+ ished master calendar (about 4 weeks ahead). Rink 2 is used for most publ
+ ic skates.\nTimes are scraped automatically and can change - confirm with
+  the rink.\nSource: https://www.therinksatexeter.com/public-skate-static\
+ nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:exeter-2026-12-19-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261219T170000Z
+DTEND:20261219T182000Z
+SUMMARY:Public Skate - The Rinks at Exeter
+LOCATION:The Rinks at Exeter\, Exeter\, NH
+URL:https://www.therinksatexeter.com/public-skate-static
+DESCRIPTION:Price: $15 (pre-register online to save)\nFrom the rink's publ
+ ished master calendar (about 4 weeks ahead). Rink 2 is used for most publ
+ ic skates.\nTimes are scraped automatically and can change - confirm with
+  the rink.\nSource: https://www.therinksatexeter.com/public-skate-static\
+ nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:exeter-2026-12-24-1030@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261224T153000Z
+DTEND:20261224T165000Z
+SUMMARY:Santa Skate - The Rinks at Exeter
+LOCATION:The Rinks at Exeter\, Exeter\, NH
+URL:https://www.therinksatexeter.com/public-skate-static
+DESCRIPTION:Price: $15 (pre-register online to save)\nFrom the rink's publ
+ ished master calendar (about 4 weeks ahead). Rink 2 is used for most publ
+ ic skates.\nTimes are scraped automatically and can change - confirm with
+  the rink.\nSource: https://www.therinksatexeter.com/public-skate-static\
+ nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:exeter-2026-12-28-1330@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261228T183000Z
+DTEND:20261228T195000Z
+SUMMARY:Public Skate - The Rinks at Exeter
+LOCATION:The Rinks at Exeter\, Exeter\, NH
+URL:https://www.therinksatexeter.com/public-skate-static
+DESCRIPTION:Price: $15 (pre-register online to save)\nFrom the rink's publ
+ ished master calendar (about 4 weeks ahead). Rink 2 is used for most publ
+ ic skates.\nTimes are scraped automatically and can change - confirm with
+  the rink.\nSource: https://www.therinksatexeter.com/public-skate-static\
+ nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:exeter-2026-12-31-1100@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261231T160000Z
+DTEND:20261231T172000Z
+SUMMARY:Public Skate - The Rinks at Exeter
+LOCATION:The Rinks at Exeter\, Exeter\, NH
+URL:https://www.therinksatexeter.com/public-skate-static
+DESCRIPTION:Price: $15 (pre-register online to save)\nFrom the rink's publ
+ ished master calendar (about 4 weeks ahead). Rink 2 is used for most publ
+ ic skates.\nTimes are scraped automatically and can change - confirm with
+  the rink.\nSource: https://www.therinksatexeter.com/public-skate-static\
+ nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:exeter-2026-12-29-1200@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261229T170000Z
+DTEND:20261229T182000Z
+SUMMARY:Public Skate - The Rinks at Exeter
+LOCATION:The Rinks at Exeter\, Exeter\, NH
+URL:https://www.therinksatexeter.com/public-skate-static
+DESCRIPTION:Price: $15 (pre-register online to save)\nFrom the rink's publ
+ ished master calendar (about 4 weeks ahead). Rink 2 is used for most publ
+ ic skates.\nTimes are scraped automatically and can change - confirm with
+  the rink.\nSource: https://www.therinksatexeter.com/public-skate-static\
+ nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:exeter-2026-12-30-1330@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261230T183000Z
+DTEND:20261230T195000Z
+SUMMARY:Public Skate - The Rinks at Exeter
+LOCATION:The Rinks at Exeter\, Exeter\, NH
+URL:https://www.therinksatexeter.com/public-skate-static
+DESCRIPTION:Price: $15 (pre-register online to save)\nFrom the rink's publ
+ ished master calendar (about 4 weeks ahead). Rink 2 is used for most publ
+ ic skates.\nTimes are scraped automatically and can change - confirm with
+  the rink.\nSource: https://www.therinksatexeter.com/public-skate-static\
+ nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:exeter-2027-01-01-1310@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270101T181000Z
+DTEND:20270101T193000Z
+SUMMARY:New Years Public Skate - The Rinks at Exeter
+LOCATION:The Rinks at Exeter\, Exeter\, NH
+URL:https://www.therinksatexeter.com/public-skate-static
+DESCRIPTION:Price: $15 (pre-register online to save)\nFrom the rink's publ
+ ished master calendar (about 4 weeks ahead). Rink 2 is used for most publ
+ ic skates.\nTimes are scraped automatically and can change - confirm with
+  the rink.\nSource: https://www.therinksatexeter.com/public-skate-static\
+ nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:exeter-2027-01-08-1530@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270108T203000Z
+DTEND:20270108T215000Z
+SUMMARY:Public Skate - The Rinks at Exeter
+LOCATION:The Rinks at Exeter\, Exeter\, NH
+URL:https://www.therinksatexeter.com/public-skate-static
+DESCRIPTION:Price: $15 (pre-register online to save)\nFrom the rink's publ
+ ished master calendar (about 4 weeks ahead). Rink 2 is used for most publ
+ ic skates.\nTimes are scraped automatically and can change - confirm with
+  the rink.\nSource: https://www.therinksatexeter.com/public-skate-static\
+ nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
 UID:somersworth-2026-12-13-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261213T140000Z
 DTEND:20261213T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -17,11 +1343,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-14-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261214T140000Z
 DTEND:20261214T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -31,11 +1357,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-15-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261215T140000Z
 DTEND:20261215T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -45,11 +1371,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-16-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261216T140000Z
 DTEND:20261216T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -59,11 +1385,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-17-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261217T140000Z
 DTEND:20261217T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -73,11 +1399,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-18-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261218T140000Z
 DTEND:20261218T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -87,11 +1413,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-19-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261219T140000Z
 DTEND:20261219T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -101,11 +1427,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-20-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261220T140000Z
 DTEND:20261220T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -115,11 +1441,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-21-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261221T140000Z
 DTEND:20261221T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -129,11 +1455,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-22-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261222T140000Z
 DTEND:20261222T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -143,11 +1469,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-23-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261223T140000Z
 DTEND:20261223T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -157,11 +1483,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-24-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261224T140000Z
 DTEND:20261224T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -171,11 +1497,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-25-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261225T140000Z
 DTEND:20261225T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -185,11 +1511,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-26-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261226T140000Z
 DTEND:20261226T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -199,11 +1525,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-27-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261227T140000Z
 DTEND:20261227T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -213,11 +1539,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-28-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261228T140000Z
 DTEND:20261228T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -227,11 +1553,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-29-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261229T140000Z
 DTEND:20261229T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -241,11 +1567,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-30-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261230T140000Z
 DTEND:20261230T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -255,11 +1581,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2026-12-31-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261231T140000Z
 DTEND:20261231T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -269,11 +1595,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2027-01-01-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270101T140000Z
 DTEND:20270101T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -283,11 +1609,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2027-01-02-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270102T140000Z
 DTEND:20270102T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -297,11 +1623,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2027-01-03-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270103T140000Z
 DTEND:20270103T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -311,11 +1637,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2027-01-04-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270104T140000Z
 DTEND:20270104T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -325,11 +1651,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2027-01-05-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270105T140000Z
 DTEND:20270105T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -339,11 +1665,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2027-01-06-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270106T140000Z
 DTEND:20270106T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -353,11 +1679,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2027-01-07-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270107T140000Z
 DTEND:20270107T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -367,11 +1693,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2027-01-08-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270108T140000Z
 DTEND:20270108T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -381,11 +1707,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:somersworth-2027-01-09-0900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270109T140000Z
 DTEND:20270109T213000Z
 SUMMARY:Public skate (outdoor pond\, free) - Somersworth Lions Club Rink
@@ -395,11 +1721,11 @@ DESCRIPTION:Price: Free (donations welcome)\nVolunteer-run outdoor pond\,
  9am-4:30pm when the ice is safe. Closures are posted on their Facebook pa
  ge.\nTimes are scraped automatically and can change - confirm with the ri
  nk.\nSource: https://e-clubhouse.org/sites/somersworth/page-9.php\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-13-1345@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261213T184500Z
 DTEND:20261213T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -409,11 +1735,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-14-1400@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261214T190000Z
 DTEND:20261214T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -423,11 +1749,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-15-1400@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261215T190000Z
 DTEND:20261215T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -437,11 +1763,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-16-1400@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261216T190000Z
 DTEND:20261216T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -451,11 +1777,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-17-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261217T170000Z
 DTEND:20261217T181500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -465,11 +1791,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-18-1400@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261218T190000Z
 DTEND:20261218T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -479,11 +1805,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-18-2000@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261219T010000Z
 DTEND:20261219T023000Z
 SUMMARY:FUN SKATE - TEEN - Churchill Rink at Jackson’s Landing
@@ -493,11 +1819,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-19-1315@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261219T181500Z
 DTEND:20261219T194500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -507,11 +1833,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-19-1745@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261219T224500Z
 DTEND:20261219T234500Z
 SUMMARY:FUN SKATE - FAMILY - Churchill Rink at Jackson’s Landing
@@ -521,11 +1847,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-19-2015@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261220T011500Z
 DTEND:20261220T024500Z
 SUMMARY:FUN SKATE - ALL AGES - Churchill Rink at Jackson’s Landing
@@ -535,11 +1861,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-20-1115@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261220T161500Z
 DTEND:20261220T174500Z
 SUMMARY:SKATE WITH SANTA - A FUN EVENT FOR THE LITTLES! - Churchill Rink a
@@ -550,11 +1876,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-20-1345@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261220T184500Z
 DTEND:20261220T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -564,11 +1890,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-21-1400@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261221T190000Z
 DTEND:20261221T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -578,11 +1904,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-22-1400@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261222T190000Z
 DTEND:20261222T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -592,11 +1918,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-23-1400@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261223T190000Z
 DTEND:20261223T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -606,11 +1932,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-24-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261224T170000Z
 DTEND:20261224T183000Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -620,11 +1946,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-26-1315@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261226T181500Z
 DTEND:20261226T194500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -634,11 +1960,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-26-1745@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261226T224500Z
 DTEND:20261226T234500Z
 SUMMARY:FUN SKATE - FAMILY - Churchill Rink at Jackson’s Landing
@@ -648,11 +1974,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-26-2015@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261227T011500Z
 DTEND:20261227T024500Z
 SUMMARY:FUN SKATE - ALL AGES - Churchill Rink at Jackson’s Landing
@@ -662,11 +1988,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-27-1345@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261227T184500Z
 DTEND:20261227T201500Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -676,11 +2002,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-28-1330@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261228T183000Z
 DTEND:20261228T200000Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -690,11 +2016,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-29-1330@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261229T183000Z
 DTEND:20261229T200000Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -704,11 +2030,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-30-1330@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261230T183000Z
 DTEND:20261230T200000Z
 SUMMARY:PUBLIC SKATING - Churchill Rink at Jackson’s Landing
@@ -718,11 +2044,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:churchill-2026-12-31-1330@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261231T183000Z
 DTEND:20261231T200000Z
 SUMMARY:FUN SKATE - ALL AGES - Churchill Rink at Jackson’s Landing
@@ -732,11 +2058,11 @@ URL:https://www.churchillrink.org/page/show/1430862-live-public-skating-ho
 DESCRIPTION:Current month only.\nTimes are scraped automatically and can c
  hange - confirm with the rink.\nSource: https://www.churchillrink.org/pag
  e/show/1430862-live-public-skating-hockey-schedule\nLast checked: 2026-12
- -13T14:23:32.377Z
+ -13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-13-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261213T130000Z
 DTEND:20261214T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -745,11 +2071,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-14-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261214T130000Z
 DTEND:20261215T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -758,11 +2084,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-15-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261215T130000Z
 DTEND:20261216T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -771,11 +2097,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-16-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261216T130000Z
 DTEND:20261217T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -784,11 +2110,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-17-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261217T130000Z
 DTEND:20261218T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -797,11 +2123,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-18-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261218T130000Z
 DTEND:20261219T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -810,11 +2136,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-19-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261219T130000Z
 DTEND:20261220T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -823,11 +2149,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-20-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261220T130000Z
 DTEND:20261221T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -836,11 +2162,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-21-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261221T130000Z
 DTEND:20261222T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -849,11 +2175,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-22-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261222T130000Z
 DTEND:20261223T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -862,11 +2188,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-23-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261223T130000Z
 DTEND:20261224T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -875,11 +2201,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-24-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261224T130000Z
 DTEND:20261225T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -888,11 +2214,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-25-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261225T130000Z
 DTEND:20261226T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -901,11 +2227,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-26-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261226T130000Z
 DTEND:20261227T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -914,11 +2240,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-27-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261227T130000Z
 DTEND:20261228T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -927,11 +2253,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-28-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261228T130000Z
 DTEND:20261229T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -940,11 +2266,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-29-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261229T130000Z
 DTEND:20261230T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -953,11 +2279,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-30-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261230T130000Z
 DTEND:20261231T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -966,11 +2292,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2026-12-31-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261231T130000Z
 DTEND:20270101T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -979,11 +2305,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2027-01-01-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270101T130000Z
 DTEND:20270102T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -992,11 +2318,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2027-01-02-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270102T130000Z
 DTEND:20270103T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -1005,11 +2331,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2027-01-03-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270103T130000Z
 DTEND:20270104T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -1018,11 +2344,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2027-01-04-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270104T130000Z
 DTEND:20270105T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -1031,11 +2357,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2027-01-05-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270105T130000Z
 DTEND:20270106T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -1044,11 +2370,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2027-01-06-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270106T130000Z
 DTEND:20270107T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -1057,11 +2383,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2027-01-07-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270107T130000Z
 DTEND:20270108T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -1070,11 +2396,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2027-01-08-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270108T130000Z
 DTEND:20270109T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -1083,11 +2409,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:kennebunk-2027-01-09-0800@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270109T130000Z
 DTEND:20270110T010000Z
 SUMMARY:Public skate (outdoor\, free) - Waterhouse Center
@@ -1096,11 +2422,11 @@ URL:https://kennebunkmaine.us/595
 DESCRIPTION:Price: Free\nOutdoor rink open 8am-8pm daily\, weather and tem
  perature permitting. Bring your own skates.\nTimes are scraped automatica
  lly and can change - confirm with the rink.\nSource: https://kennebunkmai
- ne.us/595\nLast checked: 2026-12-13T14:23:32.377Z
+ ne.us/595\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2026-12-13-1500@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1112,11 +2438,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2026-12-14-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261214T170000Z
 DTEND:20261214T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1128,11 +2454,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2026-12-15-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261215T170000Z
 DTEND:20261215T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1144,11 +2470,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2026-12-16-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261216T170000Z
 DTEND:20261216T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1160,11 +2486,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2026-12-17-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261217T170000Z
 DTEND:20261217T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1176,11 +2502,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2026-12-18-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261218T170000Z
 DTEND:20261218T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1192,11 +2518,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2026-12-20-1500@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1208,11 +2534,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2026-12-21-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261221T170000Z
 DTEND:20261221T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1224,11 +2550,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2026-12-22-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261222T170000Z
 DTEND:20261222T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1240,11 +2566,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2026-12-23-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261223T170000Z
 DTEND:20261223T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1256,11 +2582,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2026-12-27-1500@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261227T200000Z
 DTEND:20261227T220000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1272,11 +2598,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2026-12-28-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261228T170000Z
 DTEND:20261228T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1288,11 +2614,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2026-12-29-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261229T170000Z
 DTEND:20261229T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1304,11 +2630,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2026-12-30-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261230T170000Z
 DTEND:20261230T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1320,11 +2646,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2027-01-03-1500@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270103T200000Z
 DTEND:20270103T220000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1336,11 +2662,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2027-01-04-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270104T170000Z
 DTEND:20270104T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1352,11 +2678,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2027-01-05-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270105T170000Z
 DTEND:20270105T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1368,11 +2694,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2027-01-06-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270106T170000Z
 DTEND:20270106T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1384,11 +2710,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2027-01-07-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270107T170000Z
 DTEND:20270107T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1400,11 +2726,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:haverhill-2027-01-08-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270108T170000Z
 DTEND:20270108T190000Z
 SUMMARY:Public skate - Veterans Memorial Skating Rink
@@ -1416,11 +2742,11 @@ DESCRIPTION:Price: $1 child (under 13)\, $3 adult\nHours on Dec 24 and Dec
  5 and Jan 1. Subject to change.\nTimes are scraped automatically and can 
  change - confirm with the rink.\nSource: https://www.haverhillma.gov/park
  s-recreation-culture/recreation-department/veteran-s-memorial-skating-rin
- k/\nLast checked: 2026-12-13T14:23:32.377Z
+ k/\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-13-1730@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261213T223000Z
 DTEND:20261214T003000Z
 SUMMARY:Public skate - Everett Arena
@@ -1429,11 +2755,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
  and Dec 25.\nTimes are scraped automatically and can change - confirm wit
  h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
- 14:23:32.377Z
+ 14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-14-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261214T163000Z
 DTEND:20261214T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1442,11 +2768,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
  27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
   can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
- Last checked: 2026-12-13T14:23:32.377Z
+ Last checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-15-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261215T163000Z
 DTEND:20261215T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1455,11 +2781,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
  27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
   can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
- Last checked: 2026-12-13T14:23:32.377Z
+ Last checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-16-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261216T163000Z
 DTEND:20261216T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1468,11 +2794,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
  27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
   can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
- Last checked: 2026-12-13T14:23:32.377Z
+ Last checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-17-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261217T163000Z
 DTEND:20261217T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1481,11 +2807,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
  27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
   can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
- Last checked: 2026-12-13T14:23:32.377Z
+ Last checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-18-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261218T163000Z
 DTEND:20261218T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1494,11 +2820,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
  27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
   can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
- Last checked: 2026-12-13T14:23:32.377Z
+ Last checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-19-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261219T163000Z
 DTEND:20261219T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1507,11 +2833,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
  27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
   can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
- Last checked: 2026-12-13T14:23:32.377Z
+ Last checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-20-1730@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261220T223000Z
 DTEND:20261221T003000Z
 SUMMARY:Public skate - Everett Arena
@@ -1520,11 +2846,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
  and Dec 25.\nTimes are scraped automatically and can change - confirm wit
  h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
- 14:23:32.377Z
+ 14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-21-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261221T163000Z
 DTEND:20261221T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1533,11 +2859,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
  27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
   can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
- Last checked: 2026-12-13T14:23:32.377Z
+ Last checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-22-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261222T163000Z
 DTEND:20261222T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1546,11 +2872,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
  27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
   can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
- Last checked: 2026-12-13T14:23:32.377Z
+ Last checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-23-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261223T163000Z
 DTEND:20261223T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1559,11 +2885,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
  27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
   can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
- Last checked: 2026-12-13T14:23:32.377Z
+ Last checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-24-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261224T163000Z
 DTEND:20261224T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1572,11 +2898,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
  27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
   can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
- Last checked: 2026-12-13T14:23:32.377Z
+ Last checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-26-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261226T163000Z
 DTEND:20261226T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1585,11 +2911,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (free 65+ and 3 & under)\nPosted hours for the 2026-
  27 season. Closed Nov 26 and Dec 25.\nTimes are scraped automatically and
   can change - confirm with the rink.\nSource: https://concordnh.gov/921\n
- Last checked: 2026-12-13T14:23:32.377Z
+ Last checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-27-1730@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261227T223000Z
 DTEND:20261228T003000Z
 SUMMARY:Public skate - Everett Arena
@@ -1598,11 +2924,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
  and Dec 25.\nTimes are scraped automatically and can change - confirm wit
  h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
- 14:23:32.377Z
+ 14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-28-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261228T163000Z
 DTEND:20261228T190000Z
 SUMMARY:Public skate - Everett Arena
@@ -1611,11 +2937,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (holiday hours)\nPosted hours for the 2026-27 season
  . Closed Nov 26 and Dec 25.\nTimes are scraped automatically and can chan
  ge - confirm with the rink.\nSource: https://concordnh.gov/921\nLast chec
- ked: 2026-12-13T14:23:32.377Z
+ ked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-29-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261229T163000Z
 DTEND:20261229T190000Z
 SUMMARY:Public skate - Everett Arena
@@ -1624,11 +2950,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (holiday hours)\nPosted hours for the 2026-27 season
  . Closed Nov 26 and Dec 25.\nTimes are scraped automatically and can chan
  ge - confirm with the rink.\nSource: https://concordnh.gov/921\nLast chec
- ked: 2026-12-13T14:23:32.377Z
+ ked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-30-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261230T163000Z
 DTEND:20261230T190000Z
 SUMMARY:Public skate - Everett Arena
@@ -1637,11 +2963,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (holiday hours)\nPosted hours for the 2026-27 season
  . Closed Nov 26 and Dec 25.\nTimes are scraped automatically and can chan
  ge - confirm with the rink.\nSource: https://concordnh.gov/921\nLast chec
- ked: 2026-12-13T14:23:32.377Z
+ ked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2026-12-31-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261231T163000Z
 DTEND:20261231T190000Z
 SUMMARY:Public skate - Everett Arena
@@ -1650,11 +2976,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (holiday hours)\nPosted hours for the 2026-27 season
  . Closed Nov 26 and Dec 25.\nTimes are scraped automatically and can chan
  ge - confirm with the rink.\nSource: https://concordnh.gov/921\nLast chec
- ked: 2026-12-13T14:23:32.377Z
+ ked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2027-01-01-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270101T163000Z
 DTEND:20270101T190000Z
 SUMMARY:Public skate - Everett Arena
@@ -1663,11 +2989,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7 (holiday hours)\nPosted hours for the 2026-27 season
  . Closed Nov 26 and Dec 25.\nTimes are scraped automatically and can chan
  ge - confirm with the rink.\nSource: https://concordnh.gov/921\nLast chec
- ked: 2026-12-13T14:23:32.377Z
+ ked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2027-01-02-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270102T163000Z
 DTEND:20270102T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1676,11 +3002,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
  and Dec 25.\nTimes are scraped automatically and can change - confirm wit
  h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
- 14:23:32.377Z
+ 14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2027-01-03-1730@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270103T223000Z
 DTEND:20270104T003000Z
 SUMMARY:Public skate - Everett Arena
@@ -1689,11 +3015,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
  and Dec 25.\nTimes are scraped automatically and can change - confirm wit
  h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
- 14:23:32.377Z
+ 14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2027-01-04-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270104T163000Z
 DTEND:20270104T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1702,11 +3028,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
  and Dec 25.\nTimes are scraped automatically and can change - confirm wit
  h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
- 14:23:32.377Z
+ 14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2027-01-05-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270105T163000Z
 DTEND:20270105T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1715,11 +3041,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
  and Dec 25.\nTimes are scraped automatically and can change - confirm wit
  h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
- 14:23:32.377Z
+ 14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2027-01-06-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270106T163000Z
 DTEND:20270106T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1728,11 +3054,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
  and Dec 25.\nTimes are scraped automatically and can change - confirm wit
  h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
- 14:23:32.377Z
+ 14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2027-01-07-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270107T163000Z
 DTEND:20270107T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1741,11 +3067,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
  and Dec 25.\nTimes are scraped automatically and can change - confirm wit
  h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
- 14:23:32.377Z
+ 14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2027-01-08-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270108T163000Z
 DTEND:20270108T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1754,11 +3080,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
  and Dec 25.\nTimes are scraped automatically and can change - confirm wit
  h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
- 14:23:32.377Z
+ 14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:concord-2027-01-09-1130@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270109T163000Z
 DTEND:20270109T180000Z
 SUMMARY:Public skate - Everett Arena
@@ -1767,11 +3093,11 @@ URL:https://concordnh.gov/921
 DESCRIPTION:Price: $7\nPosted hours for the 2026-27 season. Closed Nov 26 
  and Dec 25.\nTimes are scraped automatically and can change - confirm wit
  h the rink.\nSource: https://concordnh.gov/921\nLast checked: 2026-12-13T
- 14:23:32.377Z
+ 14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-13-1400@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261213T190000Z
 DTEND:20261213T203000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -1781,11 +3107,11 @@ DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
  \, "subject to change". Season end date is not posted\; hours here expire
   Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
  ally and can change - confirm with the rink.\nSource: https://merrillfaya
- rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-14-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261214T170000Z
 DTEND:20261214T180000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -1795,11 +3121,11 @@ DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
  e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
  sions.\nTimes are scraped automatically and can change - confirm with the
   rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
- ecked: 2026-12-13T14:23:32.377Z
+ ecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-15-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261215T170000Z
 DTEND:20261215T180000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -1809,11 +3135,11 @@ DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
  e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
  sions.\nTimes are scraped automatically and can change - confirm with the
   rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
- ecked: 2026-12-13T14:23:32.377Z
+ ecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-17-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261217T170000Z
 DTEND:20261217T180000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -1823,11 +3149,11 @@ DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
  e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
  sions.\nTimes are scraped automatically and can change - confirm with the
   rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
- ecked: 2026-12-13T14:23:32.377Z
+ ecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-18-1900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261219T000000Z
 DTEND:20261219T013000Z
 SUMMARY:Meltdown public skate (lights/DJ) - Merrill Fay Arena
@@ -1837,11 +3163,11 @@ DESCRIPTION:Price: $15\n2026-27 times\, "subject to change". Season end da
  te is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime se
  ssions.\nTimes are scraped automatically and can change - confirm with th
  e rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-19-1400@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261219T190000Z
 DTEND:20261219T203000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -1851,11 +3177,11 @@ DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
  \, "subject to change". Season end date is not posted\; hours here expire
   Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
  ally and can change - confirm with the rink.\nSource: https://merrillfaya
- rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-20-1400@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261220T190000Z
 DTEND:20261220T203000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -1865,11 +3191,11 @@ DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
  \, "subject to change". Season end date is not posted\; hours here expire
   Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
  ally and can change - confirm with the rink.\nSource: https://merrillfaya
- rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-21-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261221T170000Z
 DTEND:20261221T180000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -1879,11 +3205,11 @@ DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
  e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
  sions.\nTimes are scraped automatically and can change - confirm with the
   rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
- ecked: 2026-12-13T14:23:32.377Z
+ ecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-22-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261222T170000Z
 DTEND:20261222T180000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -1893,11 +3219,11 @@ DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
  e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
  sions.\nTimes are scraped automatically and can change - confirm with the
   rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
- ecked: 2026-12-13T14:23:32.377Z
+ ecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-24-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261224T170000Z
 DTEND:20261224T180000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -1907,11 +3233,11 @@ DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
  e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
  sions.\nTimes are scraped automatically and can change - confirm with the
   rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
- ecked: 2026-12-13T14:23:32.377Z
+ ecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-25-1900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261226T000000Z
 DTEND:20261226T013000Z
 SUMMARY:Meltdown public skate (lights/DJ) - Merrill Fay Arena
@@ -1921,11 +3247,11 @@ DESCRIPTION:Price: $15\n2026-27 times\, "subject to change". Season end da
  te is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime se
  ssions.\nTimes are scraped automatically and can change - confirm with th
  e rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-26-1400@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261226T190000Z
 DTEND:20261226T203000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -1935,11 +3261,11 @@ DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
  \, "subject to change". Season end date is not posted\; hours here expire
   Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
  ally and can change - confirm with the rink.\nSource: https://merrillfaya
- rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-27-1400@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261227T190000Z
 DTEND:20261227T203000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -1949,11 +3275,11 @@ DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
  \, "subject to change". Season end date is not posted\; hours here expire
   Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
  ally and can change - confirm with the rink.\nSource: https://merrillfaya
- rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-28-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261228T170000Z
 DTEND:20261228T180000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -1963,11 +3289,11 @@ DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
  e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
  sions.\nTimes are scraped automatically and can change - confirm with the
   rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
- ecked: 2026-12-13T14:23:32.377Z
+ ecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-29-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261229T170000Z
 DTEND:20261229T180000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -1977,11 +3303,11 @@ DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
  e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
  sions.\nTimes are scraped automatically and can change - confirm with the
   rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
- ecked: 2026-12-13T14:23:32.377Z
+ ecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2026-12-31-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20261231T170000Z
 DTEND:20261231T180000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -1991,11 +3317,11 @@ DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
  e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
  sions.\nTimes are scraped automatically and can change - confirm with the
   rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
- ecked: 2026-12-13T14:23:32.377Z
+ ecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2027-01-01-1900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270102T000000Z
 DTEND:20270102T013000Z
 SUMMARY:Meltdown public skate (lights/DJ) - Merrill Fay Arena
@@ -2005,11 +3331,11 @@ DESCRIPTION:Price: $15\n2026-27 times\, "subject to change". Season end da
  te is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime se
  ssions.\nTimes are scraped automatically and can change - confirm with th
  e rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2027-01-02-1400@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270102T190000Z
 DTEND:20270102T203000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -2019,11 +3345,11 @@ DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
  \, "subject to change". Season end date is not posted\; hours here expire
   Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
  ally and can change - confirm with the rink.\nSource: https://merrillfaya
- rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2027-01-03-1400@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270103T190000Z
 DTEND:20270103T203000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -2033,11 +3359,11 @@ DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
  \, "subject to change". Season end date is not posted\; hours here expire
   Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
  ally and can change - confirm with the rink.\nSource: https://merrillfaya
- rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2027-01-04-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270104T170000Z
 DTEND:20270104T180000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -2047,11 +3373,11 @@ DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
  e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
  sions.\nTimes are scraped automatically and can change - confirm with the
   rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
- ecked: 2026-12-13T14:23:32.377Z
+ ecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2027-01-05-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270105T170000Z
 DTEND:20270105T180000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -2061,11 +3387,11 @@ DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
  e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
  sions.\nTimes are scraped automatically and can change - confirm with the
   rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
- ecked: 2026-12-13T14:23:32.377Z
+ ecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2027-01-07-1200@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270107T170000Z
 DTEND:20270107T180000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -2075,11 +3401,11 @@ DESCRIPTION:Price: $6\n2026-27 times\, "subject to change". Season end dat
  e is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime ses
  sions.\nTimes are scraped automatically and can change - confirm with the
   rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast ch
- ecked: 2026-12-13T14:23:32.377Z
+ ecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2027-01-08-1900@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270109T000000Z
 DTEND:20270109T013000Z
 SUMMARY:Meltdown public skate (lights/DJ) - Merrill Fay Arena
@@ -2089,11 +3415,11 @@ DESCRIPTION:Price: $15\n2026-27 times\, "subject to change". Season end da
  te is not posted\; hours here expire Mar 31\, 2027. No Wed/Fri daytime se
  ssions.\nTimes are scraped automatically and can change - confirm with th
  e rink.\nSource: https://merrillfayarena.com/pages/public-skating\nLast c
- hecked: 2026-12-13T14:23:32.377Z
+ hecked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-fay-2027-01-09-1400@rink-times
-DTSTAMP:20261213T142332Z
+DTSTAMP:20261213T144021Z
 DTSTART:20270109T190000Z
 DTEND:20270109T203000Z
 SUMMARY:Public skate - Merrill Fay Arena
@@ -2103,6 +3429,878 @@ DESCRIPTION:Price: $6 (5 & under free\, senior/military $3)\n2026-27 times
  \, "subject to change". Season end date is not posted\; hours here expire
   Mar 31\, 2027. No Wed/Fri daytime sessions.\nTimes are scraped automatic
  ally and can change - confirm with the rink.\nSource: https://merrillfaya
- rena.com/pages/public-skating\nLast checked: 2026-12-13T14:23:32.377Z
+ rena.com/pages/public-skating\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2026-12-13-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2026-12-19-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261219T190000Z
+DTEND:20261219T210000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2026-12-20-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2026-12-26-1100@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261226T160000Z
+DTEND:20261226T180000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2026-12-27-1100@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261227T160000Z
+DTEND:20261227T180000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-02-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270102T190000Z
+DTEND:20270102T210000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-03-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270103T190000Z
+DTEND:20270103T210000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-09-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270109T190000Z
+DTEND:20270109T210000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-10-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270110T190000Z
+DTEND:20270110T210000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-16-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270116T190000Z
+DTEND:20270116T210000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-17-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270117T190000Z
+DTEND:20270117T210000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-23-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270123T190000Z
+DTEND:20270123T210000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-24-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270124T190000Z
+DTEND:20270124T210000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-30-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270130T190000Z
+DTEND:20270130T210000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-31-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270131T190000Z
+DTEND:20270131T210000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-02-06-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270206T190000Z
+DTEND:20270206T210000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2026-12-15-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261215T143000Z
+DTEND:20261215T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2026-12-17-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261217T143000Z
+DTEND:20261217T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2026-12-22-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261222T143000Z
+DTEND:20261222T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2026-12-24-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261224T143000Z
+DTEND:20261224T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2026-12-28-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261228T143000Z
+DTEND:20261228T163000Z
+SUMMARY:Public Skate - Winter Vacation - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2026-12-29-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261229T143000Z
+DTEND:20261229T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2026-12-30-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261230T143000Z
+DTEND:20261230T163000Z
+SUMMARY:Public Skate - Winter Vacation - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2026-12-31-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261231T143000Z
+DTEND:20261231T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-05-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270105T143000Z
+DTEND:20270105T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-07-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270107T143000Z
+DTEND:20270107T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-12-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270112T143000Z
+DTEND:20270112T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-14-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270114T143000Z
+DTEND:20270114T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-18-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270118T143000Z
+DTEND:20270118T163000Z
+SUMMARY:Public Skate - Martin Luther King Jr. Day - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-19-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270119T143000Z
+DTEND:20270119T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-21-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270121T143000Z
+DTEND:20270121T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-26-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270126T143000Z
+DTEND:20270126T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-01-28-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270128T143000Z
+DTEND:20270128T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-02-02-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270202T143000Z
+DTEND:20270202T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-02-04-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270204T143000Z
+DTEND:20270204T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-02-09-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270209T143000Z
+DTEND:20270209T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-2027-02-11-0930@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270211T143000Z
+DTEND:20270211T163000Z
+SUMMARY:Public Skate - JFK Memorial Coliseum
+LOCATION:JFK Memorial Coliseum\, Manchester\, NH
+URL:https://manchesternh.recdesk.com/Community/Calendar?facilityId=36
+DESCRIPTION:Price: $5\, cash only\nFrom the city RecDesk calendar. Skate r
+ ental $5 on weekends/holidays.\nTimes are scraped automatically and can c
+ hange - confirm with the rink.\nSource: https://manchesternh.recdesk.com/
+ Community/Calendar?facilityId=36\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-14-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261214T150000Z
+DTEND:20261214T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-15-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261215T150000Z
+DTEND:20261215T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-16-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261216T150000Z
+DTEND:20261216T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-17-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261217T150000Z
+DTEND:20261217T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-18-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261218T150000Z
+DTEND:20261218T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-21-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261221T150000Z
+DTEND:20261221T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-22-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261222T150000Z
+DTEND:20261222T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-23-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261223T150000Z
+DTEND:20261223T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-28-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261228T150000Z
+DTEND:20261228T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-29-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261229T150000Z
+DTEND:20261229T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-30-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261230T150000Z
+DTEND:20261230T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-31-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261231T150000Z
+DTEND:20261231T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-18-2015@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261219T011500Z
+DTEND:20261219T023000Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-13-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261213T190000Z
+DTEND:20261213T205000Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-19-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261219T190000Z
+DTEND:20261219T205000Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-20-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261220T190000Z
+DTEND:20261220T205000Z
+SUMMARY:PUBLIC SKATING(Skate w/Santa) - McVann-O’Keefe Memorial Skating 
+ Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-26-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261226T190000Z
+DTEND:20261226T205000Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2026-12-27-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20261227T190000Z
+DTEND:20261227T205000Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2027-01-01-2015@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270102T011500Z
+DTEND:20270102T023000Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2027-01-08-2015@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270109T011500Z
+DTEND:20270109T023000Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2027-01-02-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270102T190000Z
+DTEND:20270102T205000Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2027-01-03-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270103T190000Z
+DTEND:20270103T205000Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2027-01-09-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270109T190000Z
+DTEND:20270109T205000Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2027-01-10-1400@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270110T190000Z
+DTEND:20270110T205000Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2027-01-01-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270101T150000Z
+DTEND:20270101T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2027-01-04-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270104T150000Z
+DTEND:20270104T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2027-01-05-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270105T150000Z
+DTEND:20270105T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2027-01-06-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270106T150000Z
+DTEND:20270106T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2027-01-07-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270107T150000Z
+DTEND:20270107T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
+END:VEVENT
+BEGIN:VEVENT
+UID:peabody-2027-01-08-1000@rink-times
+DTSTAMP:20261213T144021Z
+DTSTART:20270108T150000Z
+DTEND:20270108T164500Z
+SUMMARY:PUBLIC SKATING - McVann-O’Keefe Memorial Skating Rink
+LOCATION:McVann-O’Keefe Memorial Skating Rink\, Peabody\, MA
+URL:https://www.peabody-ma.gov/skatingrink
+DESCRIPTION:Price: Adults $10\, kids/seniors/military $5\nFrom the rink's 
+ own public Google Calendar.\nTimes are scraped automatically and can chan
+ ge - confirm with the rink.\nSource: https://www.peabody-ma.gov/skatingri
+ nk\nLast checked: 2026-12-13T14:40:21.581Z
 END:VEVENT
 END:VCALENDAR

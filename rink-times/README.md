@@ -8,6 +8,8 @@ Each rink in `sources.json` has a `parser`:
 - `static` - weekly hours I read off the rink's page and entered by hand (`rules`), with an `expires` date.
   After that date the rink shows status `stale` and no sessions, so out-of-date hours don't linger.
   Concord, Merrill Fay, Haverhill, Kennebunk, Somersworth.
+- `dover-pdf` - Dover's monthly schedule PDFs (read with `pdftotext`). `recdesk` - Manchester's city RecDesk calendar API.
+  `ics` - Peabody's own public Google Calendar. `gsheet` - Exeter's published master-calendar Google Sheet.
 - `none` - can't be automated; `reason` says why (embedded calendars, JavaScript, 403s, a 404, no posted times).
 
 To update a static rink, edit its `rules` and `expires` in `sources.json` (same shape as the existing ones) and
