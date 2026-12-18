@@ -1,0 +1,154 @@
+toggle_chore:
+  fields:
+    kid: &id002
+      required: true
+      example: Theo
+      selector: &id001
+        text: {}
+    chore:
+      required: true
+      example: Feed Cats
+      selector: *id001
+    done:
+      selector:
+        boolean: {}
+claim_reward:
+  fields:
+    kid: *id002
+    reward:
+      required: true
+      selector: *id001
+undo_claim:
+  fields:
+    history_id:
+      selector: *id001
+adjust_points:
+  fields:
+    kid: *id002
+    delta:
+      selector:
+        number:
+          min: -1000
+          max: 1000
+          mode: box
+    set_to:
+      selector:
+        number:
+          min: 0
+          max: 100000
+          mode: box
+add_kid:
+  fields:
+    name:
+      required: true
+      selector: *id001
+    emoji:
+      selector: *id001
+    color:
+      example: '#3FB950'
+      selector: *id001
+update_kid:
+  fields:
+    kid: *id002
+    name:
+      selector: *id001
+    emoji:
+      selector: *id001
+    color:
+      selector: *id001
+remove_kid:
+  fields:
+    kid: *id002
+add_chore:
+  fields:
+    kid: *id002
+    task:
+      required: true
+      selector: *id001
+    days:
+      selector:
+        select:
+          options: &id003
+          - Mon
+          - Tue
+          - Wed
+          - Thu
+          - Fri
+          - Sat
+          - Sun
+          multiple: true
+    period:
+      selector:
+        select:
+          options:
+          - anytime
+          - morning
+          - afternoon
+          - evening
+    points:
+      default: 1
+      selector:
+        number:
+          min: 0
+          max: 100
+          mode: box
+update_chore:
+  fields:
+    kid: *id002
+    chore:
+      required: true
+      selector: *id001
+    task:
+      selector: *id001
+    days:
+      selector:
+        select:
+          options: *id003
+          multiple: true
+    period:
+      selector:
+        select:
+          options:
+          - anytime
+          - morning
+          - afternoon
+          - evening
+    points:
+      selector:
+        number:
+          min: 0
+          max: 100
+          mode: box
+remove_chore:
+  fields:
+    kid: *id002
+    chore:
+      required: true
+      selector: *id001
+add_reward:
+  fields:
+    kid: *id002
+    name:
+      required: true
+      selector: *id001
+    points:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 10000
+          mode: box
+    emoji:
+      selector: *id001
+remove_reward:
+  fields:
+    kid: *id002
+    reward:
+      required: true
+      selector: *id001
+import_app_data:
+  fields:
+    data:
+      required: true
+      selector:
+        object: {}

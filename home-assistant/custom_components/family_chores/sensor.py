@@ -1,0 +1,87 @@
+from __future__ import annotations
+
+from homeassistant.components.sensor import SensorEntity, SensorStateClass
+from homeassistant.config_entries import ConfigEntry
+from homeassistant.core import HomeAssistant
+from homeassistant.helpers.entity_platform import AddEntitiesCallback
+from homeassistant.util import dt as dt_util
+
+from .const import PERIODS
+from .data import ChoreData
+from .entity import ChoreEntity
+
+
+def current_period() -> str | None:
+    h = dt_util.now().hour
+    for k, p in PERIODS.items():
+        if k != "anytime" and p["start"] <= h < p["end"]:
+            return k
+    return None
+
+
+async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry, add: AddEntitiesCallback) -> None:
+    data: ChoreData = entry.runtime_data
+    ents: list = [FamilySensor(data, entry, None, "summary")]
+    for kid in data.data["kids"]:
+        ents += [KidChoresSensor(data, entry, kid, "chores"), KidPointsSensor(data, entry, kid, "points")]
+    add(ents)
+
+
+class FamilySensor(ChoreEntity, SensorEntity):
+    """State: chores left today across all kids. Attributes: the kid list, for the card."""
+    _attr_name = None
+    _attr_icon = "mdi:broom"
+    _attr_state_class = SensorStateClass.MEASUREMENT
+    _unrecorded_attributes = frozenset({"kids", "history"})
+
+    @property
+    def native_value(self):
+        return sum(sum(1 for c in self.data.today_chores(k) if not c["done"]) for k in self.data.data["kids"])
+
+    @property
+    def extra_state_attributes(self):
+        kids = []
+        for k in self.data.data["kids"]:
+            chores = self.data.today_chores(k)
+            kids.append({"id": k["id"], "name": k["name"], "emoji": k["emoji"], "color": k["color"],
+                         "done": sum(1 for c in chores if c["done"]), "total": len(chores),
+                         "points": self.data.points(k["id"])})
+        return {"kids": kids, "current_period": current_period(), "history": self.data.data["history"][:10]}
+
+
+class KidChoresSensor(ChoreEntity, SensorEntity):
+    """State: chores done today. Attributes: today's chores, points, rewards."""
+    _attr_translation_key = "chores"
+    _attr_icon = "mdi:checkbox-marked-circle-outline"
+    _attr_state_class = SensorStateClass.MEASUREMENT
+    _unrecorded_attributes = frozenset({"chores", "rewards", "all_chores"})
+
+    @property
+    def native_value(self):
+        return sum(1 for c in self.data.today_chores(self.kid) if c["done"])
+
+    @property
+    def extra_state_attributes(self):
+        k = self.kid
+        chores = self.data.today_chores(k)
+        total = len(chores)
+        done = sum(1 for c in chores if c["done"])
+        return {
+            "kid_id": k["id"], "kid_name": k["name"], "emoji": k["emoji"], "color": k["color"],
+            "total": total, "remaining": total - done, "all_done": total > 0 and done == total,
+            "percent": round(done / total * 100) if total else 0,
+            "points": self.data.points(k["id"]), "current_period": current_period(),
+            "chores": chores, "rewards": k["rewards"],
+            "all_chores": k["chores"],
+        }
+
+
+class KidPointsSensor(ChoreEntity, SensorEntity):
+    _attr_translation_key = "points"
+    _attr_icon = "mdi:star"
+    _attr_state_class = SensorStateClass.MEASUREMENT
+    _attr_native_unit_of_measurement = "pts"
+
+    @property
+    def native_value(self):
+        return self.data.points(self.kid_id)

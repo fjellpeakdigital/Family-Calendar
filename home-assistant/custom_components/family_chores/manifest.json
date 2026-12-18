@@ -1,0 +1,13 @@
+{
+  "domain": "family_chores",
+  "name": "Family Chores",
+  "codeowners": ["@fjellpeakdigital"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/fjellpeakdigital/Family-Calendar",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

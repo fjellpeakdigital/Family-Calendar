@@ -1,0 +1,259 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Family Chores",
+        "description": "Chore charts with points, streaks and rewards.",
+        "data": {
+          "seed": "Start with Colette's and Theo's chores from the Family Dashboard app"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Family Chores is already set up."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "chores": {
+        "name": "Chores"
+      },
+      "points": {
+        "name": "Points"
+      }
+    },
+    "todo": {
+      "chores": {
+        "name": "Chores"
+      }
+    }
+  },
+  "services": {
+    "toggle_chore": {
+      "name": "Toggle chore",
+      "description": "Check or uncheck one of today's chores. Points and streak update with it.",
+      "fields": {
+        "kid": {
+          "name": "Kid",
+          "description": "Name or id."
+        },
+        "chore": {
+          "name": "Chore",
+          "description": "Task name or id."
+        },
+        "done": {
+          "name": "Done",
+          "description": "Leave out to toggle."
+        }
+      }
+    },
+    "claim_reward": {
+      "name": "Claim reward",
+      "description": "Spend points on a reward.",
+      "fields": {
+        "kid": {
+          "name": "Kid",
+          "description": "Name or id."
+        },
+        "reward": {
+          "name": "Reward",
+          "description": "Reward name or id."
+        }
+      }
+    },
+    "undo_claim": {
+      "name": "Undo reward claim",
+      "description": "Refund the most recent claim (or a specific one).",
+      "fields": {
+        "history_id": {
+          "name": "Claim id",
+          "description": "From sensor.family_chores history. Leave out for the latest."
+        }
+      }
+    },
+    "adjust_points": {
+      "name": "Adjust points",
+      "description": "Add, remove or set a kid's points.",
+      "fields": {
+        "kid": {
+          "name": "Kid",
+          "description": "Name or id."
+        },
+        "delta": {
+          "name": "Change by",
+          "description": "Positive or negative."
+        },
+        "set_to": {
+          "name": "Set to",
+          "description": "Exact value."
+        }
+      }
+    },
+    "add_kid": {
+      "name": "Add kid",
+      "description": "Add a kid to the chore chart.",
+      "fields": {
+        "name": {
+          "name": "Name",
+          "description": "Kid's name."
+        },
+        "emoji": {
+          "name": "Emoji",
+          "description": "Shown next to the name."
+        },
+        "color": {
+          "name": "Color",
+          "description": "Hex color like #3FB950."
+        }
+      }
+    },
+    "update_kid": {
+      "name": "Update kid",
+      "description": "Rename a kid or change emoji/color.",
+      "fields": {
+        "kid": {
+          "name": "Kid",
+          "description": "Name or id."
+        },
+        "name": {
+          "name": "New name",
+          "description": ""
+        },
+        "emoji": {
+          "name": "Emoji",
+          "description": ""
+        },
+        "color": {
+          "name": "Color",
+          "description": "Hex color."
+        }
+      }
+    },
+    "remove_kid": {
+      "name": "Remove kid",
+      "description": "Remove a kid and their chores, rewards and points.",
+      "fields": {
+        "kid": {
+          "name": "Kid",
+          "description": "Name or id."
+        }
+      }
+    },
+    "add_chore": {
+      "name": "Add chore",
+      "description": "Add a chore for a kid.",
+      "fields": {
+        "kid": {
+          "name": "Kid",
+          "description": "Name or id."
+        },
+        "task": {
+          "name": "Task",
+          "description": "What to do."
+        },
+        "days": {
+          "name": "Days",
+          "description": "Leave out for every day."
+        },
+        "period": {
+          "name": "Time of day",
+          "description": "Groups the chart."
+        },
+        "points": {
+          "name": "Points",
+          "description": "Earned when checked."
+        }
+      }
+    },
+    "update_chore": {
+      "name": "Update chore",
+      "description": "Change a chore's name, days, time of day or points.",
+      "fields": {
+        "kid": {
+          "name": "Kid",
+          "description": "Name or id."
+        },
+        "chore": {
+          "name": "Chore",
+          "description": "Task name or id."
+        },
+        "task": {
+          "name": "New name",
+          "description": ""
+        },
+        "days": {
+          "name": "Days",
+          "description": ""
+        },
+        "period": {
+          "name": "Time of day",
+          "description": ""
+        },
+        "points": {
+          "name": "Points",
+          "description": ""
+        }
+      }
+    },
+    "remove_chore": {
+      "name": "Remove chore",
+      "description": "Delete a chore.",
+      "fields": {
+        "kid": {
+          "name": "Kid",
+          "description": "Name or id."
+        },
+        "chore": {
+          "name": "Chore",
+          "description": "Task name or id."
+        }
+      }
+    },
+    "add_reward": {
+      "name": "Add reward",
+      "description": "Add a reward a kid can claim with points.",
+      "fields": {
+        "kid": {
+          "name": "Kid",
+          "description": "Name or id."
+        },
+        "name": {
+          "name": "Reward",
+          "description": ""
+        },
+        "points": {
+          "name": "Cost",
+          "description": "Points needed."
+        },
+        "emoji": {
+          "name": "Emoji",
+          "description": ""
+        }
+      }
+    },
+    "remove_reward": {
+      "name": "Remove reward",
+      "description": "Delete a reward.",
+      "fields": {
+        "kid": {
+          "name": "Kid",
+          "description": "Name or id."
+        },
+        "reward": {
+          "name": "Reward",
+          "description": "Name or id."
+        }
+      }
+    },
+    "import_app_data": {
+      "name": "Import from Family Dashboard app",
+      "description": "Replace kids, chores, rewards, points and streaks with data exported from the old app's browser storage.",
+      "fields": {
+        "data": {
+          "name": "Data",
+          "description": "Object with fd_people, fd_chore_data, fd_rewards, fd_points, fd_streaks."
+        }
+      }
+    }
+  }
+}
