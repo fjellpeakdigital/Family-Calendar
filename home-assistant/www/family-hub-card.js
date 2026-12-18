@@ -22,7 +22,7 @@
  *
  * Needs family-chores-card.js loaded for the Chores tab.
  */
-const HUB_VERSION = "0.2.0";
+const HUB_VERSION = "0.2.1";
 
 const D_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const D_LONG = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -52,6 +52,8 @@ function tint(hex, a) {
   const f = x.length === 3 ? x.split("").map((c) => c + c).join("") : x;
   return `rgba(${parseInt(f.slice(0, 2), 16)},${parseInt(f.slice(2, 4), 16)},${parseInt(f.slice(4, 6), 16)},${a})`;
 }
+const isEmoji = (s) => !!s && /\p{Extended_Pictographic}/u.test(s);
+const avCls = (p) => (isEmoji(p.avatar) ? "av emoji" : "av");
 const initials = (name) => (name || "?").split(/\s+/).map((p) => p[0]).join("").slice(0, 2).toUpperCase();
 
 function ensureFont() {
@@ -212,7 +214,7 @@ class FamilyHubCard extends HTMLElement {
       ${weather}
       <div class="people">${this._people.map((p) => `
         <button class="person ${this._hidden.has(p.id) ? "off" : ""}" data-person="${p.id}" style="--pc:${p.color}" aria-pressed="${!this._hidden.has(p.id)}">
-          <span class="av">${h(p.avatar || initials(p.name))}</span><span class="pn">${h(p.name)}</span></button>`).join("")}</div>`;
+          <span class="${avCls(p)}">${h(p.avatar || initials(p.name))}</span><span class="pn">${h(p.name)}</span></button>`).join("")}</div>`;
     el.querySelectorAll("[data-person]").forEach((b) => b.addEventListener("click", () => {
       const id = b.dataset.person;
       this._hidden.has(id) ? this._hidden.delete(id) : this._hidden.add(id);
@@ -400,7 +402,7 @@ class FamilyHubCard extends HTMLElement {
           style="--pc:${it.ev.person.color};top:${(it.top / rows) * 100}%;height:calc(${(it.dur / rows) * 100}% - 2px);left:calc(${it.col * w}% + 3px);width:calc(${w}% - 6px)">
           <div class="ev-t">${h(it.ev.title)}</div>
           ${short ? "" : `<div class="ev-m">${this._fmt(it.ev.start)} – ${this._fmt(it.ev.end)}${n === 1 && it.ev.location ? ` · ${h(it.ev.location)}` : ""}</div>`}
-          ${!short && this._people.length > 1 ? `<span class="ev-av">${h(it.ev.person.avatar || initials(it.ev.person.name))}</span>` : ""}
+          ${!short && it.total === 1 && it.dur >= 1 && this._people.length > 1 ? `<span class="ev-av">${h(initials(it.ev.person.name))}</span>` : ""}
         </div>`;
       }
       html += `</div>`;
@@ -476,7 +478,7 @@ class FamilyHubCard extends HTMLElement {
         <div class="sd-date"><span class="sd-dn">${D_SHORT[d.getDay()]}</span><span class="sd-dd">${d.getDate()}</span><span class="sd-m">${M_LONG[d.getMonth()].slice(0, 3)}</span></div>
         <div class="sd-list">${evs.length ? evs.map((ev) => `
           <div class="sd-ev ${!ev.allDay && ev.end < now ? "past" : ""}" data-ev="${this._evIndex(ev)}" style="--pc:${ev.person.color}">
-            <span class="av sm">${h(ev.person.avatar || initials(ev.person.name))}</span>
+            <span class="${avCls(ev.person)} sm">${h(ev.person.avatar || initials(ev.person.name))}</span>
             <div class="sd-x"><div class="sd-t">${h(ev.title)}</div>
             <div class="sd-s">${ev.allDay ? "All day" : `${this._fmt(ev.start)} – ${this._fmt(ev.end)}`}${ev.location ? ` · ${h(ev.location)}` : ""}</div></div>
           </div>`).join("") : `<div class="sd-none">Nothing planned <button class="linkbtn" data-addday="${ymd(d)}">Add something</button></div>`}</div>
@@ -559,7 +561,7 @@ class FamilyHubCard extends HTMLElement {
     const desc = h(ev.description.replace(/<br\s*\/?>/gi, "\n").replace(/<[^>]+>/g, "")).replace(/\n/g, "<br>");
     this._openSheet(`
       <div class="sh-head" style="--pc:${p.color}">
-        <span class="av lg">${h(p.avatar || initials(p.name))}</span>
+        <span class="${avCls(p)} lg">${h(p.avatar || initials(p.name))}</span>
         <div class="sh-ht"><div class="sh-who">${h(p.name)}</div><h2>${h(ev.title)}</h2></div>
         <button class="round" data-close aria-label="Close"><ha-icon icon="mdi:close"></ha-icon></button>
       </div>
@@ -609,7 +611,7 @@ class FamilyHubCard extends HTMLElement {
         <input class="big" name="title" placeholder="What's happening?" value="${h(edit?.title || "")}" required>
         <div class="f-lbl">Whose calendar</div>
         <div class="who">${writable.map((p) => `<button type="button" class="person ${p === who ? "sel" : ""}" data-who="${p.id}" style="--pc:${p.color}">
-          <span class="av">${h(p.avatar || initials(p.name))}</span><span class="pn">${h(p.name)}</span></button>`).join("")}</div>
+          <span class="${avCls(p)}">${h(p.avatar || initials(p.name))}</span><span class="pn">${h(p.name)}</span></button>`).join("")}</div>
         <label class="tog"><input type="checkbox" name="allday" ${allDay ? "checked" : ""}><span class="sw"></span>All day</label>
         <div class="f-row">
           <label>Starts<input type="date" name="sd" value="${ymd(s)}" required></label>
@@ -791,9 +793,11 @@ const HUB_CSS = `
   .people { margin-left: auto; display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
   .person { display: flex; flex-direction: column; align-items: center; gap: 4px; background: none; border: none; padding: 4px 2px; width: 64px; transition: opacity .2s, transform .15s; }
   .person:active { transform: scale(.94); }
-  .person .av { width: 46px; height: 46px; font-size: 18px; box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--pc); }
+  .person .av { width: 46px; height: 46px; font-size: 19px; box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--pc); }
   .person .pn { font-size: 12px; font-weight: 700; max-width: 64px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .person.off { opacity: .35; } .person.off .av { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--line); filter: grayscale(1); }
+  .av.emoji { font-size: 26px; background: color-mix(in srgb, var(--pc) 22%, var(--surface)); }
+  .av.sm.emoji { font-size: 17px; } .av.lg.emoji { font-size: 30px; }
   .av { display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; background: var(--pc); color: #fff; font-weight: 800; flex-shrink: 0; line-height: 1; }
   .av.sm { width: 30px; height: 30px; font-size: 13px; } .av.lg { width: 52px; height: 52px; font-size: 22px; }
 
