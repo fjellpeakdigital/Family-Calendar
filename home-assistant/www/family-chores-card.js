@@ -8,7 +8,7 @@
  * show_rewards: true
  * celebrate: true           # confetti + "All done" overlay
  */
-const FCH_VERSION = "0.1.0";
+const FCH_VERSION = "0.1.1";
 const PERIODS = {
   morning: { label: "Morning", emoji: "🌅" },
   afternoon: { label: "Afternoon", emoji: "☀️" },
@@ -86,7 +86,7 @@ class FamilyChoresCard extends HTMLElement {
     if (this._config.title) html += `<div class="title">${escH(this._config.title)}</div>`;
     if (!kids.length) html += `<div class="empty">No kids set up yet. Use the family_chores.add_kid action.</div>`;
     else if (compact) html += `<div class="strip">${kids.map((k) => this._compactKid(k)).join("")}</div>`;
-    else html += `<div class="cols" style="--n:${kids.length}">${kids.map((k) => this._kidCol(k, summary.attributes.current_period)).join("")}</div>`;
+    else html += `<div class="cols"${this._config.min_column_width ? ` style="--min-col:${Number(this._config.min_column_width)}px"` : ""}>${kids.map((k) => this._kidCol(k, summary.attributes.current_period)).join("")}</div>`;
     if (this._toast) {
       html += `<div class="toast"><span>${escH(this._toast.text)}</span>${this._toast.undo ? `<button class="undo">Undo</button>` : ""}</div>`;
     }
@@ -206,12 +206,13 @@ const CSS = `
   ha-card { padding: 12px; position: relative; overflow: hidden; }
   .title { font-size: 18px; font-weight: 600; margin: 0 0 10px 2px; color: var(--primary-text-color); }
   .empty, .none { color: var(--secondary-text-color); padding: 16px; text-align: center; font-size: 14px; }
-  .cols { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 12px; }
-  .kid { position: relative; border-radius: 16px; background: rgba(127,127,127,.06); border: 1px solid var(--divider-color, rgba(127,127,127,.18)); padding: 12px; overflow: hidden; display: flex; flex-direction: column; gap: 8px; }
-  .kh { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; align-items: center; }
-  .kn { font-size: 22px; font-weight: 700; color: var(--kc); }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(var(--min-col, 170px), 1fr)); gap: 10px; }
+  .kid { position: relative; border-radius: 16px; background: rgba(127,127,127,.06); border: 1px solid var(--divider-color, rgba(127,127,127,.18)); padding: 10px; overflow: hidden; display: flex; flex-direction: column; gap: 8px; }
+  .kh { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; align-items: center; }
+  .kn { grid-column: 1 / -1; font-size: 20px; font-weight: 700; color: var(--kc); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .pts { font-size: 13px; font-weight: 700; background: rgba(210,153,34,.16); color: #D29922; padding: 3px 10px; border-radius: 999px; }
-  .prog { grid-column: 1 / -1; font-size: 12px; color: var(--secondary-text-color); }
+  .prog { grid-row: 2; grid-column: 1; font-size: 12px; color: var(--secondary-text-color); }
+  .pts { grid-row: 2; grid-column: 2; }
   .pb { grid-column: 1 / -1; height: 8px; border-radius: 999px; background: rgba(127,127,127,.18); overflow: hidden; }
   .pb > div { height: 100%; border-radius: 999px; background: var(--kc); transition: width .3s; }
   .list { display: flex; flex-direction: column; gap: 6px; }
@@ -219,13 +220,13 @@ const CSS = `
   .div::after { content: ""; flex: 1; height: 1px; background: var(--divider-color, rgba(127,127,127,.2)); }
   .div.active { color: var(--kc); }
   .chore { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; border: 1px solid var(--divider-color, rgba(127,127,127,.18));
-    background: var(--card-background-color, transparent); border-radius: 12px; padding: 10px 12px; font: inherit; color: var(--primary-text-color); cursor: pointer;
+    background: var(--card-background-color, transparent); border-radius: 12px; padding: 8px 10px; font: inherit; color: var(--primary-text-color); cursor: pointer;
     min-height: 48px; transition: transform .08s, opacity .2s; -webkit-tap-highlight-color: transparent; }
   .chore:active { transform: scale(.98); }
   .chore.dim { opacity: .55; }
   .cb { width: 26px; height: 26px; border-radius: 8px; border: 2px solid var(--kc); display: flex; align-items: center; justify-content: center; font-weight: 800; color: #fff; flex-shrink: 0; font-size: 15px; }
   .chore.done .cb { background: var(--kc); }
-  .ct { flex: 1; font-size: 16px; font-weight: 500; }
+  .ct { flex: 1; font-size: 15px; font-weight: 500; line-height: 1.2; }
   .chore.done .ct { text-decoration: line-through; color: var(--secondary-text-color); }
   .streak { font-size: 12px; font-weight: 700; color: #F0883E; }
   .cp { font-size: 12px; font-weight: 700; color: var(--secondary-text-color); }

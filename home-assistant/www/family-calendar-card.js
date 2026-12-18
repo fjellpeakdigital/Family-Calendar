@@ -17,7 +17,7 @@
  *     color: "#FF7EB3"
  *     calendars: [calendar.jones_b_kayla_gmail_com]
  */
-const FC_VERSION = "0.1.0";
+const FC_VERSION = "0.1.1";
 const DAY_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const DAY_FULL = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const MONTH_FULL = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -136,12 +136,13 @@ class FamilyCalendarCard extends HTMLElement {
     }
     this._error = null;
     const results = await Promise.all(jobs);
-    // De-duplicate events shared between calendars (same uid + start), keep first person.
+    // De-duplicate events that show up on more than one calendar (shared invites, a kid's
+    // calendar plus their team calendar), keeping the first person listed.
     const seen = new Set();
     this._events = results.flat().filter((e) => {
-      const k = `${e.uid}|${e.start.getTime()}`;
-      if (seen.has(k)) return false;
-      seen.add(k);
+      const keys = [`u|${e.uid}|${+e.start}`, `t|${e.title.trim().toLowerCase()}|${+e.start}|${+e.end}`];
+      if (keys.some((k) => seen.has(k))) return false;
+      keys.forEach((k) => seen.add(k));
       return true;
     });
     this._range = key;
