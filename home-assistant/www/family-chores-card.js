@@ -8,7 +8,7 @@
  * show_rewards: true
  * celebrate: true           # confetti + "All done" overlay
  */
-const FCH_VERSION = "0.1.1";
+const FCH_VERSION = "0.2.0";
 const PERIODS = {
   morning: { label: "Morning", emoji: "🌅" },
   afternoon: { label: "Afternoon", emoji: "☀️" },
@@ -114,10 +114,10 @@ class FamilyChoresCard extends HTMLElement {
     const a = st.attributes;
     let html = `<div class="kid ${a.all_done ? "alldone" : ""}" data-kidcol="${escH(a.kid_id)}" style="--kc:${escH(a.color)}">
       <div class="kh">
-        <div class="kn">${escH(a.emoji)} ${escH(a.kid_name)}</div>
-        <div class="pts">⭐ ${a.points} pts</div>
-        <div class="prog">${st.state} / ${a.total} done</div>
-        <div class="pb"><div style="width:${a.percent}%"></div></div>
+        <div class="kav" style="--p:${a.percent}"><span>${escH(a.emoji)}</span></div>
+        <div class="kmeta"><div class="kn">${escH(a.kid_name)}</div>
+          <div class="prog">${a.all_done ? "All done today!" : `${a.remaining} to go · ${st.state} of ${a.total} done`}</div></div>
+        <div class="pts">⭐ ${a.points}</div>
       </div><div class="list">`;
     if (!a.total) html += `<div class="none">No chores today!</div>`;
     let last = null;
@@ -207,13 +207,16 @@ const CSS = `
   .title { font-size: 18px; font-weight: 600; margin: 0 0 10px 2px; color: var(--primary-text-color); }
   .empty, .none { color: var(--secondary-text-color); padding: 16px; text-align: center; font-size: 14px; }
   .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(var(--min-col, 170px), 1fr)); gap: 10px; }
-  .kid { position: relative; border-radius: 16px; background: rgba(127,127,127,.06); border: 1px solid var(--divider-color, rgba(127,127,127,.18)); padding: 10px; overflow: hidden; display: flex; flex-direction: column; gap: 8px; }
-  .kh { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; align-items: center; }
-  .kn { grid-column: 1 / -1; font-size: 20px; font-weight: 700; color: var(--kc); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .pts { font-size: 13px; font-weight: 700; background: rgba(210,153,34,.16); color: #D29922; padding: 3px 10px; border-radius: 999px; }
-  .prog { grid-row: 2; grid-column: 1; font-size: 12px; color: var(--secondary-text-color); }
-  .pts { grid-row: 2; grid-column: 2; }
-  .pb { grid-column: 1 / -1; height: 8px; border-radius: 999px; background: rgba(127,127,127,.18); overflow: hidden; }
+  .kid { position: relative; border-radius: 20px; background: color-mix(in srgb, var(--kc) 6%, var(--card-background-color, transparent)); border: 1px solid var(--divider-color, rgba(127,127,127,.18)); padding: 12px; overflow: hidden; display: flex; flex-direction: column; gap: 8px; }
+  .kh { display: flex; align-items: center; gap: 12px; padding: 2px 2px 6px; }
+  .kav { width: 58px; height: 58px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center;
+    background: conic-gradient(var(--kc) calc(var(--p) * 1%), rgba(127,127,127,.18) 0); transition: background .4s; }
+  .kav span { width: 48px; height: 48px; border-radius: 50%; background: var(--card-background-color, #fff); display: flex; align-items: center; justify-content: center; font-size: 26px; }
+  .kmeta { flex: 1; min-width: 0; }
+  .kn { font-size: 22px; font-weight: 800; color: var(--kc); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.1; }
+  .prog { font-size: 13px; font-weight: 600; color: var(--secondary-text-color); margin-top: 2px; }
+  .pts { font-size: 15px; font-weight: 800; background: rgba(210,153,34,.16); color: #C08A12; padding: 6px 12px; border-radius: 999px; white-space: nowrap; }
+  .pb { height: 8px; border-radius: 999px; background: rgba(127,127,127,.18); overflow: hidden; }
   .pb > div { height: 100%; border-radius: 999px; background: var(--kc); transition: width .3s; }
   .list { display: flex; flex-direction: column; gap: 6px; }
   .div { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--secondary-text-color); margin-top: 4px; display: flex; align-items: center; gap: 8px; }
@@ -221,12 +224,12 @@ const CSS = `
   .div.active { color: var(--kc); }
   .chore { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; border: 1px solid var(--divider-color, rgba(127,127,127,.18));
     background: var(--card-background-color, transparent); border-radius: 12px; padding: 8px 10px; font: inherit; color: var(--primary-text-color); cursor: pointer;
-    min-height: 48px; transition: transform .08s, opacity .2s; -webkit-tap-highlight-color: transparent; }
+    min-height: 54px; transition: transform .08s, opacity .2s; -webkit-tap-highlight-color: transparent; }
   .chore:active { transform: scale(.98); }
   .chore.dim { opacity: .55; }
-  .cb { width: 26px; height: 26px; border-radius: 8px; border: 2px solid var(--kc); display: flex; align-items: center; justify-content: center; font-weight: 800; color: #fff; flex-shrink: 0; font-size: 15px; }
+  .cb { width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--kc); display: flex; align-items: center; justify-content: center; font-weight: 800; color: #fff; flex-shrink: 0; font-size: 15px; }
   .chore.done .cb { background: var(--kc); }
-  .ct { flex: 1; font-size: 15px; font-weight: 500; line-height: 1.2; }
+  .ct { flex: 1; font-size: 16px; font-weight: 700; line-height: 1.2; }
   .chore.done .ct { text-decoration: line-through; color: var(--secondary-text-color); }
   .streak { font-size: 12px; font-weight: 700; color: #F0883E; }
   .cp { font-size: 12px; font-weight: 700; color: var(--secondary-text-color); }
