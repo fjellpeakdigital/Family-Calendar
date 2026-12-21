@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import copy
+
 from homeassistant.components.sensor import SensorEntity, SensorStateClass
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
@@ -46,7 +48,7 @@ class FamilySensor(ChoreEntity, SensorEntity):
             kids.append({"id": k["id"], "name": k["name"], "emoji": k["emoji"], "color": k["color"],
                          "done": sum(1 for c in chores if c["done"]), "total": len(chores),
                          "points": self.data.points(k["id"])})
-        return {"kids": kids, "current_period": current_period(), "history": self.data.data["history"][:10]}
+        return {"kids": kids, "current_period": current_period(), "history": copy.deepcopy(self.data.data["history"][:10])}
 
 
 class KidChoresSensor(ChoreEntity, SensorEntity):
@@ -71,8 +73,10 @@ class KidChoresSensor(ChoreEntity, SensorEntity):
             "total": total, "remaining": total - done, "all_done": total > 0 and done == total,
             "percent": round(done / total * 100) if total else 0,
             "points": self.data.points(k["id"]), "current_period": current_period(),
-            "chores": chores, "rewards": k["rewards"],
-            "all_chores": k["chores"],
+            # Deep copies: HA compares old and new attributes to decide whether to fire a
+            # state change, so handing it our live lists would hide in-place edits.
+            "chores": chores, "rewards": copy.deepcopy(k["rewards"]),
+            "all_chores": copy.deepcopy(k["chores"]),
         }
 
 

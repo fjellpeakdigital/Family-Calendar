@@ -118,3 +118,23 @@ async def test_kid_crud_and_import(hass: HomeAssistant, hass_storage):
     s = hass.states.get("sensor.colette_chores")
     assert s.attributes["points"] == 17 and s.attributes["rewards"][0]["name"] == "Movie night"
     assert s.attributes["chores"][0]["period"] == "morning"
+
+
+async def test_edits_fire_state_changes(hass: HomeAssistant):
+    """Editing chores/rewards in place must still reach the frontend as a state change."""
+    await _setup(hass)
+    events = []
+    hass.bus.async_listen("state_changed", lambda e: events.append(e) if e.data["entity_id"] == "sensor.theo_chores" else None)
+    await call(hass, "add_chore", kid="Theo", task="Walk dog", days=["Mon"], points=3)
+    await hass.async_block_till_done()
+    assert events and any(c["task"] == "Walk dog" for c in events[-1].data["new_state"].attributes["all_chores"])
+    assert not any(c["task"] == "Walk dog" for c in events[-1].data["old_state"].attributes["all_chores"])
+    n = len(events)
+    await call(hass, "update_chore", kid="Theo", chore="Walk dog", points=5)
+    await hass.async_block_till_done()
+    assert len(events) > n
+    assert next(c for c in events[-1].data["new_state"].attributes["all_chores"] if c["task"] == "Walk dog")["points"] == 5
+    n = len(events)
+    await call(hass, "add_reward", kid="Theo", name="Pizza", points=10)
+    await hass.async_block_till_done()
+    assert len(events) > n and events[-1].data["new_state"].attributes["rewards"][0]["name"] == "Pizza"
