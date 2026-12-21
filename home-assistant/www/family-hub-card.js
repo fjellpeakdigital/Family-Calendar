@@ -22,7 +22,7 @@
  *
  * Needs family-chores-card.js loaded for the Chores tab.
  */
-const HUB_VERSION = "0.2.1";
+const HUB_VERSION = "0.3.0";
 
 const D_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const D_LONG = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -111,6 +111,7 @@ class FamilyHubCard extends HTMLElement {
     this._applyTheme();
     const chores = this.shadowRoot.querySelector("family-chores-card");
     if (chores) chores.hass = hass;
+    if (this._tab === "chores" && this._manage && this._manageSig() !== this._manageSeen) this._renderContent();
     const w = hass.states[this._config.weather];
     if (w && w.last_updated !== this._wSeen) { this._wSeen = w.last_updated; this._renderHeader(); }
     if (Date.now() - this._fetchedAt > 5 * 60_000 && !this._loading) this._refresh();
@@ -680,7 +681,10 @@ class FamilyHubCard extends HTMLElement {
 
   // ------------------------------------------------------------------ chores
   _renderChores(main) {
-    main.innerHTML = `<div class="pane-title"><h1>Chores</h1><div class="sub">${D_LONG[new Date().getDay()]}</div></div><div class="chores-wrap"></div>`;
+    if (this._manage) return this._renderManage(main);
+    main.innerHTML = `<div class="pane-title"><h1>Chores</h1><div class="sub">${D_LONG[new Date().getDay()]}</div>
+      <div class="grow"></div><button class="pill" data-manage><ha-icon icon="mdi:cog-outline"></ha-icon> Manage</button></div><div class="chores-wrap"></div>`;
+    main.querySelector("[data-manage]").addEventListener("click", () => this._askPin(() => { this._manage = true; this._touchManage(); this._renderContent(); }));
     if (!customElements.get("family-chores-card")) {
       main.querySelector(".chores-wrap").innerHTML = `<div class="empty">Load family-chores-card.js as a dashboard resource to see chores here.</div>`;
       return;
@@ -689,6 +693,207 @@ class FamilyHubCard extends HTMLElement {
     el.setConfig({ mode: "full", min_column_width: 240, embedded: true, ...(this._config.chores || {}) });
     el.hass = this._hass;
     main.querySelector(".chores-wrap").appendChild(el);
+  }
+
+  // ------------------------------------------------------------------ parent: manage chores
+  _askPin(ok) {
+    const pin = this._config.parent_pin != null ? String(this._config.parent_pin) : "";
+    if (!pin) return ok();
+    let typed = "";
+    this._openSheet(`
+      <div class="sh-head"><h2>Parents only</h2><button class="round" data-close aria-label="Close"><ha-icon icon="mdi:close"></ha-icon></button></div>
+      <div class="pin-dots">${pin.split("").map(() => "<i></i>").join("")}</div>
+      <div class="pinpad">${[1, 2, 3, 4, 5, 6, 7, 8, 9, "", 0, "⌫"].map((k) => k === "" ? "<span></span>" : `<button data-k="${k}">${k}</button>`).join("")}</div>`, (sh) => {
+      const dots = sh.querySelectorAll(".pin-dots i");
+      const paint = () => dots.forEach((d, i) => d.classList.toggle("on", i < typed.length));
+      sh.querySelectorAll("[data-k]").forEach((b) => b.addEventListener("click", () => {
+        const k = b.dataset.k;
+        typed = k === "⌫" ? typed.slice(0, -1) : (typed + k).slice(0, pin.length);
+        paint();
+        if (typed.length === pin.length) {
+          if (typed === pin) { this._closeSheet(); ok(); }
+          else { sh.querySelector(".pin-dots").classList.add("shake"); setTimeout(() => { typed = ""; paint(); sh.querySelector(".pin-dots")?.classList.remove("shake"); }, 450); }
+        }
+      }));
+    });
+  }
+
+  _touchManage() {
+    clearTimeout(this._manageT);
+    // Drop back to the kids' view after 5 idle minutes so the wall panel isn't left in edit mode.
+    this._manageT = setTimeout(() => { this._manage = false; if (this._tab === "chores") this._renderContent(); }, 5 * 60_000);
+  }
+
+  _kidSensors() {
+    return Object.entries(this._hass.states)
+      .filter(([id, st]) => id.startsWith("sensor.") && st.attributes.kid_id && Array.isArray(st.attributes.all_chores))
+      .map(([id, st]) => ({ id, ...st.attributes }));
+  }
+
+  _manageSig() {
+    return this._kidSensors().map((k) => JSON.stringify([k.all_chores, k.rewards, k.points, k.kid_name])).join("|");
+  }
+
+  _daysLabel(days) {
+    const all = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+    if (days.length === 7) return "Every day";
+    if (days.length === 5 && !days.includes("Sat") && !days.includes("Sun")) return "Weekdays";
+    if (days.length === 2 && days.includes("Sat") && days.includes("Sun")) return "Weekends";
+    return all.filter((d) => days.includes(d)).join(" · ");
+  }
+
+  _renderManage(main) {
+    const kids = this._kidSensors();
+    this._manageSeen = this._manageSig();
+    if (!kids.length) { main.innerHTML = `<div class="empty">No kids in Family Chores yet.</div>`; return; }
+    if (!this._mKid || !kids.some((k) => k.kid_id === this._mKid)) this._mKid = kids[0].kid_id;
+    const k = kids.find((x) => x.kid_id === this._mKid);
+    const P = { anytime: "Any time", morning: "🌅 Morning", afternoon: "☀️ Afternoon", evening: "🌙 Evening" };
+    main.innerHTML = `
+      <div class="pane-title"><h1>Manage chores</h1><div class="grow"></div><button class="btn primary" data-done>Done</button></div>
+      <div class="mg-kids">${kids.map((x) => `<button class="mg-kid ${x.kid_id === k.kid_id ? "on" : ""}" data-kid="${h(x.kid_id)}" style="--pc:${h(x.color)}">
+        <span class="av emoji">${h(x.emoji)}</span><span>${h(x.kid_name)}</span></button>`).join("")}</div>
+      <div class="mg" style="--pc:${h(k.color)}">
+        <section class="mg-sec">
+          <div class="mg-h"><h3>Chores</h3><button class="btn ghost" data-addchore><ha-icon icon="mdi:plus"></ha-icon>Add chore</button></div>
+          ${k.all_chores.length ? k.all_chores.map((c) => `
+            <button class="mg-row" data-chore="${h(c.id)}">
+              <div class="mg-x"><div class="mg-t">${h(c.task)}</div><div class="mg-s">${h(this._daysLabel(c.days))} · ${h(P[c.period] || P.anytime)}</div></div>
+              <span class="mg-pts">⭐ ${c.points}</span><ha-icon icon="mdi:chevron-right"></ha-icon></button>`).join("")
+            : `<div class="empty">No chores yet for ${h(k.kid_name)}.</div>`}
+        </section>
+        <section class="mg-sec side">
+          <div class="mg-h"><h3>Points</h3></div>
+          <div class="mg-points"><button class="round" data-pts="-1" aria-label="Remove a point"><ha-icon icon="mdi:minus"></ha-icon></button>
+            <div class="mg-big">⭐ ${k.points}</div>
+            <button class="round" data-pts="1" aria-label="Add a point"><ha-icon icon="mdi:plus"></ha-icon></button></div>
+          <div class="mg-h"><h3>Rewards</h3><button class="btn ghost" data-addreward><ha-icon icon="mdi:plus"></ha-icon>Add</button></div>
+          ${k.rewards.length ? k.rewards.map((r) => `<div class="mg-rw"><span class="mg-re">${h(r.emoji || "🎁")}</span>
+            <div class="mg-x"><div class="mg-t">${h(r.name)}</div><div class="mg-s">⭐ ${r.points} points</div></div>
+            <button class="x" data-delreward="${h(r.id)}" aria-label="Delete reward"><ha-icon icon="mdi:trash-can-outline"></ha-icon></button></div>`).join("")
+            : `<div class="mg-s" style="padding:6px 2px">No rewards yet. Add something to save up for.</div>`}
+        </section>
+      </div>`;
+    const kid = k.kid_id;
+    main.querySelector("[data-done]").addEventListener("click", () => { this._manage = false; clearTimeout(this._manageT); this._renderContent(); });
+    main.querySelectorAll("[data-kid]").forEach((b) => b.addEventListener("click", () => { this._mKid = b.dataset.kid; this._touchManage(); this._renderContent(); }));
+    main.querySelector("[data-addchore]").addEventListener("click", () => this._choreForm(k));
+    main.querySelectorAll("[data-chore]").forEach((b) => b.addEventListener("click", () => this._choreForm(k, k.all_chores.find((c) => c.id === b.dataset.chore))));
+    main.querySelectorAll("[data-pts]").forEach((b) => b.addEventListener("click", () => { this._touchManage(); this._choreCall("adjust_points", { kid, delta: Number(b.dataset.pts) }); }));
+    main.querySelector("[data-addreward]").addEventListener("click", () => this._rewardForm(k));
+    main.querySelectorAll("[data-delreward]").forEach((b) => b.addEventListener("click", () => {
+      if (!b.classList.contains("confirm")) { b.classList.add("confirm"); setTimeout(() => b.classList.remove("confirm"), 3000); return; }
+      this._choreCall("remove_reward", { kid, reward: b.dataset.delreward }, "Reward removed");
+    }));
+  }
+
+  async _choreCall(service, data, msg) {
+    try {
+      await this._hass.callService("family_chores", service, data);
+      if (msg) this._toast(msg);
+      return true;
+    } catch (e) {
+      this._toast(e.message || String(e), true);
+      return false;
+    }
+  }
+
+  _choreForm(k, chore) {
+    this._touchManage();
+    const ALL = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+    let days = new Set(chore ? chore.days : ALL);
+    let period = chore?.period || "anytime";
+    let pts = chore ? chore.points : 1;
+    const periods = { anytime: "Any time", morning: "🌅 Morning", afternoon: "☀️ Afternoon", evening: "🌙 Evening" };
+    this._openSheet(`
+      <div class="sh-head" style="--pc:${h(k.color)}"><span class="av emoji lg">${h(k.emoji)}</span>
+        <div class="sh-ht"><div class="sh-who">${h(k.kid_name)}</div><h2>${chore ? "Edit chore" : "New chore"}</h2></div>
+        <button class="round" data-close aria-label="Close"><ha-icon icon="mdi:close"></ha-icon></button></div>
+      <form class="form" autocomplete="off">
+        <input class="big" name="task" placeholder="Chore name, like Feed the cats" value="${h(chore?.task || "")}" required>
+        <div class="f-lbl">Which days</div>
+        <div class="daychips">${ALL.map((d) => `<button type="button" class="dchip" data-d="${d}">${d}</button>`).join("")}</div>
+        <div class="quick"><button type="button" class="linkbtn" data-q="all">Every day</button><button type="button" class="linkbtn" data-q="wk">Weekdays</button><button type="button" class="linkbtn" data-q="we">Weekends</button></div>
+        <div class="f-lbl">Time of day</div>
+        <div class="seg wide">${Object.entries(periods).map(([key, v]) => `<button type="button" data-p="${key}">${v}</button>`).join("")}</div>
+        <div class="f-lbl">Points</div>
+        <div class="ptsrow"><button type="button" class="round" data-step="-1"><ha-icon icon="mdi:minus"></ha-icon></button>
+          <div class="ptsval"></div><button type="button" class="round" data-step="1"><ha-icon icon="mdi:plus"></ha-icon></button>
+          <div class="presets">${[1, 2, 3, 5, 10].map((n) => `<button type="button" class="dchip" data-pre="${n}">${n}</button>`).join("")}</div></div>
+        <div class="sh-actions">
+          ${chore ? `<button type="button" class="btn danger" data-del><ha-icon icon="mdi:trash-can-outline"></ha-icon><span>Delete</span></button><div class="grow"></div>` : ""}
+          <button type="button" class="btn ghost" data-close>Cancel</button><button type="submit" class="btn primary">${chore ? "Save" : "Add chore"}</button></div>
+      </form>`, (sh) => {
+      const form = sh.querySelector("form");
+      const paint = () => {
+        sh.querySelectorAll("[data-d]").forEach((b) => b.classList.toggle("on", days.has(b.dataset.d)));
+        sh.querySelectorAll("[data-p]").forEach((b) => b.classList.toggle("on", b.dataset.p === period));
+        sh.querySelectorAll("[data-pre]").forEach((b) => b.classList.toggle("on", Number(b.dataset.pre) === pts));
+        sh.querySelector(".ptsval").textContent = `⭐ ${pts}`;
+      };
+      paint();
+      sh.querySelectorAll("[data-d]").forEach((b) => b.addEventListener("click", () => { days.has(b.dataset.d) ? days.delete(b.dataset.d) : days.add(b.dataset.d); paint(); }));
+      sh.querySelectorAll("[data-q]").forEach((b) => b.addEventListener("click", () => {
+        days = new Set(b.dataset.q === "all" ? ALL : b.dataset.q === "wk" ? ALL.slice(0, 5) : ["Sat", "Sun"]); paint();
+      }));
+      sh.querySelectorAll("[data-p]").forEach((b) => b.addEventListener("click", () => { period = b.dataset.p; paint(); }));
+      sh.querySelectorAll("[data-step]").forEach((b) => b.addEventListener("click", () => { pts = Math.max(0, Math.min(100, pts + Number(b.dataset.step))); paint(); }));
+      sh.querySelectorAll("[data-pre]").forEach((b) => b.addEventListener("click", () => { pts = Number(b.dataset.pre); paint(); }));
+      sh.querySelector("[data-del]")?.addEventListener("click", async (e) => {
+        const b = e.currentTarget;
+        if (!b.classList.contains("confirm")) { b.classList.add("confirm"); b.querySelector("span").textContent = "Tap again to delete"; return; }
+        if (await this._choreCall("remove_chore", { kid: k.kid_id, chore: chore.id }, `Removed ${chore.task}`)) this._closeSheet();
+      });
+      if (!chore) setTimeout(() => form.task.focus(), 250);
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const task = form.task.value.trim();
+        if (!task) return;
+        if (!days.size) { this._toast("Pick at least one day", true); return; }
+        const data = { kid: k.kid_id, task, days: ALL.filter((d) => days.has(d)), period, points: pts };
+        const ok = chore
+          ? await this._choreCall("update_chore", { ...data, chore: chore.id }, "Chore saved")
+          : await this._choreCall("add_chore", data, `Added ${task} for ${k.kid_name}`);
+        if (ok) this._closeSheet();
+      });
+    });
+  }
+
+  _rewardForm(k) {
+    this._touchManage();
+    const EMO = ["🎁", "🍦", "🎬", "🎮", "📱", "🍕", "🧸", "📚", "🛝", "💵", "🌙", "🎨"];
+    let emoji = EMO[0];
+    let pts = 10;
+    this._openSheet(`
+      <div class="sh-head"><h2>New reward for ${h(k.kid_name)}</h2><button class="round" data-close aria-label="Close"><ha-icon icon="mdi:close"></ha-icon></button></div>
+      <form class="form" autocomplete="off">
+        <input class="big" name="name" placeholder="Reward, like Movie night" required>
+        <div class="f-lbl">Icon</div>
+        <div class="daychips">${EMO.map((e) => `<button type="button" class="dchip emo" data-e="${e}">${e}</button>`).join("")}</div>
+        <div class="f-lbl">Costs</div>
+        <div class="ptsrow"><button type="button" class="round" data-step="-1"><ha-icon icon="mdi:minus"></ha-icon></button>
+          <div class="ptsval"></div><button type="button" class="round" data-step="1"><ha-icon icon="mdi:plus"></ha-icon></button>
+          <div class="presets">${[5, 10, 20, 50, 100].map((n) => `<button type="button" class="dchip" data-pre="${n}">${n}</button>`).join("")}</div></div>
+        <div class="sh-actions"><button type="button" class="btn ghost" data-close>Cancel</button><button type="submit" class="btn primary">Add reward</button></div>
+      </form>`, (sh) => {
+      const form = sh.querySelector("form");
+      const paint = () => {
+        sh.querySelectorAll("[data-e]").forEach((b) => b.classList.toggle("on", b.dataset.e === emoji));
+        sh.querySelectorAll("[data-pre]").forEach((b) => b.classList.toggle("on", Number(b.dataset.pre) === pts));
+        sh.querySelector(".ptsval").textContent = `⭐ ${pts}`;
+      };
+      paint();
+      sh.querySelectorAll("[data-e]").forEach((b) => b.addEventListener("click", () => { emoji = b.dataset.e; paint(); }));
+      sh.querySelectorAll("[data-step]").forEach((b) => b.addEventListener("click", () => { pts = Math.max(1, Math.min(10000, pts + Number(b.dataset.step))); paint(); }));
+      sh.querySelectorAll("[data-pre]").forEach((b) => b.addEventListener("click", () => { pts = Number(b.dataset.pre); paint(); }));
+      setTimeout(() => form.name.focus(), 250);
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const name = form.name.value.trim();
+        if (!name) return;
+        if (await this._choreCall("add_reward", { kid: k.kid_id, name, points: pts, emoji }, `Added ${name}`)) this._closeSheet();
+      });
+    });
   }
 
   // ------------------------------------------------------------------ lists
@@ -960,6 +1165,48 @@ const HUB_CSS = `
   .x { border: none; background: none; color: var(--mute); padding: 6px; }
   .done-hdr { display: flex; justify-content: space-between; align-items: center; color: var(--mute); font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; padding: 14px 4px 4px; }
 
+
+  /* manage chores */
+  .pane-title .grow { flex: 1; } .pane-title { align-items: center; }
+  .pill ha-icon { --mdc-icon-size: 18px; vertical-align: -3px; }
+  .mg-kids { display: flex; gap: 8px; margin-bottom: 12px; flex-shrink: 0; }
+  .mg-kid { display: flex; align-items: center; gap: 10px; border: 2px solid var(--line); background: var(--surface2); border-radius: 999px; padding: 4px 18px 4px 4px; font-weight: 800; font-size: 16px; }
+  .mg-kid .av { width: 40px; height: 40px; font-size: 22px; }
+  .mg-kid.on { border-color: var(--pc); background: color-mix(in srgb, var(--pc) 12%, var(--surface)); }
+  .mg { flex: 1; display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(260px, 1fr); gap: 16px; min-height: 0; }
+  .mg-sec { display: flex; flex-direction: column; gap: 8px; overflow-y: auto; min-height: 0; padding-right: 4px; }
+  .mg-sec.side { background: var(--surface2); border-radius: 18px; padding: 12px 14px; }
+  .mg-h { display: flex; align-items: center; justify-content: space-between; margin-top: 4px; }
+  .mg-h h3 { margin: 0; font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: .07em; color: var(--mute); }
+  .mg-h .btn { padding: 9px 14px; font-size: 14px; }
+  .mg-row { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; border: 1px solid var(--line); background: var(--surface); border-radius: 16px; padding: 12px 14px; border-left: 5px solid var(--pc); }
+  .mg-row:active { background: var(--line2); }
+  .mg-row ha-icon { color: var(--mute); }
+  .mg-x { flex: 1; min-width: 0; } .mg-t { font-size: 17px; font-weight: 800; } .mg-s { font-size: 13px; font-weight: 600; color: var(--mute); margin-top: 2px; }
+  .mg-pts { font-weight: 800; font-size: 15px; color: #C08A12; background: rgba(210,153,34,.14); padding: 5px 12px; border-radius: 999px; white-space: nowrap; }
+  .mg-points { display: flex; align-items: center; justify-content: center; gap: 18px; padding: 8px 0 12px; }
+  .mg-big { font-size: 34px; font-weight: 800; min-width: 110px; text-align: center; }
+  .mg-rw { display: flex; align-items: center; gap: 12px; background: var(--surface); border-radius: 14px; padding: 10px 12px; }
+  .mg-re { font-size: 26px; }
+  .x.confirm { color: #fff; background: var(--danger); border-radius: 10px; }
+  .daychips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .dchip { min-width: 54px; padding: 11px 10px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--surface2); font-weight: 800; font-size: 15px; color: var(--mute); }
+  .dchip.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .dchip.emo { font-size: 22px; min-width: 50px; padding: 6px; } .dchip.emo.on { background: color-mix(in srgb, var(--accent) 18%, var(--surface)); }
+  .quick { display: flex; gap: 6px; margin-top: -6px; }
+  .seg.wide { display: flex; } .seg.wide button { flex: 1; }
+  .ptsrow { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .ptsval { font-size: 26px; font-weight: 800; min-width: 80px; text-align: center; }
+  .presets { display: flex; gap: 6px; margin-left: auto; }
+  .presets .dchip { min-width: 46px; }
+  .sh-actions .grow { flex: 1; }
+  .pin-dots { display: flex; justify-content: center; gap: 16px; margin: 6px 0 18px; }
+  .pin-dots i { width: 18px; height: 18px; border-radius: 50%; border: 2.5px solid var(--mute); }
+  .pin-dots i.on { background: var(--ink); border-color: var(--ink); }
+  .pin-dots.shake { animation: shake .4s; } @keyframes shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+  .pinpad { display: grid; grid-template-columns: repeat(3, 84px); gap: 12px; justify-content: center; }
+  .pinpad button { height: 72px; border-radius: 20px; border: none; background: var(--line2); font-size: 28px; font-weight: 800; }
+  .pinpad button:active { background: var(--line); }
   @media (max-width: 1100px) {
     .wx-days { display: none; } .clock .time { font-size: 44px; } .person { width: 56px; } .person .av { width: 40px; height: 40px; }
     .rail { width: 70px; } .seg button { padding: 8px 11px; } .cal-title { font-size: 22px; }
