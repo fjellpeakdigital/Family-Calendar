@@ -31,6 +31,24 @@ data:
 A dashboard card with no `people` (`type: custom:family-hub-card`) uses the same settings, so the
 panel and the card stay in step. The integration serves all the JavaScript at `/family_chores_static/`.
 
+## Household alerts
+
+`alerts` puts a banner across the top of the hub (every tab) while an entity is in a state, and can
+flag a matching chore. Ticking that chore, or the banner's button, runs the action.
+
+```yaml
+alerts:
+  - entity: input_select.dishwasher_state
+    state: Clean
+    icon: "🍽️"
+    title: Dishwasher is clean
+    message: Time to empty it
+    chore: Empty Dishwasher        # highlighted on the chore chart while the alert is on
+    chore_label: Ready to empty
+    button: Emptied it
+    action: { service: input_select.select_option, target: { entity_id: input_select.dishwasher_state }, data: { option: Idle } }
+```
+
 ## Parent approval
 
 Turn on **Needs a parent's OK** for a chore (Manage › chore, or `approval: true` on

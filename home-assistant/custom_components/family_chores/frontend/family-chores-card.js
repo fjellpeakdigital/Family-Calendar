@@ -8,7 +8,17 @@
  * show_rewards: true
  * celebrate: true           # confetti + "All done" overlay
  */
-const FCH_VERSION = "0.3.0";
+const FCH_VERSION = "0.4.0";
+const a_icon = (a) => a.icon || "🔔";
+/** Alert is on when its entity is in `state` (string or list). */
+const alertOn = (hass, a) => {
+  const st = hass?.states[a.entity]?.state;
+  return st != null && [].concat(a.state ?? "on").map(String).includes(st);
+};
+const runAlertAction = (hass, act) => {
+  const [domain, service] = String(act.service || act.action).split(".");
+  return hass.callService(domain, service, act.data || {}, act.target);
+};
 const PERIODS = {
   morning: { label: "Morning", emoji: "🌅" },
   afternoon: { label: "Afternoon", emoji: "☀️" },
@@ -38,10 +48,18 @@ class FamilyChoresCard extends HTMLElement {
   set hass(hass) {
     this._hass = hass;
     const ents = this._kidEntities();
-    const sig = [hass.states[this._config.summary_entity]?.last_updated, ...ents.map((e) => hass.states[e]?.last_updated), this._toast?.id].join("|");
+    const sig = [hass.states[this._config.summary_entity]?.last_updated, ...ents.map((e) => hass.states[e]?.last_updated), this._toast?.id,
+      ...(this._config.alerts || []).map((a) => hass.states[a.entity]?.state)].join("|");
     if (sig === this._sig) return;
     this._sig = sig;
     this._render();
+  }
+
+  /** A household alert that is on now and belongs to this chore (e.g. dishwasher clean -> Empty Dishwasher). */
+  _alertFor(task) {
+    const t = String(task).toLowerCase();
+    return (this._config.alerts || []).find((a) => a.chore && [].concat(a.chore).some((c) => String(c).toLowerCase() === t)
+      && alertOn(this._hass, a));
   }
 
   _kidEntities() {
@@ -136,12 +154,13 @@ class FamilyChoresCard extends HTMLElement {
         last = p;
         html += `<div class="div ${p === activePeriod ? "active" : ""}"><span>${PERIODS[p].emoji} ${PERIODS[p].label}</span></div>`;
       }
-      const dim = p !== "anytime" && p !== activePeriod && !c.done && !c.pending;
-      html += `<button class="chore ${c.done ? "done" : ""} ${c.pending ? "pending" : ""} ${dim ? "dim" : ""}" data-kid="${escH(a.kid_id)}" data-chore="${escH(c.id)}"
+      const al = !c.done ? this._alertFor(c.task) : null;
+      const dim = p !== "anytime" && p !== activePeriod && !c.done && !c.pending && !al;
+      html += `<button class="chore ${c.done ? "done" : ""} ${c.pending ? "pending" : ""} ${al ? "alert" : ""} ${dim ? "dim" : ""}" data-kid="${escH(a.kid_id)}" data-chore="${escH(c.id)}"
           data-name="${escH(a.kid_name)}" data-task="${escH(c.task)}" data-pts="${c.points}" data-done="${c.done}"
           data-pending="${!!c.pending}" data-approval="${!!c.approval}">
         <span class="cb">${c.done ? "✓" : c.pending ? "⏳" : ""}</span>
-        <span class="ct">${escH(c.task)}${c.pending ? `<span class="wait">Waiting for a parent</span>` : ""}</span>
+        <span class="ct">${escH(c.task)}${c.pending ? `<span class="wait">Waiting for a parent</span>` : al ? `<span class="ready">${escH(a_icon(al))} ${escH(al.chore_label || "Ready now")}</span>` : ""}</span>
         ${c.streak >= 2 ? `<span class="streak" title="${c.streak}-day streak">🔥 ${c.streak}</span>` : ""}
         ${c.points > 0 ? `<span class="cp ${c.done ? "earned" : ""}">⭐ ${c.points}</span>` : ""}</button>`;
     }
@@ -176,6 +195,8 @@ class FamilyChoresCard extends HTMLElement {
     root.querySelectorAll(".chore").forEach((b) => b.addEventListener("click", async () => {
       const { kid, chore, name, task, pts, done, pending, approval } = b.dataset;
       const wasDone = done === "true";
+      const al = !wasDone && pending !== "true" ? this._alertFor(task) : null;
+      if (al?.clear_on_chore !== false && al?.action) runAlertAction(this._hass, al.action);
       if (pending === "true" || (approval === "true" && !wasDone)) {
         // Needs a parent: tapping asks for approval, tapping again withdraws the ask.
         const asking = pending !== "true";
@@ -259,6 +280,8 @@ const CSS = `
   .chore.dim { opacity: .55; }
   .chore.pending { border-style: dashed; border-color: var(--kc); background: color-mix(in srgb, var(--kc) 8%, var(--card-background-color, transparent)); }
   .chore.pending .cb { background: color-mix(in srgb, var(--kc) 22%, transparent); font-size: 14px; }
+  .chore.alert { border-color: #E0A100; background: color-mix(in srgb, #F5B800 12%, var(--card-background-color, transparent)); }
+  .ready { display: block; font-size: 12px; font-weight: 800; color: #B07A00; margin-top: 2px; }
   .wait { display: block; font-size: 12px; font-weight: 700; color: var(--kc); margin-top: 2px; }
   .claim.waiting { border-style: dashed; color: var(--kc); cursor: default; }
   .cb { width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--kc); display: flex; align-items: center; justify-content: center; font-weight: 800; color: #fff; flex-shrink: 0; font-size: 15px; }

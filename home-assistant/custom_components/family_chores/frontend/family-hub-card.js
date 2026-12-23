@@ -25,7 +25,7 @@
  * Leave out `people` to use the hub settings saved in the Family Chores integration
  * (family_chores.set_hub_config). The sidebar "Family" panel uses those same settings.
  */
-const HUB_VERSION = "0.5.1";
+const HUB_VERSION = "0.6.0";
 
 const D_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const D_LONG = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -127,6 +127,7 @@ class FamilyHubCard extends HTMLElement {
     this._paintApprovals();
     const w = hass.states[this._config.weather];
     if (w && w.last_updated !== this._wSeen) { this._wSeen = w.last_updated; this._renderHeader(); }
+    this._renderAlerts();
     if (Date.now() - this._fetchedAt > 5 * 60_000 && !this._loading) this._refresh();
   }
 
@@ -194,6 +195,7 @@ class FamilyHubCard extends HTMLElement {
     this.shadowRoot.innerHTML = `<style>${HUB_CSS}</style>
       <div class="hub ${this._config.panel ? "panel" : ""}" style="${this._config.height ? `height:${h(this._config.height)}` : ""}">
         <header class="top"></header>
+        <div class="alerts"></div>
         <div class="body">
           <nav class="rail">${this._config.tabs.map((t) => `
             <button class="tab" data-tab="${t}"><ha-icon icon="${tabs[t][0]}"></ha-icon><span>${tabs[t][1]}</span></button>`).join("")}
@@ -209,6 +211,8 @@ class FamilyHubCard extends HTMLElement {
     this.shadowRoot.querySelector("[data-act=add]").addEventListener("click", () => this._openForm());
     this._applyTheme();
     this._renderHeader();
+    this._alertSig = null;
+    this._renderAlerts();
     this._setTab(this._tab);
     this._startTimers();
     this._refresh();
@@ -734,7 +738,7 @@ class FamilyHubCard extends HTMLElement {
       return;
     }
     const el = document.createElement("family-chores-card");
-    el.setConfig({ mode: "full", min_column_width: 240, embedded: true, ...(this._config.chores || {}) });
+    el.setConfig({ mode: "full", min_column_width: 240, embedded: true, alerts: this._config.alerts || [], ...(this._config.chores || {}) });
     el.hass = this._hass;
     main.querySelector(".chores-wrap").appendChild(el);
   }
@@ -760,6 +764,33 @@ class FamilyHubCard extends HTMLElement {
         }
       }));
     });
+  }
+
+  // ------------------------------------------------------------------ household alerts (e.g. dishwasher is clean)
+  _renderAlerts() {
+    const box = this.shadowRoot.querySelector(".alerts");
+    if (!box) return;
+    const on = (this._config.alerts || []).filter((a) => {
+      const st = this._hass.states[a.entity]?.state;
+      return st != null && [].concat(a.state ?? "on").map(String).includes(st);
+    });
+    const sig = on.map((a) => a.entity + this._hass.states[a.entity].last_changed).join("|");
+    if (sig === this._alertSig) return;
+    this._alertSig = sig;
+    box.innerHTML = on.map((a, i) => `
+      <div class="alert" style="--ac:${h(a.color || "#E0A100")}">
+        <span class="al-ic">${h(a.icon || "🔔")}</span>
+        <div class="mg-x"><div class="al-t">${h(a.title || a.entity)}</div>${a.message ? `<div class="al-m">${h(a.message)}</div>` : ""}</div>
+        ${a.action ? `<button class="btn al-btn" data-al="${i}">${h(a.button || "Done")}</button>` : ""}
+      </div>`).join("");
+    box.querySelectorAll("[data-al]").forEach((b) => b.addEventListener("click", async () => {
+      // Two taps, so a passing elbow doesn't clear it.
+      if (!b.classList.contains("confirm")) { b.classList.add("confirm"); b.dataset.label = b.textContent; b.textContent = "Tap to confirm"; setTimeout(() => { b.classList.remove("confirm"); b.textContent = b.dataset.label; }, 3000); return; }
+      const a = on[Number(b.dataset.al)];
+      const [domain, service] = String(a.action.service || a.action.action).split(".");
+      try { await this._hass.callService(domain, service, a.action.data || {}, a.action.target); this._toast(a.done_message || "Done ✓"); }
+      catch (e) { this._toast(e.message || String(e), true); }
+    }));
   }
 
   // ------------------------------------------------------------------ parent: approvals
@@ -1094,6 +1125,14 @@ const HUB_CSS = `
 
   .hub.panel { border-radius: 0; min-height: 0; }
   .menu { flex-shrink: 0; width: 44px; height: 44px; border-radius: 14px; border: none; background: var(--surface); box-shadow: var(--shadow); display: grid; place-items: center; }
+
+  .alerts { display: flex; flex-direction: column; gap: 8px; flex-shrink: 0; }
+  .alerts:empty { display: none; }
+  .alert { display: flex; align-items: center; gap: 14px; padding: 10px 12px 10px 16px; border-radius: 18px;
+    background: color-mix(in srgb, var(--ac) 14%, var(--surface)); border: 1px solid color-mix(in srgb, var(--ac) 35%, transparent); }
+  .al-ic { font-size: 30px; line-height: 1; } .al-t { font-size: 18px; font-weight: 800; } .al-m { font-size: 14px; font-weight: 600; color: var(--mute); }
+  .al-btn { background: var(--ac); color: #fff; padding: 11px 18px; }
+  .al-btn.confirm { background: var(--ink); }
 
   /* header */
   .top { display: flex; align-items: center; gap: 28px; flex-shrink: 0; }
