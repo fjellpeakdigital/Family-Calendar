@@ -4,21 +4,32 @@
  * (family_chores.set_hub_config), so the panel and any dashboard card share one setup.
  */
 const v = new URL(import.meta.url).search;
-await Promise.all([import(`./family-chores-card.js${v}`), import(`./family-hub-card.js${v}`)]);
+const cardsLoaded = Promise.all([import(`./family-chores-card.js${v}`), import(`./family-hub-card.js${v}`)]);
 
 class FamilyHubPanel extends HTMLElement {
   constructor() {
     super();
     this.attachShadow({ mode: "open" }).innerHTML = `<style>
-      :host { display: block; height: 100%; background: #F6F3EE; }
+      :host { display: block; height: 100%; }
       family-hub-card { display: block; height: 100%; }
     </style>`;
   }
 
+  connectedCallback() {
+    // HA may set these before this element is upgraded; re-run them through the setters.
+    for (const k of ["hass", "narrow", "panel", "route"]) {
+      if (Object.prototype.hasOwnProperty.call(this, k)) {
+        const val = this[k];
+        delete this[k];
+        this[k] = val;
+      }
+    }
+  }
+
   set hass(hass) {
     this._hass = hass;
-    this._ensure();
-    this._card.hass = hass;
+    if (this._card) this._card.hass = hass;
+    else this._ensure();
   }
 
   set narrow(narrow) {
@@ -28,12 +39,18 @@ class FamilyHubPanel extends HTMLElement {
 
   set panel(panel) { this._panel = panel; }
 
-  _ensure() {
-    if (this._card) return;
-    this._card = document.createElement("family-hub-card");
-    this._card.setConfig({ panel: true, height: "100dvh" });
-    this._card.narrow = this._narrow;
-    this.shadowRoot.appendChild(this._card);
+  set route(route) { this._route = route; }
+
+  async _ensure() {
+    if (this._creating) return;
+    this._creating = true;
+    await cardsLoaded;
+    const card = document.createElement("family-hub-card");
+    card.setConfig({ panel: true, height: "100dvh" });
+    card.narrow = this._narrow;
+    card.hass = this._hass;
+    this._card = card;
+    this.shadowRoot.appendChild(card);
   }
 }
 
