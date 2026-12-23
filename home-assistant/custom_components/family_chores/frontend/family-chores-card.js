@@ -8,7 +8,7 @@
  * show_rewards: true
  * celebrate: true           # confetti + "All done" overlay
  */
-const FCH_VERSION = "0.2.1";
+const FCH_VERSION = "0.3.0";
 const PERIODS = {
   morning: { label: "Morning", emoji: "🌅" },
   afternoon: { label: "Afternoon", emoji: "☀️" },
@@ -65,6 +65,12 @@ class FamilyChoresCard extends HTMLElement {
     });
   }
 
+  _callResp(service, data) {
+    return this._hass.callWS({ type: "call_service", domain: "family_chores", service, service_data: data, return_response: true })
+      .then((r) => r.response)
+      .catch((e) => { this._showToast(e.message || String(e)); return null; });
+  }
+
   _showToast(text, undo) {
     clearTimeout(this._toastTimer);
     this._toast = { id: Date.now(), text, undo };
@@ -118,7 +124,7 @@ class FamilyChoresCard extends HTMLElement {
         <div class="kav" style="--p:${a.percent}"><span>${escH(a.emoji)}</span></div>
         <div class="kmeta"><div class="kn">${escH(a.kid_name)}</div>
           <div class="prog">${a.all_done ? "All done today!" : `${a.remaining} to go · ${st.state} of ${a.total} done`}</div></div>
-        <div class="pts">⭐ ${a.points}</div>
+        <div class="pts">⭐ ${a.points - (a.held_points || 0)}</div>
       </div><div class="list">`;
     if (!a.total) html += `<div class="none">No chores today!</div>`;
     let last = null;
@@ -130,22 +136,32 @@ class FamilyChoresCard extends HTMLElement {
         last = p;
         html += `<div class="div ${p === activePeriod ? "active" : ""}"><span>${PERIODS[p].emoji} ${PERIODS[p].label}</span></div>`;
       }
-      const dim = p !== "anytime" && p !== activePeriod && !c.done;
-      html += `<button class="chore ${c.done ? "done" : ""} ${dim ? "dim" : ""}" data-kid="${escH(a.kid_id)}" data-chore="${escH(c.id)}"
-          data-name="${escH(a.kid_name)}" data-task="${escH(c.task)}" data-pts="${c.points}" data-done="${c.done}">
-        <span class="cb">${c.done ? "✓" : ""}</span><span class="ct">${escH(c.task)}</span>
+      const dim = p !== "anytime" && p !== activePeriod && !c.done && !c.pending;
+      html += `<button class="chore ${c.done ? "done" : ""} ${c.pending ? "pending" : ""} ${dim ? "dim" : ""}" data-kid="${escH(a.kid_id)}" data-chore="${escH(c.id)}"
+          data-name="${escH(a.kid_name)}" data-task="${escH(c.task)}" data-pts="${c.points}" data-done="${c.done}"
+          data-pending="${!!c.pending}" data-approval="${!!c.approval}">
+        <span class="cb">${c.done ? "✓" : c.pending ? "⏳" : ""}</span>
+        <span class="ct">${escH(c.task)}${c.pending ? `<span class="wait">Waiting for a parent</span>` : ""}</span>
         ${c.streak >= 2 ? `<span class="streak" title="${c.streak}-day streak">🔥 ${c.streak}</span>` : ""}
         ${c.points > 0 ? `<span class="cp ${c.done ? "earned" : ""}">⭐ ${c.points}</span>` : ""}</button>`;
     }
     html += `</div>`;
     if (this._config.show_rewards && a.rewards?.length) {
       html += `<div class="rewards"><div class="rt">🏆 Rewards</div>`;
+      const spendable = a.points - (a.held_points || 0);
       for (const r of a.rewards) {
-        const can = a.points >= r.points;
+        const waiting = (a.pending_claims || []).find((pc) => pc.reward_id === r.id);
+        if (waiting) {
+          html += `<div class="rw"><span class="re">${escH(r.emoji || "🎁")}</span>
+            <div class="ri"><span class="rn">${escH(r.name)}</span><span class="rc">⭐ ${r.points} pts set aside</span></div>
+            <span class="claim waiting">⏳ Asked</span></div>`;
+          continue;
+        }
+        const can = spendable >= r.points;
         html += `<div class="rw ${can ? "can" : ""}"><span class="re">${escH(r.emoji || "🎁")}</span>
           <div class="ri"><span class="rn">${escH(r.name)}</span><span class="rc">⭐ ${r.points} pts</span></div>
           <button class="claim" ${can ? "" : "disabled"} data-kid="${escH(a.kid_id)}" data-reward="${escH(r.id)}" data-rname="${escH(r.name)}"
-            data-remoji="${escH(r.emoji || "🎁")}" data-rpts="${r.points}" data-name="${escH(a.kid_name)}">${can ? "Claim!" : `${r.points - a.points} more`}</button></div>`;
+            data-remoji="${escH(r.emoji || "🎁")}" data-rpts="${r.points}" data-name="${escH(a.kid_name)}">${can ? "Claim!" : `${r.points - spendable} more`}</button></div>`;
       }
       html += `</div>`;
     }
@@ -158,8 +174,18 @@ class FamilyChoresCard extends HTMLElement {
   _bind() {
     const root = this.shadowRoot;
     root.querySelectorAll(".chore").forEach((b) => b.addEventListener("click", async () => {
-      const { kid, chore, name, task, pts, done } = b.dataset;
+      const { kid, chore, name, task, pts, done, pending, approval } = b.dataset;
       const wasDone = done === "true";
+      if (pending === "true" || (approval === "true" && !wasDone)) {
+        // Needs a parent: tapping asks for approval, tapping again withdraws the ask.
+        const asking = pending !== "true";
+        b.classList.toggle("pending", asking);
+        b.querySelector(".cb").textContent = asking ? "⏳" : "";
+        await this._call("toggle_chore", { kid, chore, done: asking });
+        this._showToast(asking ? `⏳ ${name} · ${task}: sent to a parent to check` : `Took back: ${name} · ${task}`,
+          () => this._call("toggle_chore", { kid, chore, done: !asking }));
+        return;
+      }
       b.classList.toggle("done", !wasDone);
       b.querySelector(".cb").textContent = wasDone ? "" : "✓";
       const before = this._hass.states[this._kidEntities().find((e) => this._hass.states[e].attributes.kid_id === kid)];
@@ -172,9 +198,10 @@ class FamilyChoresCard extends HTMLElement {
     }));
     root.querySelectorAll(".claim:not([disabled])").forEach((b) => b.addEventListener("click", async () => {
       const { kid, reward, rname, remoji, rpts, name } = b.dataset;
-      await this._call("claim_reward", { kid, reward });
-      this._confettiFor = kid;
-      this._showToast(`${remoji} ${name}: ${rname} claimed (−${rpts} pts)`, () => this._call("undo_claim", {}));
+      const res = await this._callResp("claim_reward", { kid, reward });
+      if (!res) return;
+      this._showToast(`${remoji} ${name} asked for ${rname} (${rpts} pts). A parent will OK it.`,
+        () => this._call("undo_claim", { history_id: res.request }));
     }));
     const undo = root.querySelector(".toast .undo");
     if (undo) undo.addEventListener("click", () => {
@@ -230,6 +257,10 @@ const CSS = `
     min-height: 54px; transition: transform .08s, opacity .2s; -webkit-tap-highlight-color: transparent; }
   .chore:active { transform: scale(.98); }
   .chore.dim { opacity: .55; }
+  .chore.pending { border-style: dashed; border-color: var(--kc); background: color-mix(in srgb, var(--kc) 8%, var(--card-background-color, transparent)); }
+  .chore.pending .cb { background: color-mix(in srgb, var(--kc) 22%, transparent); font-size: 14px; }
+  .wait { display: block; font-size: 12px; font-weight: 700; color: var(--kc); margin-top: 2px; }
+  .claim.waiting { border-style: dashed; color: var(--kc); cursor: default; }
   .cb { width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--kc); display: flex; align-items: center; justify-content: center; font-weight: 800; color: #fff; flex-shrink: 0; font-size: 15px; }
   .chore.done .cb { background: var(--kc); }
   .ct { flex: 1; font-size: 16px; font-weight: 700; line-height: 1.2; }

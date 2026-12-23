@@ -2,6 +2,8 @@
 DOMAIN = "family_chores"
 SIGNAL_UPDATED = f"{DOMAIN}_updated"
 SIGNAL_KIDS_CHANGED = f"{DOMAIN}_kids_changed"
+EVENT_APPROVAL_NEEDED = f"{DOMAIN}_approval_needed"
+EVENT_APPROVAL_RESOLVED = f"{DOMAIN}_approval_resolved"
 STORAGE_KEY = f"{DOMAIN}.data"
 STORAGE_VERSION = 1
 

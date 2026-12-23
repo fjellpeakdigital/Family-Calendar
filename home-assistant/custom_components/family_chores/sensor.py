@@ -23,7 +23,7 @@ def current_period() -> str | None:
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry, add: AddEntitiesCallback) -> None:
     data: ChoreData = entry.runtime_data
-    ents: list = [FamilySensor(data, entry, None, "summary")]
+    ents: list = [FamilySensor(data, entry, None, "summary"), ApprovalsSensor(data, entry, None, "approvals")]
     for kid in data.data["kids"]:
         ents += [KidChoresSensor(data, entry, kid, "chores"), KidPointsSensor(data, entry, kid, "points")]
     add(ents)
@@ -73,11 +73,29 @@ class KidChoresSensor(ChoreEntity, SensorEntity):
             "total": total, "remaining": total - done, "all_done": total > 0 and done == total,
             "percent": round(done / total * 100) if total else 0,
             "points": self.data.points(k["id"]), "current_period": current_period(),
+            # Points set aside for reward claims a parent hasn't approved yet.
+            "held_points": self.data.held_points(k["id"]),
+            "pending_claims": [p for p in self.data.pending_items() if p["type"] == "claim" and p["kid_id"] == k["id"]],
             # Deep copies: HA compares old and new attributes to decide whether to fire a
             # state change, so handing it our live lists would hide in-place edits.
             "chores": chores, "rewards": copy.deepcopy(k["rewards"]),
             "all_chores": copy.deepcopy(k["chores"]),
         }
+
+
+class ApprovalsSensor(ChoreEntity, SensorEntity):
+    """State: chores and reward claims waiting for a parent. Attributes: the requests."""
+    _attr_translation_key = "approvals"
+    _attr_icon = "mdi:account-check"
+    _unrecorded_attributes = frozenset({"requests"})
+
+    @property
+    def native_value(self):
+        return len(self.data.pending_items())
+
+    @property
+    def extra_state_attributes(self):
+        return {"requests": self.data.pending_items()}
 
 
 class KidPointsSensor(ChoreEntity, SensorEntity):

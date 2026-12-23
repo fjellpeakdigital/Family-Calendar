@@ -11,6 +11,7 @@ from homeassistant.helpers.storage import Store
 from homeassistant.util import dt as dt_util
 
 from .const import (
+    EVENT_APPROVAL_NEEDED, EVENT_APPROVAL_RESOLVED,
     DAYS, KEEP_DAYS, PERIOD_ORDER, PERIODS, SEED_KIDS, SIGNAL_KIDS_CHANGED,
     SIGNAL_UPDATED, STORAGE_KEY, STORAGE_VERSION,
 )
@@ -36,12 +37,13 @@ class ChoreData:
     def __init__(self, hass: HomeAssistant) -> None:
         self.hass = hass
         self._store: Store = Store(hass, STORAGE_VERSION, STORAGE_KEY)
-        self.data: dict = {"kids": [], "points": {}, "streaks": {}, "done": {}, "history": []}
+        self.data: dict = {"kids": [], "points": {}, "streaks": {}, "done": {}, "history": [], "pending": []}
 
     async def async_load(self, seed: bool) -> None:
         stored = await self._store.async_load()
         if stored:
             self.data.update(stored)
+            self.data.setdefault("pending", [])
         elif seed:
             for k in SEED_KIDS:
                 kid = self._new_kid(k["name"], k["emoji"], k["color"])
@@ -89,9 +91,10 @@ class ChoreData:
         raise ServiceValidationError(f"{kid['name']} has no reward {reward_id}")
 
     @staticmethod
-    def _new_chore(task, days, period, points) -> dict:
+    def _new_chore(task, days, period, points, approval=False) -> dict:
         days = [d for d in DAYS if d in (days or DAYS)]
-        return {"id": _id(), "task": task, "days": days, "period": period or "anytime", "points": int(points or 0)}
+        return {"id": _id(), "task": task, "days": days, "period": period or "anytime", "points": int(points or 0),
+                "approval": bool(approval)}
 
     def _new_kid(self, name, emoji, color) -> dict:
         kid = {"id": _id(), "name": name, "emoji": emoji or "🧒", "color": color or "#58A6FF",
@@ -116,6 +119,26 @@ class ChoreData:
             return e["count"]
         return 0
 
+    def pending_chore(self, kid_id: str, chore_id: str, d: date | None = None) -> dict | None:
+        ds = (d or self.today()).isoformat()
+        for p in self.data["pending"]:
+            if p["type"] == "chore" and p["kid_id"] == kid_id and p["chore_id"] == chore_id and p["date"] == ds:
+                return p
+        return None
+
+    def held_points(self, kid_id: str) -> int:
+        """Points set aside for reward claims waiting for a parent."""
+        return sum(p["points"] for p in self.data["pending"] if p["type"] == "claim" and p["kid_id"] == kid_id)
+
+    def pending_items(self) -> list[dict]:
+        names = {k["id"]: k for k in self.data["kids"]}
+        out = []
+        for p in self.data["pending"]:
+            k = names.get(p["kid_id"])
+            if k:
+                out.append({**p, "kid_name": k["name"], "kid_emoji": k["emoji"], "kid_color": k["color"]})
+        return out
+
     def today_chores(self, kid: dict) -> list[dict]:
         today = self.today()
         dn = day_name(today)
@@ -126,7 +149,8 @@ class ChoreData:
             out.append({
                 "id": c["id"], "task": c["task"], "period": c.get("period", "anytime"),
                 "points": c.get("points", 0), "done": self.is_done(kid["id"], c["id"], today),
-                "streak": self.streak(kid["id"], c),
+                "streak": self.streak(kid["id"], c), "approval": bool(c.get("approval")),
+                "pending": self.pending_chore(kid["id"], c["id"], today) is not None,
             })
         out.sort(key=lambda c: PERIOD_ORDER.index(c["period"]) if c["period"] in PERIOD_ORDER else 9)
         return out
@@ -142,20 +166,95 @@ class ChoreData:
         key = f"{kid['id']}__{chore['id']}"
         day = self.data["done"].setdefault(today.isoformat(), {})
         was = bool(day.get(key))
+        if chore.get("approval") and not was:
+            # Needs a parent: checking it off only asks; cancelling withdraws the ask.
+            pend = self.pending_chore(kid["id"], chore["id"], today)
+            want = (pend is None) if done is None else done
+            if want and pend is None:
+                self._add_pending({"type": "chore", "kid_id": kid["id"], "chore_id": chore["id"], "title": chore["task"],
+                                   "points": chore.get("points", 0), "date": today.isoformat()}, kid)
+            elif not want and pend is not None:
+                self.data["pending"].remove(pend)
+                self._resolved(pend, None)
+                self.changed()
+            return False
         new = (not was) if done is None else done
         if new == was:
             return new
+        self._mark_done(kid["id"], chore, new, today)
+        self.changed()
+        return new
+
+    def _mark_done(self, kid_id: str, chore: dict, new: bool, d: date) -> None:
+        day = self.data["done"].setdefault(d.isoformat(), {})
+        key = f"{kid_id}__{chore['id']}"
         if new:
             day[key] = True
         else:
             day.pop(key, None)
         pts = chore.get("points", 0)
         if pts:
-            cur = self.points(kid["id"])
-            self.data["points"][kid["id"]] = max(0, cur + (pts if new else -pts))
-        self._streak_update(kid["id"], chore, new, today)
+            cur = self.points(kid_id)
+            self.data["points"][kid_id] = max(0, cur + (pts if new else -pts))
+        self._streak_update(kid_id, chore, new, d)
+
+    # ---- approvals -------------------------------------------------------
+    def _add_pending(self, item: dict, kid: dict) -> dict:
+        item = {"id": _id(), **item, "at": dt_util.now().isoformat(timespec="seconds")}
+        self.data["pending"].append(item)
         self.changed()
-        return new
+        self.hass.bus.async_fire(EVENT_APPROVAL_NEEDED, {
+            "item": item["id"], "type": item["type"], "kid_id": kid["id"], "kid_name": kid["name"],
+            "title": item["title"], "points": item["points"]})
+        return item
+
+    def _resolved(self, item: dict, approved: bool | None) -> None:
+        self.hass.bus.async_fire(EVENT_APPROVAL_RESOLVED, {"item": item["id"], "approved": approved})
+
+    def _pending(self, item_id: str) -> dict:
+        for p in self.data["pending"]:
+            if p["id"] == item_id:
+                return p
+        raise ServiceValidationError("That request was already handled")
+
+    def approve(self, item_id: str, notify: bool = True) -> None:
+        p = self._pending(item_id)
+        self.data["pending"].remove(p)
+        kid = next((k for k in self.data["kids"] if k["id"] == p["kid_id"]), None)
+        if kid and p["type"] == "chore":
+            chore = next((c for c in kid["chores"] if c["id"] == p["chore_id"]), None)
+            d = date.fromisoformat(p["date"])
+            if chore and not self.is_done(kid["id"], chore["id"], d):
+                self._mark_done(kid["id"], chore, True, d)
+        elif kid and p["type"] == "claim":
+            self.data["points"][kid["id"]] = max(0, self.points(kid["id"]) - p["points"])
+            self.data["history"].insert(0, {"id": p["id"], "type": "claim", "kid_id": kid["id"], "reward": p["title"],
+                                            "emoji": p.get("emoji"), "points": p["points"],
+                                            "at": dt_util.now().isoformat(timespec="seconds")})
+        if notify:
+            self._resolved(p, True)
+        self.changed()
+
+    def reject(self, item_id: str) -> None:
+        p = self._pending(item_id)
+        self.data["pending"].remove(p)
+        self._resolved(p, False)
+        self.changed()
+
+    def approve_all(self, kid_id: str | None = None) -> int:
+        kid = self.kid(kid_id)["id"] if kid_id else None
+        ids = [p["id"] for p in self.data["pending"] if kid is None or p["kid_id"] == kid]
+        for i in ids:
+            self.approve(i)
+        return len(ids)
+
+    def auto_approve_past(self) -> int:
+        """At midnight: chores nobody got to yesterday count anyway. Reward claims keep waiting."""
+        today = self.today().isoformat()
+        ids = [p["id"] for p in self.data["pending"] if p["type"] == "chore" and p["date"] < today]
+        for i in ids:
+            self.approve(i)
+        return len(ids)
 
     def _streak_update(self, kid_id: str, chore: dict, done: bool, today: date) -> None:
         key = f"{kid_id}__{chore['id']}"
@@ -174,19 +273,24 @@ class ChoreData:
             else:
                 self.data["streaks"][key] = {"count": n, "last": prev_s}
 
-    def claim_reward(self, kid_id: str, reward_id: str) -> None:
+    def claim_reward(self, kid_id: str, reward_id: str) -> str:
+        """Ask a parent for a reward. The points are held until they approve. Returns the request id."""
         kid = self.kid(kid_id)
         r = self.reward(kid, reward_id)
-        cur = self.points(kid["id"])
+        cur = self.points(kid["id"]) - self.held_points(kid["id"])
         if cur < r["points"]:
             raise ServiceValidationError(f"{kid['name']} needs {r['points'] - cur} more points for {r['name']}")
-        self.data["points"][kid["id"]] = cur - r["points"]
-        self.data["history"].insert(0, {"id": _id(), "type": "claim", "kid_id": kid["id"], "reward": r["name"],
-                                        "emoji": r.get("emoji"), "points": r["points"],
-                                        "at": dt_util.now().isoformat(timespec="seconds")})
-        self.changed()
+        item = self._add_pending({"type": "claim", "kid_id": kid["id"], "reward_id": r["id"], "title": r["name"],
+                                  "emoji": r.get("emoji"), "points": r["points"]}, kid)
+        return item["id"]
 
     def undo_claim(self, history_id: str | None) -> None:
+        for p in reversed(self.data["pending"]):
+            if p["type"] == "claim" and (history_id is None or p["id"] == history_id):
+                self.data["pending"].remove(p)
+                self._resolved(p, None)
+                self.changed()
+                return
         for i, h in enumerate(self.data["history"]):
             if h["type"] == "claim" and (history_id is None or h["id"] == history_id):
                 self.data["points"][h["kid_id"]] = self.points(h["kid_id"]) + h["points"]
@@ -219,14 +323,15 @@ class ChoreData:
         kid = self.kid(kid_id)
         self.data["kids"].remove(kid)
         self.data["points"].pop(kid["id"], None)
+        self.data["pending"] = [p for p in self.data["pending"] if p["kid_id"] != kid["id"]]
         self.changed(kids_changed=True)
 
-    def add_chore(self, kid_id, task, days=None, period=None, points=1) -> None:
+    def add_chore(self, kid_id, task, days=None, period=None, points=1, approval=False) -> None:
         kid = self.kid(kid_id)
-        kid["chores"].append(self._new_chore(task, days, period, points))
+        kid["chores"].append(self._new_chore(task, days, period, points, approval))
         self.changed()
 
-    def update_chore(self, kid_id, chore_id, task=None, days=None, period=None, points=None) -> None:
+    def update_chore(self, kid_id, chore_id, task=None, days=None, period=None, points=None, approval=None) -> None:
         kid = self.kid(kid_id)
         c = self.chore(kid, chore_id)
         if task:
@@ -237,11 +342,15 @@ class ChoreData:
             c["period"] = period
         if points is not None:
             c["points"] = int(points)
+        if approval is not None:
+            c["approval"] = bool(approval)
         self.changed()
 
     def remove_chore(self, kid_id, chore_id) -> None:
         kid = self.kid(kid_id)
-        kid["chores"].remove(self.chore(kid, chore_id))
+        c = self.chore(kid, chore_id)
+        kid["chores"].remove(c)
+        self.data["pending"] = [p for p in self.data["pending"] if not (p["type"] == "chore" and p["chore_id"] == c["id"])]
         self.changed()
 
     def add_reward(self, kid_id, name, points, emoji=None) -> None:
@@ -251,7 +360,9 @@ class ChoreData:
 
     def remove_reward(self, kid_id, reward_id) -> None:
         kid = self.kid(kid_id)
-        kid["rewards"].remove(self.reward(kid, reward_id))
+        r = self.reward(kid, reward_id)
+        kid["rewards"].remove(r)
+        self.data["pending"] = [p for p in self.data["pending"] if not (p["type"] == "claim" and p.get("reward_id") == r["id"])]
         self.changed()
 
     def import_app_data(self, payload: dict) -> int:

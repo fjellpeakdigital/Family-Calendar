@@ -61,6 +61,9 @@ remove_kid:
     kid: *id002
 add_chore:
   fields:
+    approval:
+      selector:
+        boolean: {}
     kid: *id002
     task:
       required: true
@@ -94,6 +97,9 @@ add_chore:
           mode: box
 update_chore:
   fields:
+    approval:
+      selector:
+        boolean: {}
     kid: *id002
     chore:
       required: true
@@ -162,3 +168,20 @@ set_hub_config:
       selector:
         boolean: {}
 get_hub_config: {}
+approve:
+  fields:
+    request:
+      required: true
+      selector:
+        text: {}
+reject:
+  fields:
+    request:
+      required: true
+      selector:
+        text: {}
+approve_all:
+  fields:
+    kid:
+      selector:
+        text: {}

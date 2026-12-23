@@ -25,7 +25,7 @@
  * Leave out `people` to use the hub settings saved in the Family Chores integration
  * (family_chores.set_hub_config). The sidebar "Family" panel uses those same settings.
  */
-const HUB_VERSION = "0.4.1";
+const HUB_VERSION = "0.5.0";
 
 const D_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const D_LONG = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -124,6 +124,7 @@ class FamilyHubCard extends HTMLElement {
     const chores = this.shadowRoot.querySelector("family-chores-card");
     if (chores) chores.hass = hass;
     if (this._tab === "chores" && this._manage && this._manageSig() !== this._manageSeen) this._renderContent();
+    this._paintApprovals();
     const w = hass.states[this._config.weather];
     if (w && w.last_updated !== this._wSeen) { this._wSeen = w.last_updated; this._renderHeader(); }
     if (Date.now() - this._fetchedAt > 5 * 60_000 && !this._loading) this._refresh();
@@ -577,6 +578,7 @@ class FamilyHubCard extends HTMLElement {
   }
 
   _closeSheet() {
+    this._apprOpen = false;
     const host = this.shadowRoot.querySelector(".sheet-host");
     host.classList.remove("open");
     setTimeout(() => { if (!host.classList.contains("open")) host.innerHTML = ""; }, 220);
@@ -721,8 +723,12 @@ class FamilyHubCard extends HTMLElement {
   _renderChores(main) {
     if (this._manage) return this._renderManage(main);
     main.innerHTML = `<div class="pane-title"><h1>Chores</h1><div class="sub">${D_LONG[new Date().getDay()]}</div>
-      <div class="grow"></div><button class="pill" data-manage><ha-icon icon="mdi:cog-outline"></ha-icon> Manage</button></div><div class="chores-wrap"></div>`;
+      <div class="grow"></div><button class="pill appr-btn" data-approvals hidden><ha-icon icon="mdi:account-check"></ha-icon> <span></span></button>
+      <button class="pill" data-manage><ha-icon icon="mdi:cog-outline"></ha-icon> Manage</button></div><div class="chores-wrap"></div>`;
     main.querySelector("[data-manage]").addEventListener("click", () => this._askPin(() => { this._manage = true; this._touchManage(); this._renderContent(); }));
+    main.querySelector("[data-approvals]").addEventListener("click", () => this._askPin(() => this._openApprovals()));
+    this._apprSig = null;
+    this._paintApprovals();
     if (!customElements.get("family-chores-card")) {
       main.querySelector(".chores-wrap").innerHTML = `<div class="empty">Load family-chores-card.js as a dashboard resource to see chores here.</div>`;
       return;
@@ -754,6 +760,64 @@ class FamilyHubCard extends HTMLElement {
         }
       }));
     });
+  }
+
+  // ------------------------------------------------------------------ parent: approvals
+  _approvals() {
+    const st = Object.values(this._hass.states).find((s) => s.entity_id.startsWith("sensor.") && Array.isArray(s.attributes.requests));
+    return st ? st.attributes.requests : [];
+  }
+
+  _paintApprovals() {
+    if (!this._built) return;
+    const reqs = this._approvals();
+    const n = reqs.length;
+    const tab = this.shadowRoot.querySelector("[data-tab=chores]");
+    if (tab) { if (n) tab.dataset.badge = n; else delete tab.dataset.badge; }
+    const btn = this.shadowRoot.querySelector("[data-approvals]");
+    if (btn) { btn.hidden = !n; btn.querySelector("span").textContent = `${n} to OK`; }
+    const sig = JSON.stringify(reqs.map((r) => r.id));
+    if (this._apprOpen && sig !== this._apprSig) this._renderApprovals();
+    this._apprSig = sig;
+  }
+
+  _openApprovals() {
+    this._openSheet(`<div class="appr"></div>`, () => this._renderApprovals());
+    this._apprOpen = true;
+  }
+
+  _renderApprovals() {
+    const box = this.shadowRoot.querySelector(".sheet .appr");
+    if (!box) return;
+    const reqs = this._approvals();
+    const when = (r) => {
+      if (r.type === "claim") return "Reward";
+      const d = parseDay(r.date);
+      return sod(d).getTime() === sod(new Date()).getTime() ? "Chore · today" : `Chore · ${D_SHORT[d.getDay()]}`;
+    };
+    box.innerHTML = `
+      <div class="sh-head"><h2>Waiting for your OK</h2>
+        <button class="round" data-close aria-label="Close"><ha-icon icon="mdi:close"></ha-icon></button></div>
+      ${reqs.length ? reqs.map((r) => `
+        <div class="ap-row" style="--pc:${h(r.kid_color)}">
+          <span class="av emoji">${h(r.kid_emoji)}</span>
+          <div class="mg-x"><div class="mg-t">${r.type === "claim" ? h(r.emoji || "🎁") + " " : ""}${h(r.title)}</div>
+            <div class="mg-s">${h(r.kid_name)} · ${when(r)} · ${r.type === "claim" ? "−" : "+"}${r.points} pts</div></div>
+          <button class="btn ghost" data-reject="${h(r.id)}" aria-label="Not yet"><ha-icon icon="mdi:close"></ha-icon></button>
+          <button class="btn ok" data-approve="${h(r.id)}"><ha-icon icon="mdi:check"></ha-icon><span>OK</span></button>
+        </div>`).join("") : `<div class="empty small">All caught up 🎉</div>`}
+      ${reqs.length > 1 ? `<div class="sh-actions"><button class="btn ok" data-all><ha-icon icon="mdi:check-all"></ha-icon>Approve all ${reqs.length}</button></div>` : ""}`;
+    box.querySelector("[data-close]").addEventListener("click", () => this._closeSheet());
+    const act = (b, svc, data, msg) => b.addEventListener("click", async () => {
+      b.disabled = true;
+      if (await this._choreCall(svc, data, msg)) b.closest(".ap-row")?.classList.add("gone");
+      else b.disabled = false;
+    });
+    box.querySelectorAll("[data-approve]").forEach((b) => act(b, "approve", { request: b.dataset.approve }, "Approved ✓"));
+    box.querySelectorAll("[data-reject]").forEach((b) => act(b, "reject", { request: b.dataset.reject }, "Sent back"));
+    const all = box.querySelector("[data-all]");
+    if (all) all.addEventListener("click", async () => { all.disabled = true; await this._choreCall("approve_all", {}, "All approved ✓"); });
+    this._apprSig = JSON.stringify(reqs.map((r) => r.id));
   }
 
   _touchManage() {
@@ -796,7 +860,7 @@ class FamilyHubCard extends HTMLElement {
           <div class="mg-h"><h3>Chores</h3><button class="btn ghost" data-addchore><ha-icon icon="mdi:plus"></ha-icon>Add chore</button></div>
           ${k.all_chores.length ? k.all_chores.map((c) => `
             <button class="mg-row" data-chore="${h(c.id)}">
-              <div class="mg-x"><div class="mg-t">${h(c.task)}</div><div class="mg-s">${h(this._daysLabel(c.days))} · ${h(P[c.period] || P.anytime)}</div></div>
+              <div class="mg-x"><div class="mg-t">${h(c.task)}</div><div class="mg-s">${h(this._daysLabel(c.days))} · ${h(P[c.period] || P.anytime)}${c.approval ? " · ✋ Needs OK" : ""}</div></div>
               <span class="mg-pts">⭐ ${c.points}</span><ha-icon icon="mdi:chevron-right"></ha-icon></button>`).join("")
             : `<div class="empty">No chores yet for ${h(k.kid_name)}.</div>`}
         </section>
@@ -842,6 +906,7 @@ class FamilyHubCard extends HTMLElement {
     let days = new Set(chore ? chore.days : ALL);
     let period = chore?.period || "anytime";
     let pts = chore ? chore.points : 1;
+    let approval = !!chore?.approval;
     const periods = { anytime: "Any time", morning: "🌅 Morning", afternoon: "☀️ Afternoon", evening: "🌙 Evening" };
     this._openSheet(`
       <div class="sh-head" style="--pc:${h(k.color)}"><span class="av emoji lg">${h(k.emoji)}</span>
@@ -858,6 +923,9 @@ class FamilyHubCard extends HTMLElement {
         <div class="ptsrow"><button type="button" class="round" data-step="-1"><ha-icon icon="mdi:minus"></ha-icon></button>
           <div class="ptsval"></div><button type="button" class="round" data-step="1"><ha-icon icon="mdi:plus"></ha-icon></button>
           <div class="presets">${[1, 2, 3, 5, 10].map((n) => `<button type="button" class="dchip" data-pre="${n}">${n}</button>`).join("")}</div></div>
+        <button type="button" class="apprtoggle" data-appr role="switch">
+          <div class="mg-x"><div class="mg-t">✋ Needs a parent's OK</div><div class="mg-s">Points count once you approve it. Anything left waiting is approved at midnight.</div></div>
+          <span class="sw"><i></i></span></button>
         <div class="sh-actions">
           ${chore ? `<button type="button" class="btn danger" data-del><ha-icon icon="mdi:trash-can-outline"></ha-icon><span>Delete</span></button><div class="grow"></div>` : ""}
           <button type="button" class="btn ghost" data-close>Cancel</button><button type="submit" class="btn primary">${chore ? "Save" : "Add chore"}</button></div>
@@ -868,6 +936,9 @@ class FamilyHubCard extends HTMLElement {
         sh.querySelectorAll("[data-p]").forEach((b) => b.classList.toggle("on", b.dataset.p === period));
         sh.querySelectorAll("[data-pre]").forEach((b) => b.classList.toggle("on", Number(b.dataset.pre) === pts));
         sh.querySelector(".ptsval").textContent = `⭐ ${pts}`;
+        const ap = sh.querySelector("[data-appr]");
+        ap.classList.toggle("on", approval);
+        ap.setAttribute("aria-checked", String(approval));
       };
       paint();
       sh.querySelectorAll("[data-d]").forEach((b) => b.addEventListener("click", () => { days.has(b.dataset.d) ? days.delete(b.dataset.d) : days.add(b.dataset.d); paint(); }));
@@ -877,6 +948,7 @@ class FamilyHubCard extends HTMLElement {
       sh.querySelectorAll("[data-p]").forEach((b) => b.addEventListener("click", () => { period = b.dataset.p; paint(); }));
       sh.querySelectorAll("[data-step]").forEach((b) => b.addEventListener("click", () => { pts = Math.max(0, Math.min(100, pts + Number(b.dataset.step))); paint(); }));
       sh.querySelectorAll("[data-pre]").forEach((b) => b.addEventListener("click", () => { pts = Number(b.dataset.pre); paint(); }));
+      sh.querySelector("[data-appr]").addEventListener("click", () => { approval = !approval; paint(); });
       sh.querySelector("[data-del]")?.addEventListener("click", async (e) => {
         const b = e.currentTarget;
         if (!b.classList.contains("confirm")) { b.classList.add("confirm"); b.querySelector("span").textContent = "Tap again to delete"; return; }
@@ -888,7 +960,7 @@ class FamilyHubCard extends HTMLElement {
         const task = form.task.value.trim();
         if (!task) return;
         if (!days.size) { this._toast("Pick at least one day", true); return; }
-        const data = { kid: k.kid_id, task, days: ALL.filter((d) => days.has(d)), period, points: pts };
+        const data = { kid: k.kid_id, task, days: ALL.filter((d) => days.has(d)), period, points: pts, approval };
         const ok = chore
           ? await this._choreCall("update_chore", { ...data, chore: chore.id }, "Chore saved")
           : await this._choreCall("add_chore", data, `Added ${task} for ${k.kid_name}`);
@@ -1053,6 +1125,21 @@ const HUB_CSS = `
   .tab { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 4px; border: none; border-radius: 16px; background: transparent; color: var(--mute); font-size: 12px; font-weight: 700; transition: background .2s, color .2s; }
   .tab ha-icon { --mdc-icon-size: 28px; }
   .tab.on { background: var(--surface); color: var(--accent); box-shadow: var(--shadow); }
+  .tab { position: relative; }
+  .tab[data-badge]::after { content: attr(data-badge); position: absolute; top: 6px; right: 12px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px;
+    background: var(--danger); color: #fff; font-size: 12px; font-weight: 800; line-height: 20px; text-align: center; box-shadow: 0 0 0 2px var(--bg); }
+  .appr-btn { background: color-mix(in srgb, var(--danger) 12%, var(--surface)); color: var(--danger); font-weight: 800; }
+  .appr-btn[hidden] { display: none; }
+  .btn.ok { background: #2FAE6B; color: #fff; }
+  .ap-row { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 16px; background: var(--surface2); border-left: 5px solid var(--pc); margin-bottom: 8px; transition: opacity .25s, transform .25s; }
+  .ap-row.gone { opacity: .35; transform: scale(.98); pointer-events: none; }
+  .ap-row .av { width: 42px; height: 42px; font-size: 24px; flex-shrink: 0; }
+  .ap-row .btn { padding: 11px 14px; }
+  .empty.small { padding: 24px; }
+  .apprtoggle { display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; margin-top: 14px; padding: 12px 14px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface2); }
+  .apprtoggle .sw { width: 50px; height: 30px; border-radius: 15px; background: var(--line); position: relative; flex-shrink: 0; transition: background .2s; }
+  .apprtoggle .sw i { position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25); transition: transform .2s; }
+  .apprtoggle.on .sw { background: var(--accent); } .apprtoggle.on .sw i { transform: translateX(20px); }
   .grow { flex: 1; }
   .add { width: 68px; height: 68px; margin: 0 auto; border-radius: 22px; border: none; background: var(--accent); color: #fff; box-shadow: 0 8px 20px rgba(61,111,224,.35); transition: transform .15s; }
   .add ha-icon { --mdc-icon-size: 34px; } .add:active { transform: scale(.92); }

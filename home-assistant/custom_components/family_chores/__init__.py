@@ -37,10 +37,11 @@ SCHEMAS = {
                               vol.Optional("color"): COLOR_V}),
     "remove_kid": vol.Schema({KID: cv.string}),
     "add_chore": vol.Schema({KID: cv.string, vol.Required("task"): cv.string, vol.Optional("days"): DAYS_V,
-                             vol.Optional("period"): PERIOD_V, vol.Optional("points", default=1): vol.Coerce(int)}),
+                             vol.Optional("period"): PERIOD_V, vol.Optional("points", default=1): vol.Coerce(int),
+                             vol.Optional("approval", default=False): cv.boolean}),
     "update_chore": vol.Schema({KID: cv.string, vol.Required("chore"): cv.string, vol.Optional("task"): cv.string,
                                 vol.Optional("days"): DAYS_V, vol.Optional("period"): PERIOD_V,
-                                vol.Optional("points"): vol.Coerce(int)}),
+                                vol.Optional("points"): vol.Coerce(int), vol.Optional("approval"): cv.boolean}),
     "remove_chore": vol.Schema({KID: cv.string, vol.Required("chore"): cv.string}),
     "add_reward": vol.Schema({KID: cv.string, vol.Required("name"): cv.string, vol.Required("points"): vol.Coerce(int),
                               vol.Optional("emoji"): cv.string}),
@@ -48,6 +49,9 @@ SCHEMAS = {
     "import_app_data": vol.Schema({vol.Required("data"): vol.Any(dict, cv.string)}),
     "set_hub_config": vol.Schema({vol.Required("config"): vol.Any(dict, cv.string), vol.Optional("merge", default=False): cv.boolean}),
     "get_hub_config": vol.Schema({}),
+    "approve": vol.Schema({vol.Required("request"): cv.string}),
+    "reject": vol.Schema({vol.Required("request"): cv.string}),
+    "approve_all": vol.Schema({vol.Optional("kid"): cv.string}),
 }
 PERSON_V = vol.Schema({vol.Required("name"): cv.string, vol.Optional("color"): COLOR_V, vol.Optional("avatar"): cv.string,
                        vol.Required("calendars"): vol.All(cv.ensure_list, [cv.entity_id])}, extra=vol.ALLOW_EXTRA)
@@ -99,7 +103,13 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
         if s == "toggle_chore":
             return {"done": d.set_chore_done(a["kid"], a["chore"], a.get("done"))}
         if s == "claim_reward":
-            d.claim_reward(a["kid"], a["reward"])
+            return {"request": d.claim_reward(a["kid"], a["reward"])}
+        if s == "approve":
+            d.approve(a["request"])
+        elif s == "reject":
+            d.reject(a["request"])
+        elif s == "approve_all":
+            return {"approved": d.approve_all(a.get("kid"))}
         elif s == "undo_claim":
             d.undo_claim(a.get("history_id"))
         elif s == "adjust_points":
@@ -111,9 +121,10 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
         elif s == "remove_kid":
             d.remove_kid(a["kid"])
         elif s == "add_chore":
-            d.add_chore(a["kid"], a["task"], a.get("days"), a.get("period"), a.get("points"))
+            d.add_chore(a["kid"], a["task"], a.get("days"), a.get("period"), a.get("points"), a.get("approval", False))
         elif s == "update_chore":
-            d.update_chore(a["kid"], a["chore"], a.get("task"), a.get("days"), a.get("period"), a.get("points"))
+            d.update_chore(a["kid"], a["chore"], a.get("task"), a.get("days"), a.get("period"), a.get("points"),
+                            a.get("approval"))
         elif s == "remove_chore":
             d.remove_chore(a["kid"], a["chore"])
         elif s == "add_reward":
@@ -133,7 +144,8 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
         return None
 
     for name, schema in SCHEMAS.items():
-        resp = SupportsResponse.OPTIONAL if name in ("toggle_chore", "import_app_data") else SupportsResponse.NONE
+        resp = (SupportsResponse.OPTIONAL if name in ("toggle_chore", "import_app_data", "claim_reward", "approve_all")
+                else SupportsResponse.NONE)
         if name == "get_hub_config":
             resp = SupportsResponse.ONLY
         fn = hub_service if name.endswith("_hub_config") else handle
@@ -148,6 +160,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
     @callback
     def _midnight(_now) -> None:
+        data.auto_approve_past()
         data.changed()
 
     entry.async_on_unload(async_track_time_change(hass, _midnight, hour=0, minute=0, second=5))

@@ -31,6 +31,18 @@ data:
 A dashboard card with no `people` (`type: custom:family-hub-card`) uses the same settings, so the
 panel and the card stay in step. The integration serves all the JavaScript at `/family_chores_static/`.
 
+## Parent approval
+
+Turn on **Needs a parent's OK** for a chore (Manage › chore, or `approval: true` on
+`family_chores.add_chore` / `update_chore`). Ticking it off then asks a parent instead of adding points.
+Reward claims always ask. Requests show in `sensor.family_chores_approvals` and on the hub
+(red badge on Chores, "to OK" button). Approve or reject with `family_chores.approve` /
+`family_chores.reject` (`request:` id) or `family_chores.approve_all`. Chores still waiting at midnight
+are approved automatically; reward claims keep waiting, with their points set aside.
+
+Events for phone notifications: `family_chores_approval_needed` (item, type, kid_name, title, points)
+and `family_chores_approval_resolved` (item, approved).
+
 ## Install
 
 1. Copy `custom_components/family_chores` to `/config/custom_components/` and restart HA.

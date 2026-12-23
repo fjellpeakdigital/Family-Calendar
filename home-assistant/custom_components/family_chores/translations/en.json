@@ -20,6 +20,9 @@
       },
       "points": {
         "name": "Points"
+      },
+      "approvals": {
+        "name": "Approvals"
       }
     },
     "todo": {
@@ -162,6 +165,10 @@
         "points": {
           "name": "Points",
           "description": "Earned when checked."
+        },
+        "approval": {
+          "name": "Needs approval",
+          "description": "A parent approves this chore before its points count."
         }
       }
     },
@@ -192,6 +199,10 @@
         "points": {
           "name": "Points",
           "description": ""
+        },
+        "approval": {
+          "name": "Needs approval",
+          "description": "A parent approves this chore before its points count."
         }
       }
     },
@@ -272,6 +283,36 @@
     "get_hub_config": {
       "name": "Get Family Hub settings",
       "description": "Return the saved Family Hub settings."
+    },
+    "approve": {
+      "name": "Approve",
+      "description": "Approve a chore or reward claim that is waiting for a parent.",
+      "fields": {
+        "request": {
+          "name": "Request",
+          "description": "Request id, from sensor.family_chores_approvals."
+        }
+      }
+    },
+    "reject": {
+      "name": "Reject",
+      "description": "Reject a chore or reward claim. A rejected chore goes back to not done; a rejected claim releases the points.",
+      "fields": {
+        "request": {
+          "name": "Request",
+          "description": "Request id, from sensor.family_chores_approvals."
+        }
+      }
+    },
+    "approve_all": {
+      "name": "Approve all",
+      "description": "Approve everything waiting, for one kid or everyone.",
+      "fields": {
+        "kid": {
+          "name": "Kid",
+          "description": "Kid name or id. Leave out for everyone."
+        }
+      }
     }
   }
 }
