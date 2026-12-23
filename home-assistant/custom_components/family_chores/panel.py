@@ -40,9 +40,18 @@ async def async_setup_static(hass: HomeAssistant) -> None:
     await hass.http.async_register_static_paths([StaticPathConfig(STATIC_URL, str(FRONTEND_DIR), False)])
 
 
+def _files_stamp() -> str:
+    """Changes whenever a frontend file changes, so browsers fetch the new JavaScript."""
+    try:
+        return str(int(max(f.stat().st_mtime for f in FRONTEND_DIR.glob("*.js"))))
+    except (OSError, ValueError):
+        return "0"
+
+
 async def async_register(hass: HomeAssistant, entry: ConfigEntry, version: str) -> None:
     if "frontend" not in hass.config.components:
         return
+    stamp = await hass.async_add_executor_job(_files_stamp)
     from homeassistant.components import frontend, panel_custom
 
     hub = entry.options.get(OPT_HUB) or {}
@@ -53,7 +62,7 @@ async def async_register(hass: HomeAssistant, entry: ConfigEntry, version: str) 
         webcomponent_name="family-hub-panel",
         sidebar_title=hub.get("sidebar_title", "Family"),
         sidebar_icon=hub.get("sidebar_icon", "mdi:home-heart"),
-        module_url=f"{STATIC_URL}/family-hub-panel.js?v={version}",
+        module_url=f"{STATIC_URL}/family-hub-panel.js?v={version}.{stamp}",
         require_admin=False,
     )
 
