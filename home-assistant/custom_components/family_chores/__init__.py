@@ -16,6 +16,7 @@ from homeassistant.helpers.typing import ConfigType
 
 from .const import DAYS, DOMAIN, PERIODS, SIGNAL_KIDS_CHANGED, SIGNAL_UPDATED
 from .data import ChoreData
+from .panel import OPT_HUB, async_register, async_setup_static, async_unregister, hub_config
 
 PLATFORMS = [Platform.SENSOR, Platform.TODO]
 CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
@@ -45,7 +46,16 @@ SCHEMAS = {
                               vol.Optional("emoji"): cv.string}),
     "remove_reward": vol.Schema({KID: cv.string, vol.Required("reward"): cv.string}),
     "import_app_data": vol.Schema({vol.Required("data"): vol.Any(dict, cv.string)}),
+    "set_hub_config": vol.Schema({vol.Required("config"): vol.Any(dict, cv.string), vol.Optional("merge", default=False): cv.boolean}),
+    "get_hub_config": vol.Schema({}),
 }
+PERSON_V = vol.Schema({vol.Required("name"): cv.string, vol.Optional("color"): COLOR_V, vol.Optional("avatar"): cv.string,
+                       vol.Required("calendars"): vol.All(cv.ensure_list, [cv.entity_id])}, extra=vol.ALLOW_EXTRA)
+HUB_V = vol.Schema({vol.Optional("people"): [PERSON_V]}, extra=vol.ALLOW_EXTRA)
+
+
+def _version(hass: HomeAssistant) -> str:
+    return str(hass.data.get(f"{DOMAIN}_version", "0"))
 
 
 def _data(hass: HomeAssistant) -> ChoreData:
@@ -56,6 +66,31 @@ def _data(hass: HomeAssistant) -> ChoreData:
 
 
 async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
+    await async_setup_static(hass)
+
+    async def hub_service(call: ServiceCall):
+        if call.service == "get_hub_config":
+            return hub_config(hass)
+        entries = hass.config_entries.async_loaded_entries(DOMAIN)
+        if not entries:
+            raise ServiceValidationError("Family Chores is not set up")
+        entry = entries[0]
+        cfg = call.data["config"]
+        if isinstance(cfg, str):
+            try:
+                cfg = json.loads(cfg)
+            except ValueError as err:
+                raise ServiceValidationError(f"Not valid JSON: {err}") from err
+        try:
+            cfg = HUB_V(cfg)
+        except vol.Invalid as err:
+            raise ServiceValidationError(f"Hub settings not valid: {err}") from err
+        if call.data.get("merge"):
+            cfg = {**hub_config(hass), **cfg}
+        hass.config_entries.async_update_entry(entry, options={**entry.options, OPT_HUB: cfg})
+        await async_register(hass, entry, _version(hass))
+        return None
+
     @callback
     def handle(call: ServiceCall):
         d = _data(hass)
@@ -99,7 +134,10 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
 
     for name, schema in SCHEMAS.items():
         resp = SupportsResponse.OPTIONAL if name in ("toggle_chore", "import_app_data") else SupportsResponse.NONE
-        hass.services.async_register(DOMAIN, name, handle, schema, supports_response=resp)
+        if name == "get_hub_config":
+            resp = SupportsResponse.ONLY
+        fn = hub_service if name.endswith("_hub_config") else handle
+        hass.services.async_register(DOMAIN, name, fn, schema, supports_response=resp)
     return True
 
 
@@ -120,6 +158,11 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
     entry.async_on_unload(async_dispatcher_connect(hass, SIGNAL_KIDS_CHANGED, _kids_changed))
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
+    if f"{DOMAIN}_version" not in hass.data:
+        from homeassistant.loader import async_get_integration
+
+        hass.data[f"{DOMAIN}_version"] = (await async_get_integration(hass, DOMAIN)).version
+    await async_register(hass, entry, _version(hass))
     return True
 
 
@@ -127,3 +170,8 @@ async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     data: ChoreData = entry.runtime_data
     await data._store.async_save(data.data)  # flush before reload
     return await hass.config_entries.async_unload_platforms(entry, PLATFORMS)
+
+
+async def async_remove_entry(hass: HomeAssistant, entry: ConfigEntry) -> None:
+    # The panel survives reloads (adding a kid reloads the entry while the panel may be open).
+    async_unregister(hass)

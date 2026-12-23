@@ -254,6 +254,24 @@
           "description": "Object with fd_people, fd_chore_data, fd_rewards, fd_points, fd_streaks."
         }
       }
+    },
+    "set_hub_config": {
+      "name": "Set Family Hub settings",
+      "description": "Save the people, calendars, weather and other options the Family Hub panel and cards use.",
+      "fields": {
+        "config": {
+          "name": "Settings",
+          "description": "Same options as the family-hub-card, e.g. people, weather, theme, start_hour, end_hour, parent_pin."
+        },
+        "merge": {
+          "name": "Merge",
+          "description": "Keep settings that are not given here."
+        }
+      }
+    },
+    "get_hub_config": {
+      "name": "Get Family Hub settings",
+      "description": "Return the saved Family Hub settings."
     }
   }
 }

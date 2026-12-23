@@ -4,16 +4,39 @@ The Family Dashboard calendar and chore chart as Home Assistant dashboard cards.
 
 | Piece | What it is |
 | --- | --- |
-| `www/family-calendar-card.js` | `custom:family-calendar-card`: week, 4-day, month and agenda views over HA calendar entities (e.g. Google Calendar), color-coded per person, with a person filter and event details. |
+| `custom_components/family_chores/frontend/family-calendar-card.js` | `custom:family-calendar-card`: week, 4-day, month and agenda views over HA calendar entities (e.g. Google Calendar), color-coded per person, with a person filter and event details. |
 | `custom_components/family_chores` | Integration that stores kids, chores, points, streaks and rewards in HA. Creates `sensor.<kid>_chores`, `sensor.<kid>_points`, `todo.<kid>_chores` and `sensor.family_chores`. |
-| `www/family-chores-card.js` | `custom:family-chores-card`: the chore chart (full or compact strip) with points, streaks, rewards, undo and confetti. |
+| `custom_components/family_chores/frontend/family-chores-card.js` | `custom:family-chores-card`: the chore chart (full or compact strip) with points, streaks, rewards, undo and confetti. |
+
+## Family Hub panel
+
+The integration adds a **Family** entry to the HA sidebar (`/family-hub`): the hub full screen, with no
+dashboard header. It works in the HA phone app too, where a menu button opens the sidebar.
+The panel reads its settings from the integration. Save them once:
+
+```yaml
+action: family_chores.set_hub_config
+data:
+  config:
+    weather: weather.forecast_home
+    theme: light
+    parent_pin: "1234"        # optional
+    people:
+      - name: Chris
+        color: "#4F7DF3"
+        calendars: [calendar.chris_s_main_calendar]
+    # sidebar_title / sidebar_icon change the sidebar entry
+```
+
+A dashboard card with no `people` (`type: custom:family-hub-card`) uses the same settings, so the
+panel and the card stay in step. The integration serves all the JavaScript at `/family_chores_static/`.
 
 ## Install
 
 1. Copy `custom_components/family_chores` to `/config/custom_components/` and restart HA.
 2. Settings › Devices & services › Add integration › **Family Chores**.
-3. Copy the two `.js` files to `/config/www/family-dashboard/` and add them as dashboard resources
-   (`/local/family-dashboard/family-calendar-card.js`, type JavaScript module).
+3. For dashboard cards, add the files as dashboard resources (type JavaScript module), e.g.
+   `/family_chores_static/family-hub-card.js`. They are served from the integration folder, no copy needed.
 
 ## Calendar card
 

@@ -21,8 +21,11 @@
  *           lists: [todo.shopping_list]   # optional, default: every to-do list except chore lists
  *
  * Needs family-chores-card.js loaded for the Chores tab.
+ *
+ * Leave out `people` to use the hub settings saved in the Family Chores integration
+ * (family_chores.set_hub_config). The sidebar "Family" panel uses those same settings.
  */
-const HUB_VERSION = "0.3.0";
+const HUB_VERSION = "0.4.0";
 
 const D_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const D_LONG = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -90,13 +93,21 @@ class FamilyHubCard extends HTMLElement {
   }
 
   setConfig(config) {
-    if (!config.people?.length) throw new Error("Add people: name, color and calendars for each person");
+    if (!config.people?.length) {
+      // No people here: use the hub settings stored in the Family Chores integration.
+      this._pending = config;
+      this._config = null;
+      this._built = false;
+      if (this._hass) this._loadSharedConfig();
+      return;
+    }
+    this._pending = null;
     this._config = { start_hour: 7, end_hour: 21, theme: "light", first_day: 0, schedule_days: 14, tabs: ["calendar", "chores", "lists"], ...config };
     this._people = config.people.map((p, i) => ({
       id: `p${i}`, name: p.name, color: p.color || PALETTE[i % PALETTE.length], avatar: p.avatar || null,
       calendars: [].concat(p.calendars || p.calendar || []),
     }));
-    this._view = config.view || this._view;
+    this._view = config.view || (window.innerWidth < 720 ? "day" : this._view);
     this._fetchedAt = 0;
     this._built = false;
     ensureFont();
@@ -106,6 +117,7 @@ class FamilyHubCard extends HTMLElement {
   set hass(hass) {
     const first = !this._hass;
     this._hass = hass;
+    if (this._pending && !this._config) { this._loadSharedConfig(); return; }
     if (!this._config) return;
     if (first || !this._built) this._build();
     this._applyTheme();
@@ -115,6 +127,29 @@ class FamilyHubCard extends HTMLElement {
     const w = hass.states[this._config.weather];
     if (w && w.last_updated !== this._wSeen) { this._wSeen = w.last_updated; this._renderHeader(); }
     if (Date.now() - this._fetchedAt > 5 * 60_000 && !this._loading) this._refresh();
+  }
+
+  async _loadSharedConfig() {
+    if (this._sharedLoading) return;
+    this._sharedLoading = true;
+    const base = this._pending;
+    let shared = null;
+    try {
+      shared = await this._hass.callWS({ type: "family_chores/hub_config" });
+    } catch (e) { shared = null; }
+    this._sharedLoading = false;
+    if (this._pending !== base) return;
+    const merged = { ...(shared || {}), ...base };
+    if (!merged.people?.length) merged.people = FamilyHubCard.getStubConfig(this._hass).people;
+    if (!merged.weather) merged.weather = Object.keys(this._hass.states).find((e) => e.startsWith("weather."));
+    this.setConfig(merged);
+  }
+
+  /** Set by the sidebar panel: on a phone HA hides its sidebar, so the hub shows a menu button. */
+  set narrow(v) {
+    this._narrow = !!v;
+    this.toggleAttribute("narrow", this._narrow);
+    if (this._built) this._renderHeader();
   }
 
   connectedCallback() {
@@ -156,7 +191,7 @@ class FamilyHubCard extends HTMLElement {
     this._built = true;
     const tabs = { calendar: ["mdi:calendar-month", "Calendar"], chores: ["mdi:star-circle-outline", "Chores"], lists: ["mdi:format-list-checks", "Lists"] };
     this.shadowRoot.innerHTML = `<style>${HUB_CSS}</style>
-      <div class="hub" style="${this._config.height ? `height:${h(this._config.height)}` : ""}">
+      <div class="hub ${this._config.panel ? "panel" : ""}" style="${this._config.height ? `height:${h(this._config.height)}` : ""}">
         <header class="top"></header>
         <div class="body">
           <nav class="rail">${this._config.tabs.map((t) => `
@@ -210,12 +245,15 @@ class FamilyHubCard extends HTMLElement {
       void unit;
     }
     el.innerHTML = `
+      ${this._narrow ? `<button class="menu" data-act="menu" aria-label="Open the Home Assistant menu"><ha-icon icon="mdi:menu"></ha-icon></button>` : ""}
       <div class="clock"><div class="time">${time}<span class="ampm">${ampm}</span></div>
         <div class="date">${D_LONG[now.getDay()]}, ${M_LONG[now.getMonth()]} ${now.getDate()}</div></div>
       ${weather}
       <div class="people">${this._people.map((p) => `
         <button class="person ${this._hidden.has(p.id) ? "off" : ""}" data-person="${p.id}" style="--pc:${p.color}" aria-pressed="${!this._hidden.has(p.id)}">
           <span class="${avCls(p)}">${h(p.avatar || initials(p.name))}</span><span class="pn">${h(p.name)}</span></button>`).join("")}</div>`;
+    el.querySelector("[data-act=menu]")?.addEventListener("click", () =>
+      this.dispatchEvent(new Event("hass-toggle-menu", { bubbles: true, composed: true })));
     el.querySelectorAll("[data-person]").forEach((b) => b.addEventListener("click", () => {
       const id = b.dataset.person;
       this._hidden.has(id) ? this._hidden.delete(id) : this._hidden.add(id);
@@ -982,6 +1020,9 @@ const HUB_CSS = `
   .hub { position: relative; display: flex; flex-direction: column; gap: 14px; height: calc(100vh - var(--header-height, 56px) - 16px);
     min-height: 620px; background: var(--bg); color: var(--ink); border-radius: var(--r); padding: 16px 18px 18px; overflow: hidden; }
 
+  .hub.panel { border-radius: 0; min-height: 0; }
+  .menu { flex-shrink: 0; width: 44px; height: 44px; border-radius: 14px; border: none; background: var(--surface); box-shadow: var(--shadow); display: grid; place-items: center; }
+
   /* header */
   .top { display: flex; align-items: center; gap: 28px; flex-shrink: 0; }
   .clock .time { font-size: 54px; font-weight: 800; letter-spacing: -1.5px; line-height: .95; }
@@ -1210,6 +1251,15 @@ const HUB_CSS = `
   @media (max-width: 1100px) {
     .wx-days { display: none; } .clock .time { font-size: 44px; } .person { width: 56px; } .person .av { width: 40px; height: 40px; }
     .rail { width: 70px; } .seg button { padding: 8px 11px; } .cal-title { font-size: 22px; }
+  }
+  @media (max-width: 720px) {
+    .hub { padding: 10px 10px 12px; gap: 10px; }
+    .top { gap: 12px; flex-wrap: wrap; }
+    .clock .time { font-size: 34px; letter-spacing: -1px; } .clock .date { font-size: 13px; }
+    .wx { padding-left: 12px; } .wx-ico { font-size: 28px; } .wx-t { font-size: 24px; } .wx-c { display: none; }
+    .people { margin-left: 0; width: 100%; flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; scrollbar-width: none; }
+    .person { width: 50px; flex-shrink: 0; } .person .av { width: 36px; height: 36px; } .person .pn { font-size: 11px; }
+    .rail { width: 54px; } .rail .tab span { display: none; }
   }
 `;
 

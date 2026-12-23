@@ -138,3 +138,41 @@ async def test_edits_fire_state_changes(hass: HomeAssistant):
     await call(hass, "add_reward", kid="Theo", name="Pizza", points=10)
     await hass.async_block_till_done()
     assert len(events) > n and events[-1].data["new_state"].attributes["rewards"][0]["name"] == "Pizza"
+
+
+async def test_hub_config(hass: HomeAssistant, hass_ws_client):
+    await _setup(hass)
+    hub = {"weather": "weather.home", "theme": "light", "sidebar_title": "Family",
+           "people": [{"name": "Chris", "color": "#4F7DF3", "calendars": "calendar.chris"}]}
+    await call(hass, "set_hub_config", config=hub)
+    got = await hass.services.async_call(D, "get_hub_config", {}, blocking=True, return_response=True)
+    assert got["people"][0]["calendars"] == ["calendar.chris"]
+    await call(hass, "set_hub_config", config={"theme": "dark"}, merge=True)
+    ws = await hass_ws_client(hass)
+    await ws.send_json({"id": 1, "type": "family_chores/hub_config"})
+    msg = await ws.receive_json()
+    assert msg["success"]
+    assert msg["result"]["theme"] == "dark" and msg["result"]["people"][0]["name"] == "Chris"
+    assert "sidebar_title" not in msg["result"]
+    with pytest.raises(ServiceValidationError):
+        await call(hass, "set_hub_config", config={"people": [{"name": "X", "calendars": ["not an entity"]}]})
+    # Settings survive a reload (adding a kid reloads the entry).
+    await call(hass, "add_kid", name="Arthur")
+    await hass.async_block_till_done()
+    got = await hass.services.async_call(D, "get_hub_config", {}, blocking=True, return_response=True)
+    assert got["theme"] == "dark"
+
+
+async def test_panel_registered(hass: HomeAssistant):
+    from unittest.mock import AsyncMock, patch
+
+    hass.config.components.add("frontend")
+    with patch("homeassistant.components.panel_custom.async_register_panel", new=AsyncMock()) as reg, \
+         patch("homeassistant.components.frontend.async_remove_panel") as rem:
+        await _setup(hass)
+        kw = reg.call_args.kwargs
+        assert kw["frontend_url_path"] == "family-hub" and kw["webcomponent_name"] == "family-hub-panel"
+        assert kw["module_url"].startswith("/family_chores_static/family-hub-panel.js?v=")
+        await call(hass, "set_hub_config", config={"sidebar_title": "Hub"})
+        assert reg.call_args.kwargs["sidebar_title"] == "Hub"
+        assert rem.called

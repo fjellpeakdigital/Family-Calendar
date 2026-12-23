@@ -152,3 +152,13 @@ import_app_data:
       required: true
       selector:
         object: {}
+set_hub_config:
+  fields:
+    config:
+      required: true
+      selector:
+        object: {}
+    merge:
+      selector:
+        boolean: {}
+get_hub_config: {}
