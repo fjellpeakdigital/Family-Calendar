@@ -25,7 +25,7 @@
  * Leave out `people` to use the hub settings saved in the Family Chores integration
  * (family_chores.set_hub_config). The sidebar "Family" panel uses those same settings.
  */
-const HUB_VERSION = "0.5.0";
+const HUB_VERSION = "0.5.1";
 
 const D_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const D_LONG = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -925,7 +925,7 @@ class FamilyHubCard extends HTMLElement {
           <div class="presets">${[1, 2, 3, 5, 10].map((n) => `<button type="button" class="dchip" data-pre="${n}">${n}</button>`).join("")}</div></div>
         <button type="button" class="apprtoggle" data-appr role="switch">
           <div class="mg-x"><div class="mg-t">✋ Needs a parent's OK</div><div class="mg-s">Points count once you approve it. Anything left waiting is approved at midnight.</div></div>
-          <span class="sw"><i></i></span></button>
+          <span class="sw"></span></button>
         <div class="sh-actions">
           ${chore ? `<button type="button" class="btn danger" data-del><ha-icon icon="mdi:trash-can-outline"></ha-icon><span>Delete</span></button><div class="grow"></div>` : ""}
           <button type="button" class="btn ghost" data-close>Cancel</button><button type="submit" class="btn primary">${chore ? "Save" : "Add chore"}</button></div>
@@ -1137,9 +1137,8 @@ const HUB_CSS = `
   .ap-row .btn { padding: 11px 14px; }
   .empty.small { padding: 24px; }
   .apprtoggle { display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; margin-top: 14px; padding: 12px 14px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface2); }
-  .apprtoggle .sw { width: 50px; height: 30px; border-radius: 15px; background: var(--line); position: relative; flex-shrink: 0; transition: background .2s; }
-  .apprtoggle .sw i { position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25); transition: transform .2s; }
-  .apprtoggle.on .sw { background: var(--accent); } .apprtoggle.on .sw i { transform: translateX(20px); }
+  .apprtoggle .sw { flex-shrink: 0; }
+  .apprtoggle.on .sw { background: var(--accent); } .apprtoggle.on .sw::after { transform: translateX(20px); }
   .grow { flex: 1; }
   .add { width: 68px; height: 68px; margin: 0 auto; border-radius: 22px; border: none; background: var(--accent); color: #fff; box-shadow: 0 8px 20px rgba(61,111,224,.35); transition: transform .15s; }
   .add ha-icon { --mdc-icon-size: 34px; } .add:active { transform: scale(.92); }
