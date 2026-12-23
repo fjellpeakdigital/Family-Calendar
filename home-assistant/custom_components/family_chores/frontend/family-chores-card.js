@@ -8,11 +8,12 @@
  * show_rewards: true
  * celebrate: true           # confetti + "All done" overlay
  */
-const FCH_VERSION = "0.2.0";
+const FCH_VERSION = "0.2.1";
 const PERIODS = {
   morning: { label: "Morning", emoji: "🌅" },
   afternoon: { label: "Afternoon", emoji: "☀️" },
   evening: { label: "Evening", emoji: "🌙" },
+  anytime: { label: "Anytime", emoji: "✨" },
 };
 const escH = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
@@ -121,9 +122,11 @@ class FamilyChoresCard extends HTMLElement {
       </div><div class="list">`;
     if (!a.total) html += `<div class="none">No chores today!</div>`;
     let last = null;
+    // Label "Anytime" only when the list also has timed sections.
+    const timed = a.chores.some((c) => (c.period || "anytime") !== "anytime");
     for (const c of a.chores) {
       const p = c.period || "anytime";
-      if (p !== "anytime" && p !== last) {
+      if ((p !== "anytime" || timed) && p !== last) {
         last = p;
         html += `<div class="div ${p === activePeriod ? "active" : ""}"><span>${PERIODS[p].emoji} ${PERIODS[p].label}</span></div>`;
       }
