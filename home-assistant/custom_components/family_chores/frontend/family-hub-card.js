@@ -25,7 +25,7 @@
  * Leave out `people` to use the hub settings saved in the Family Chores integration
  * (family_chores.set_hub_config). The sidebar "Family" panel uses those same settings.
  */
-const HUB_VERSION = "0.4.0";
+const HUB_VERSION = "0.4.1";
 
 const D_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const D_LONG = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -1260,6 +1260,8 @@ const HUB_CSS = `
     .people { margin-left: 0; width: 100%; flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; scrollbar-width: none; }
     .person { width: 50px; flex-shrink: 0; } .person .av { width: 36px; height: 36px; } .person .pn { font-size: 11px; }
     .rail { width: 54px; } .rail .tab span { display: none; }
+    .cal-bar { flex-wrap: wrap; gap: 8px; } .cal-title { font-size: 20px; }
+    .cal-bar .seg { order: 2; width: 100%; } .cal-bar .seg button { flex: 1; padding: 7px 4px; font-size: 13px; }
   }
 `;
 
