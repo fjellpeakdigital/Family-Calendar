@@ -25,7 +25,7 @@
  * Leave out `people` to use the hub settings saved in the Family Chores integration
  * (family_chores.set_hub_config). The sidebar "Family" panel uses those same settings.
  */
-const HUB_VERSION = "0.7.0";
+const HUB_VERSION = "0.7.1";
 
 const D_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const D_LONG = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -107,7 +107,12 @@ class FamilyHubCard extends HTMLElement {
       id: `p${i}`, name: p.name, color: p.color || PALETTE[i % PALETTE.length], avatar: p.avatar || null,
       calendars: [].concat(p.calendars || p.calendar || []),
     }));
-    this._view = config.view || (window.innerWidth < 720 ? "day" : this._view);
+    // The view picked last on this screen wins, so the wall panel keeps Week or Times as the family left it.
+    let saved = null;
+    try { saved = localStorage.getItem("family-hub-view"); } catch (e) { saved = null; }
+    const VIEWS = ["day", "week", "times", "month", "schedule"];
+    this._view = VIEWS.includes(saved) ? saved
+      : config.view || (window.innerWidth < 720 ? "day" : config.week_style === "grid" ? "times" : this._view);
     this._fetchedAt = 0;
     this._built = false;
     ensureFont();
@@ -361,11 +366,11 @@ class FamilyHubCard extends HTMLElement {
   }
 
   _renderCalendar(main) {
-    const views = { day: "Day", week: "Week", month: "Month", schedule: "Schedule" };
+    const views = { day: "Day", week: "Week", times: "Times", month: "Month", schedule: "Schedule" };
     let body;
     if (this._view === "month") body = this._month();
     else if (this._view === "schedule") body = this._schedule();
-    else if (this._view === "week" && this._config.week_style !== "grid") body = this._weekCards();
+    else if (this._view === "week") body = this._weekCards();
     else body = this._grid(this._view === "day" ? 1 : 7);
     main.innerHTML = `
       <div class="cal-bar">
@@ -380,7 +385,11 @@ class FamilyHubCard extends HTMLElement {
       <div class="cal-body ${this._slide || ""}">${body}</div>`;
     this._slide = "";
     main.querySelectorAll("[data-nav]").forEach((b) => b.addEventListener("click", () => this._nav(b.dataset.nav)));
-    main.querySelectorAll("[data-view]").forEach((b) => b.addEventListener("click", () => { this._view = b.dataset.view; this._afterNav(); }));
+    main.querySelectorAll("[data-view]").forEach((b) => b.addEventListener("click", () => {
+      this._view = b.dataset.view;
+      try { localStorage.setItem("family-hub-view", this._view); } catch (e) { /* private mode */ }
+      this._afterNav();
+    }));
     main.querySelectorAll("[data-ev]").forEach((el) => el.addEventListener("click", (e) => {
       e.stopPropagation();
       const ev = this._events[Number(el.dataset.ev)];
