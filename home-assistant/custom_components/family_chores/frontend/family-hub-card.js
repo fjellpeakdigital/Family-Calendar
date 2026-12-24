@@ -25,7 +25,7 @@
  * Leave out `people` to use the hub settings saved in the Family Chores integration
  * (family_chores.set_hub_config). The sidebar "Family" panel uses those same settings.
  */
-const HUB_VERSION = "0.6.0";
+const HUB_VERSION = "0.7.0";
 
 const D_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const D_LONG = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -365,6 +365,7 @@ class FamilyHubCard extends HTMLElement {
     let body;
     if (this._view === "month") body = this._month();
     else if (this._view === "schedule") body = this._schedule();
+    else if (this._view === "week" && this._config.week_style !== "grid") body = this._weekCards();
     else body = this._grid(this._view === "day" ? 1 : 7);
     main.innerHTML = `
       <div class="cal-bar">
@@ -416,6 +417,29 @@ class FamilyHubCard extends HTMLElement {
   }
 
   _evIndex(ev) { return this._events.indexOf(ev); }
+
+  /** Week as day columns with a colored card per event (no hourly grid). */
+  _weekCards() {
+    const [start] = this._range();
+    const now = new Date();
+    const days = Array.from({ length: 7 }, (_, i) => addDays(start, i));
+    return `<div class="wk">${days.map((d) => {
+      const evs = this._on(d);
+      const today = same(d, now);
+      return `<div class="wk-col ${today ? "today" : ""}">
+        <div class="wk-h"><span class="wk-dn">${D_SHORT[d.getDay()]}</span><span class="wk-dd">${d.getDate()}</span>${today ? `<span class="wk-today">Today</span>` : ""}</div>
+        ${evs.map((ev) => ev.allDay
+          ? `<div class="wk-all" data-ev="${this._evIndex(ev)}" style="--pc:${ev.person.color}">${h(ev.title)}</div>`
+          : `<div class="wk-ev ${ev.end < now ? "past" : ""}" data-ev="${this._evIndex(ev)}" style="--pc:${ev.person.color}">
+              <div class="wk-t"><b>${this._fmt(ev.start)}</b> – ${this._fmt(ev.end)}</div>
+              <div class="wk-n">${h(ev.title)}</div>
+              <div class="wk-m"><span class="${avCls(ev.person)} wk-av">${h(ev.person.avatar || initials(ev.person.name))}</span>${h(ev.person.name)}
+                ${ev.location ? `<span class="wk-loc"><ha-icon icon="mdi:map-marker-outline"></ha-icon>${h(ev.location.split(",")[0])}</span>` : ""}</div>
+            </div>`).join("")}
+        ${evs.length ? "" : `<div class="wk-none">Nothing planned</div>`}
+      </div>`;
+    }).join("")}</div>`;
+  }
 
   _grid(n) {
     const [start] = this._range();
@@ -1254,6 +1278,28 @@ const HUB_CSS = `
   .sd-dd { font-size: 30px; font-weight: 800; line-height: 1.1; } .sd-m { font-size: 12px; font-weight: 700; color: var(--mute); }
   .sd.today .sd-dn, .sd.today .sd-dd { color: var(--today); }
   .sd-list { flex: 1; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+  .wk { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; align-items: start; height: 100%; overflow-y: auto; }
+  .wk-col { display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 8px 6px 12px; border-radius: 16px; }
+  .wk-col.today { background: color-mix(in srgb, var(--today) 7%, var(--surface)); }
+  .wk-h { display: flex; align-items: baseline; gap: 7px; padding: 2px 4px 8px; border-bottom: 2px solid var(--line); }
+  .wk-col.today .wk-h { border-color: var(--today); color: var(--today); }
+  .wk-dn { font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--mute); }
+  .wk-col.today .wk-dn { color: var(--today); }
+  .wk-dd { font-size: 26px; font-weight: 800; }
+  .wk-today { margin-left: auto; font-size: 11px; font-weight: 800; color: #fff; background: var(--today); border-radius: 999px; padding: 3px 9px; }
+  .wk-all { font-size: 13px; font-weight: 800; padding: 7px 10px; border-radius: 10px; background: color-mix(in srgb, var(--pc) 32%, var(--surface)); cursor: pointer; }
+  .wk-ev { display: flex; flex-direction: column; gap: 5px; padding: 10px 12px 11px; border-radius: 14px; cursor: pointer;
+    background: color-mix(in srgb, var(--pc) 20%, var(--surface)); border-top: 5px solid var(--pc); box-shadow: var(--shadow); transition: transform .1s; }
+  .wk-ev:active { transform: scale(.97); }
+  .wk-ev.past { opacity: .55; }
+  .wk-t { font-size: 12px; font-weight: 600; color: color-mix(in srgb, var(--pc) 45%, var(--ink)); }
+  .wk-t b { font-size: 14px; font-weight: 800; }
+  .wk-n { font-size: 16px; font-weight: 800; line-height: 1.2; overflow-wrap: anywhere; }
+  .wk-m { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 6px; font-size: 12px; font-weight: 700; color: color-mix(in srgb, var(--pc) 35%, var(--ink)); }
+  .wk-av { width: 22px; height: 22px; font-size: 11px; }
+  .wk-av.emoji { font-size: 14px; background: color-mix(in srgb, var(--pc) 40%, var(--surface)); }
+  .wk-loc { display: inline-flex; align-items: center; gap: 2px; } .wk-loc ha-icon { --mdc-icon-size: 14px; }
+  .wk-none { font-size: 13px; font-weight: 700; color: var(--mute); padding: 4px; }
   .sd-ev { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-radius: 14px; background: color-mix(in srgb, var(--pc) 11%, var(--surface)); cursor: pointer; }
   .sd-ev.past { opacity: .5; }
   .sd-x { min-width: 0; } .sd-t { font-size: 17px; font-weight: 800; } .sd-s { font-size: 13px; font-weight: 600; color: var(--mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -1386,7 +1432,8 @@ const HUB_CSS = `
     .person { width: 50px; flex-shrink: 0; } .person .av { width: 36px; height: 36px; } .person .pn { font-size: 11px; }
     .rail { width: 54px; } .rail .tab span { display: none; }
     .cal-bar { flex-wrap: wrap; gap: 8px; } .cal-title { font-size: 20px; }
-    .cal-bar .seg { order: 2; width: 100%; } .cal-bar .seg button { flex: 1; padding: 7px 4px; font-size: 13px; }
+    .cal-bar .seg { order: 2; width: 100%; }
+    .wk { grid-template-columns: 1fr; } .cal-bar .seg button { flex: 1; padding: 7px 4px; font-size: 13px; }
   }
 `;
 
