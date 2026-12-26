@@ -25,7 +25,7 @@
  * Leave out `people` to use the hub settings saved in the Family Chores integration
  * (family_chores.set_hub_config). The sidebar "Family" panel uses those same settings.
  */
-const HUB_VERSION = "0.7.1";
+const HUB_VERSION = "0.8.0";
 
 const D_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const D_LONG = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -282,6 +282,8 @@ class FamilyHubCard extends HTMLElement {
     }
     if (this._view === "day") { const s = sod(d); return [s, addDays(s, 1)]; }
     if (this._view === "schedule") { const s = sod(d); return [s, addDays(s, this._config.schedule_days)]; }
+    // Week and Times: a rolling run of days that starts on the shown day (today, unless paged).
+    if (this._spanDays() < 7) { const s = sod(d); return [s, addDays(s, this._spanDays())]; }
     const s = weekStart(d, this._config.first_day);
     return [s, addDays(s, 7)];
   }
@@ -352,6 +354,8 @@ class FamilyHubCard extends HTMLElement {
     this._renderCalendar(main);
   }
 
+  _spanDays() { return Math.max(1, Math.min(7, Number(this._config.week_days) || 5)); }
+
   _calTitle() {
     const [s, eEx] = this._range();
     const e = addDays(eEx, -1);
@@ -371,7 +375,7 @@ class FamilyHubCard extends HTMLElement {
     if (this._view === "month") body = this._month();
     else if (this._view === "schedule") body = this._schedule();
     else if (this._view === "week") body = this._weekCards();
-    else body = this._grid(this._view === "day" ? 1 : 7);
+    else body = this._grid(this._view === "day" ? 1 : this._spanDays());
     main.innerHTML = `
       <div class="cal-bar">
         <div class="cal-nav">
@@ -422,7 +426,8 @@ class FamilyHubCard extends HTMLElement {
   _isCurrent() {
     const [s, e] = this._range();
     const now = new Date();
-    return now >= s && now < e && (this._view !== "day" || same(this._date, now));
+    const rolling = (this._view === "week" || this._view === "times") && this._spanDays() < 7;
+    return now >= s && now < e && ((this._view !== "day" && !rolling) || same(s, sod(now)));
   }
 
   _evIndex(ev) { return this._events.indexOf(ev); }
@@ -431,8 +436,9 @@ class FamilyHubCard extends HTMLElement {
   _weekCards() {
     const [start] = this._range();
     const now = new Date();
-    const days = Array.from({ length: 7 }, (_, i) => addDays(start, i));
-    return `<div class="wk">${days.map((d) => {
+    const n = this._spanDays();
+    const days = Array.from({ length: n }, (_, i) => addDays(start, i));
+    return `<div class="wk" style="grid-template-columns: repeat(${n}, minmax(0, 1fr))">${days.map((d) => {
       const evs = this._on(d);
       const today = same(d, now);
       return `<div class="wk-col ${today ? "today" : ""}">
@@ -570,7 +576,7 @@ class FamilyHubCard extends HTMLElement {
     if (this._view === "month") this._date = new Date(this._date.getFullYear(), this._date.getMonth() + sign, 1);
     else if (this._view === "day") this._date = addDays(this._date, sign);
     else if (this._view === "schedule") this._date = addDays(this._date, sign * 7);
-    else this._date = addDays(this._date, sign * 7);
+    else this._date = addDays(this._date, sign * this._spanDays());
     this._slide = sign > 0 ? "in-right" : "in-left";
     this._afterNav();
   }
@@ -1287,7 +1293,7 @@ const HUB_CSS = `
   .sd-dd { font-size: 30px; font-weight: 800; line-height: 1.1; } .sd-m { font-size: 12px; font-weight: 700; color: var(--mute); }
   .sd.today .sd-dn, .sd.today .sd-dd { color: var(--today); }
   .sd-list { flex: 1; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
-  .wk { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; align-items: start; height: 100%; overflow-y: auto; }
+  .wk { display: grid; gap: 8px; align-items: start; height: 100%; overflow-y: auto; }
   .wk-col { display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 8px 6px 12px; border-radius: 16px; }
   .wk-col.today { background: color-mix(in srgb, var(--today) 7%, var(--surface)); }
   .wk-h { display: flex; align-items: baseline; gap: 7px; padding: 2px 4px 8px; border-bottom: 2px solid var(--line); }
@@ -1442,7 +1448,7 @@ const HUB_CSS = `
     .rail { width: 54px; } .rail .tab span { display: none; }
     .cal-bar { flex-wrap: wrap; gap: 8px; } .cal-title { font-size: 20px; }
     .cal-bar .seg { order: 2; width: 100%; }
-    .wk { grid-template-columns: 1fr; } .cal-bar .seg button { flex: 1; padding: 7px 4px; font-size: 13px; }
+    .wk { grid-template-columns: 1fr !important; } .cal-bar .seg button { flex: 1; padding: 7px 4px; font-size: 13px; }
   }
 `;
 

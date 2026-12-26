@@ -31,6 +31,8 @@ data:
 A dashboard card with no `people` (`type: custom:family-hub-card`) uses the same settings, so the
 panel and the card stay in step. The integration serves all the JavaScript at `/family_chores_static/`.
 
+Week and Times show `week_days` days (default 5) starting from today; set `week_days: 7` for a full Sun–Sat week.
+
 ## Household alerts
 
 `alerts` puts a banner across the top of the hub (every tab) while an entity is in a state, and can
